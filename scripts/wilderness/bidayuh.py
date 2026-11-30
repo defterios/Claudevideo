@@ -359,7 +359,7 @@ LINES16 = [  # episode 16 (clean take; "Nuna koih" recorded separately and appen
     ("Jaga-jaga nya. Doi nyaa de puan sinie Onu Pingituong rie neg.", 95.45, 99.15, ["Jagajaga"], {"watch": "Jaga-jaga"}),
     ("Nuna koih suo part 17.", 103.1, 104.9, ["Nuna"], {}),
 ]
-LINES95 = [  # special 3: Christmas (denoised; lines 16-17 taken from the creator's re-record at 122-138 s, first attempts skipped)
+LINES95 = [  # special 3: Christmas (denoised; lines 16-17 from the re-record at 122-138 s; lines 13 & 18 from New.m4a appended at 164.0 s → use clean2.wav)
     ("Stiap buran 12, otte Kristian ni ribuo dunia nyamut Krismas. Pak oni ruban eh? Ju tek keh Jesus en eh obuoh branak dang 25 onu buran 12?", 6.6, 15.05, ["Krismas", "oni"], {"why": "oni", "december": "12#2"}),
     ("Sibayuh inuh, oni wat otte nyamut?", 15.5, 17.8, ["oni"], {"why": "oni"}),
     ("Ngaruom takar dang Bethlehem, Topa meh muun ke tana duoh otte.", 18.4, 21.65, ["Topa", "otte"], {"god": "Topa", "us": "otte"}),
@@ -372,12 +372,12 @@ LINES95 = [  # special 3: Christmas (denoised; lines 16-17 taken from the creato
     ("Rekod paring awal pasal onu Krismas neh neg suo Rome. 25 onuburan 12, sowa 336.", 56.2, 62.25, ["Rome", "336"], {}),
     ("Ju oni wat onuburan itih? Pakar sjarah ogi ngin 2 sobab.", 62.75, 66.4, ["2"], {"two": "2"}),
     ("Sobab de 1: Bala Roman nyamut onu ayuh Tuhan botenonu eh dang onu de samah. Pak eh boge nya bisaya nang kaum Kristian piris onu inuh ngan eh nyamut jawa dunia de sibotul eh.", 67.0, 76.65, ["botenonu", "jawa"], {"sun": "botenonu", "light": "jawa"}),
-    ("Sobab no. 2: Kaum Kristian de awar bisaya nang Jesus meh obuoh nai dang onu de samah Yeh meh kobes, 25 onuburan 3. Ngira ke dopan 9 buran, ingan meh neg ke 25 onuburan 12.", 77.25, 87.8, ["3", "9", "12"], {"march": "3", "nine": "9", "december": "12"}),
+    ("Sobab no. 2: Kaum Kristian de awar bisaya nang Jesus meh obuoh bitie dang onu de samah Yeh meh kobes, 25 onuburan 3. Ngira ke dopan 9 buran, ingan meh neg ke 25 onuburan 12.", 166.3, 176.55, ["3", "9", "12"], {"march": "3", "nine": "9", "december": "12"}),
     ("Inuh ruban 25 onuburan 3 masih te nyamut onu Annunciation, takar malaikat meh neg nudu Mary.", 88.95, 94.45, ["Annunciation"], {}),
     ("Boge pakar sjarah bisaya nang itih mungkin ruban te nyamut dang onuburan inuh.", 95.2, 99.0, ["bisaya"], {"both": "bisaya"}),
     ("Ju botur keh ideh onuburan itih? Grija doi pronah sobut nang inuh leh onu Yeh obuoh branak. Pak eh inuh onu otte Kristian pirih, ngan te bisamah nyamut onu ayuh Yeh.", 122.35, 131.3, ["pirih", "bisamah"], {"chose": "pirih", "together": "bisamah"}),
     ("Jadi doi hal asa otte doi puan sinie Jesus obuoh branak. Pak otte mesti rie puan Yeh meh obuoh branak.", 132.15, 137.95, ["branak"], {"born": "branak#2"}),
-    ("Ruban tana takar Krismas meh die obuoh nyamut, yereh tana de onu ngaruom eh robih tui suo onu jawa eh. Sobab Jesus meh nang:", 138.45, 145.5, ["ngaruom"], {"darkest": "ngaruom"}),
+    ("Tana takar Krismas meh die obuoh nyamut, yereh tana de onu ngaruom eh robih tui suo onu jawa eh. Inuh leh ruban Jesus ogi nang:", 177.95, 185.0, ["ngaruom"], {"darkest": "ngaruom"}),
     ("Oku leh Jawa de pijawa otin pikir misia dang dunia.", 145.9, 148.95, ["Jawa"], {"light": "Jawa"}),
     ("Topa tek-tek eh nyayang otte misia, sapai Yeh ngin Onak Tomo eh duoh otte. Inuh leh bua tongan Krismas de kasen-kasen die suo suo dep te de dunia.", 150.0, 158.3, ["ngin", "bua"], {"gave": "ngin", "gift": "bua"}),
     ("Merry Christmas. Sa Topa ogi duoh ingan.", 158.95, 161.6, ["Merry"], {"merry": "Merry"}),

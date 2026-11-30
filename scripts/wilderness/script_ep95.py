@@ -7,7 +7,6 @@ N = "bm_george"   # narrator
 J = "am_michael"  # Jesus
 A = "bm_daniel"   # the angel
 T = "-"
-LEAD = 3.2
 END_LEAD = 1.7
 LINES = [
     ("hook",     "Every December, Christians all over the world celebrate Christmas. But why? And was Jesus really born on the twenty-fifth of December?", N, 0.92, 0.6, ["why", "December"]),
