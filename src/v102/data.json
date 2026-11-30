@@ -1,126 +1,126 @@
 {
- "duration": 141.544,
+ "duration": 144.244,
  "scenes": [
   {
    "id": "hook",
    "start": 0.0,
    "segs": [
-    0.5
+    3.2
    ],
    "w": {
-    "every": 0.5,
-    "december": 0.884,
-    "christians": 1.564,
-    "all": 2.244,
-    "over": 2.51,
-    "the": 2.835,
-    "world": 3.101,
-    "celebrate": 3.485,
-    "christmas": 4.105,
-    "but": 4.992,
-    "why": 5.258,
-    "and": 5.79,
-    "was": 6.056,
-    "jesus": 6.322,
-    "really": 6.706,
-    "born": 7.149,
-    "on": 7.474,
-    "the2": 7.681,
-    "twentyfifth": 7.947,
-    "of": 8.686,
-    "december2": 8.893
+    "every": 3.2,
+    "december": 3.584,
+    "christians": 4.264,
+    "all": 4.944,
+    "over": 5.21,
+    "the": 5.535,
+    "world": 5.801,
+    "celebrate": 6.185,
+    "christmas": 6.805,
+    "but": 7.692,
+    "why": 7.958,
+    "and": 8.49,
+    "was": 8.756,
+    "jesus": 9.022,
+    "really": 9.406,
+    "born": 9.849,
+    "on": 10.174,
+    "the2": 10.381,
+    "twentyfifth": 10.647,
+    "of": 11.386,
+    "december2": 11.593
    },
-   "end": 10.14,
+   "end": 12.84,
    "ws": [
     [
      "every",
-     0.5
+     3.2
     ],
     [
      "december",
-     0.884
+     3.584
     ],
     [
      "christians",
-     1.564
+     4.264
     ],
     [
      "all",
-     2.244
+     4.944
     ],
     [
      "over",
-     2.51
+     5.21
     ],
     [
      "the",
-     2.835
+     5.535
     ],
     [
      "world",
-     3.101
+     5.801
     ],
     [
      "celebrate",
-     3.485
+     6.185
     ],
     [
      "christmas",
-     4.105
+     6.805
     ],
     [
      "but",
-     4.992
+     7.692
     ],
     [
      "why",
-     5.258
+     7.958
     ],
     [
      "and",
-     5.79
+     8.49
     ],
     [
      "was",
-     6.056
+     8.756
     ],
     [
      "jesus",
-     6.322
+     9.022
     ],
     [
      "really",
-     6.706
+     9.406
     ],
     [
      "born",
-     7.149
+     9.849
     ],
     [
      "on",
-     7.474
+     10.174
     ],
     [
      "the",
-     7.681
+     10.381
     ],
     [
      "twentyfifth",
-     7.947
+     10.647
     ],
     [
      "of",
-     8.686
+     11.386
     ],
     [
      "december",
-     8.893
+     11.593
     ]
    ]
   },
   {
    "id": "first",
-   "start": 10.14,
+   "start": 12.84,
    "segs": [
     0.28
    ],
@@ -131,7 +131,7 @@
     "we": 1.219,
     "celebrate": 1.391
    },
-   "end": 12.492,
+   "end": 15.192,
    "ws": [
     [
      "first",
@@ -157,7 +157,7 @@
   },
   {
    "id": "became",
-   "start": 12.492,
+   "start": 15.192,
    "segs": [
     0.28
    ],
@@ -174,7 +174,7 @@
     "of": 3.704,
     "us": 3.916
    },
-   "end": 17.213,
+   "end": 19.913,
    "ws": [
     [
      "because",
@@ -224,7 +224,7 @@
   },
   {
    "id": "word",
-   "start": 17.213,
+   "start": 19.913,
    "segs": [
     0.28
    ],
@@ -240,7 +240,7 @@
     "among": 3.372,
     "us": 3.747
    },
-   "end": 21.743,
+   "end": 24.443,
    "ws": [
     [
      "john",
@@ -286,7 +286,7 @@
   },
   {
    "id": "angel",
-   "start": 21.743,
+   "start": 24.443,
    "segs": [
     0.28
    ],
@@ -321,7 +321,7 @@
     "the2": 7.144,
     "lord": 7.353
    },
-   "end": 29.979,
+   "end": 32.679,
    "ws": [
     [
      "do",
@@ -443,7 +443,7 @@
   },
   {
    "id": "emmanuel",
-   "start": 29.979,
+   "start": 32.679,
    "segs": [
     0.28
    ],
@@ -458,7 +458,7 @@
     "with": 3.168,
     "us": 3.506
    },
-   "end": 34.397,
+   "end": 37.097,
    "ws": [
     [
      "his",
@@ -500,7 +500,7 @@
   },
   {
    "id": "close",
-   "start": 34.397,
+   "start": 37.097,
    "segs": [
     0.28
    ],
@@ -528,7 +528,7 @@
     "came": 6.965,
     "close": 7.294
    },
-   "end": 42.867,
+   "end": 45.567,
    "ws": [
     [
      "christmas",
@@ -622,7 +622,7 @@
   },
   {
    "id": "date",
-   "start": 42.867,
+   "start": 45.567,
    "segs": [
     0.28
    ],
@@ -639,7 +639,7 @@
     "his": 3.933,
     "birthday": 4.198
    },
-   "end": 48.209,
+   "end": 50.909,
    "ws": [
     [
      "now",
@@ -689,7 +689,7 @@
   },
   {
    "id": "never",
-   "start": 48.209,
+   "start": 50.909,
    "segs": [
     0.28
    ],
@@ -705,7 +705,7 @@
     "the3": 3.224,
     "date": 3.481
    },
-   "end": 52.582,
+   "end": 55.282,
    "ws": [
     [
      "the",
@@ -751,7 +751,7 @@
   },
   {
    "id": "rome",
-   "start": 52.582,
+   "start": 55.282,
    "segs": [
     0.28
    ],
@@ -777,7 +777,7 @@
     "and": 7.865,
     "thirtysix": 8.152
    },
-   "end": 62.01,
+   "end": 64.71,
    "ws": [
     [
      "the",
@@ -863,7 +863,7 @@
   },
   {
    "id": "two",
-   "start": 62.01,
+   "start": 64.71,
    "segs": [
     0.28
    ],
@@ -878,7 +878,7 @@
     "main": 2.959,
     "reasons": 3.294
    },
-   "end": 66.316,
+   "end": 69.016,
    "ws": [
     [
      "so",
@@ -920,7 +920,7 @@
   },
   {
    "id": "sun",
-   "start": 66.316,
+   "start": 69.016,
    "segs": [
     0.28
    ],
@@ -951,7 +951,7 @@
     "instead": 8.631,
     "jesus": 9.404
    },
-   "end": 76.694,
+   "end": 79.394,
    "ws": [
     [
      "one",
@@ -1057,7 +1057,7 @@
   },
   {
    "id": "march",
-   "start": 76.694,
+   "start": 79.394,
    "segs": [
     0.28
    ],
@@ -1090,7 +1090,7 @@
     "of2": 10.562,
     "december": 10.769
    },
-   "end": 88.613,
+   "end": 91.313,
    "ws": [
     [
      "two",
@@ -1204,7 +1204,7 @@
   },
   {
    "id": "annunc",
-   "start": 88.613,
+   "start": 91.313,
    "segs": [
     0.28
    ],
@@ -1226,7 +1226,7 @@
     "to": 5.725,
     "mary": 5.944
    },
-   "end": 95.503,
+   "end": 98.203,
    "ws": [
     [
      "that",
@@ -1296,7 +1296,7 @@
   },
   {
    "id": "both",
-   "start": 95.503,
+   "start": 98.203,
    "segs": [
     0.28
    ],
@@ -1310,7 +1310,7 @@
     "a": 3.093,
     "part": 3.249
    },
-   "end": 99.697,
+   "end": 102.397,
    "ws": [
     [
      "many",
@@ -1348,7 +1348,7 @@
   },
   {
    "id": "false",
-   "start": 99.697,
+   "start": 102.397,
    "segs": [
     0.28
    ],
@@ -1379,7 +1379,7 @@
     "birth": 8.443,
     "together": 8.948
    },
-   "end": 109.896,
+   "end": 112.596,
    "ws": [
     [
      "so",
@@ -1485,7 +1485,7 @@
   },
   {
    "id": "born",
-   "start": 109.896,
+   "start": 112.596,
    "segs": [
     0.28
    ],
@@ -1507,7 +1507,7 @@
     "was2": 5.096,
     "born2": 5.383
    },
-   "end": 116.436,
+   "end": 119.136,
    "ws": [
     [
      "what",
@@ -1577,7 +1577,7 @@
   },
   {
    "id": "dark",
-   "start": 116.436,
+   "start": 119.136,
    "segs": [
     0.28
    ],
@@ -1607,7 +1607,7 @@
     "jesus": 7.945,
     "said": 8.313
    },
-   "end": 125.435,
+   "end": 128.135,
    "ws": [
     [
      "and",
@@ -1709,7 +1709,7 @@
   },
   {
    "id": "light",
-   "start": 125.435,
+   "start": 128.135,
    "segs": [
     0.28
    ],
@@ -1722,7 +1722,7 @@
     "the2": 1.28,
     "world": 1.499
    },
-   "end": 127.991,
+   "end": 130.691,
    "ws": [
     [
      "i",
@@ -1756,7 +1756,7 @@
   },
   {
    "id": "gift",
-   "start": 127.991,
+   "start": 130.691,
    "segs": [
     0.28
    ],
@@ -1782,7 +1782,7 @@
     "christmas": 6.171,
     "gift": 6.819
    },
-   "end": 135.947,
+   "end": 138.647,
    "ws": [
     [
      "for",
@@ -1868,7 +1868,7 @@
   },
   {
    "id": "end",
-   "start": 135.947,
+   "start": 138.647,
    "segs": [
     0.28
    ],
@@ -1881,7 +1881,7 @@
     "with": 3.745,
     "you": 4.03
    },
-   "end": 141.544,
+   "end": 144.244,
    "ws": [
     [
      "merry",
@@ -1916,2405 +1916,2405 @@
  ],
  "pages": [
   {
-   "start": 0.5,
-   "end": 1.564,
+   "start": 3.2,
+   "end": 4.264,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Every",
-     "start": 0.5,
+     "start": 3.2,
      "key": false
     },
     {
      "text": "December,",
-     "start": 0.884,
+     "start": 3.584,
      "key": true
     }
    ]
   },
   {
-   "start": 1.564,
-   "end": 3.101,
+   "start": 4.264,
+   "end": 5.801,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Christians",
-     "start": 1.564,
+     "start": 4.264,
      "key": false
     },
     {
      "text": "all",
-     "start": 2.244,
+     "start": 4.944,
      "key": false
     },
     {
      "text": "over",
-     "start": 2.51,
+     "start": 5.21,
      "key": false
     },
     {
      "text": "the",
-     "start": 2.835,
+     "start": 5.535,
      "key": false
     }
    ]
   },
   {
-   "start": 3.101,
-   "end": 4.992,
+   "start": 5.801,
+   "end": 7.692,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "world",
-     "start": 3.101,
+     "start": 5.801,
      "key": false
     },
     {
      "text": "celebrate",
-     "start": 3.485,
+     "start": 6.185,
      "key": false
     },
     {
      "text": "Christmas.",
-     "start": 4.105,
+     "start": 6.805,
      "key": false
     }
    ]
   },
   {
-   "start": 4.992,
-   "end": 5.79,
+   "start": 7.692,
+   "end": 8.49,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "But",
-     "start": 4.992,
+     "start": 7.692,
      "key": false
     },
     {
      "text": "why?",
-     "start": 5.258,
+     "start": 7.958,
      "key": true
     }
    ]
   },
   {
-   "start": 5.79,
-   "end": 7.149,
+   "start": 8.49,
+   "end": 9.849,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "And",
-     "start": 5.79,
+     "start": 8.49,
      "key": false
     },
     {
      "text": "was",
-     "start": 6.056,
+     "start": 8.756,
      "key": false
     },
     {
      "text": "Jesus",
-     "start": 6.322,
+     "start": 9.022,
      "key": false
     },
     {
      "text": "really",
-     "start": 6.706,
+     "start": 9.406,
      "key": false
     }
    ]
   },
   {
-   "start": 7.149,
-   "end": 8.686,
+   "start": 9.849,
+   "end": 11.386,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "born",
-     "start": 7.149,
+     "start": 9.849,
      "key": false
     },
     {
      "text": "on",
-     "start": 7.474,
+     "start": 10.174,
      "key": false
     },
     {
      "text": "the",
-     "start": 7.681,
+     "start": 10.381,
      "key": false
     },
     {
      "text": "twenty-fifth",
-     "start": 7.947,
+     "start": 10.647,
      "key": false
     }
    ]
   },
   {
-   "start": 8.686,
-   "end": 10.07,
+   "start": 11.386,
+   "end": 12.77,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "of",
-     "start": 8.686,
+     "start": 11.386,
      "key": false
     },
     {
      "text": "December?",
-     "start": 8.893,
+     "start": 11.593,
      "key": true
     }
    ]
   },
   {
-   "start": 10.42,
-   "end": 12.622,
+   "start": 13.12,
+   "end": 15.322,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "First:",
-     "start": 10.42,
+     "start": 13.12,
      "key": false
     },
     {
      "text": "why",
-     "start": 10.963,
+     "start": 13.663,
      "key": true
     },
     {
      "text": "do",
-     "start": 11.186,
+     "start": 13.886,
      "key": false
     },
     {
      "text": "we",
-     "start": 11.359,
+     "start": 14.059,
      "key": false
     },
     {
      "text": "celebrate?",
-     "start": 11.531,
+     "start": 14.231,
      "key": false
     }
    ]
   },
   {
-   "start": 12.772,
-   "end": 14.227,
+   "start": 15.472,
+   "end": 16.927,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Because",
-     "start": 12.772,
+     "start": 15.472,
      "key": false
     },
     {
      "text": "on",
-     "start": 13.287,
+     "start": 15.987,
      "key": false
     },
     {
      "text": "that",
-     "start": 13.5,
+     "start": 16.2,
      "key": false
     },
     {
      "text": "night",
-     "start": 13.833,
+     "start": 16.533,
      "key": false
     }
    ]
   },
   {
-   "start": 14.227,
-   "end": 15.196,
+   "start": 16.927,
+   "end": 17.896,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "in",
-     "start": 14.227,
+     "start": 16.927,
      "key": false
     },
     {
      "text": "Bethlehem,",
-     "start": 14.439,
+     "start": 17.139,
      "key": false
     }
    ]
   },
   {
-   "start": 15.196,
-   "end": 17.243,
+   "start": 17.896,
+   "end": 19.943,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "God",
-     "start": 15.196,
+     "start": 17.896,
      "key": true
     },
     {
      "text": "became",
-     "start": 15.469,
+     "start": 18.169,
      "key": false
     },
     {
      "text": "one",
-     "start": 15.924,
+     "start": 18.624,
      "key": false
     },
     {
      "text": "of",
-     "start": 16.196,
+     "start": 18.896,
      "key": false
     },
     {
      "text": "us.",
-     "start": 16.408,
+     "start": 19.108,
      "key": true
     }
    ]
   },
   {
-   "start": 17.493,
-   "end": 18.447,
+   "start": 20.193,
+   "end": 21.147,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "John",
-     "start": 17.493,
+     "start": 20.193,
      "key": false
     },
     {
      "text": "wrote:",
-     "start": 17.811,
+     "start": 20.511,
      "key": false
     }
    ]
   },
   {
-   "start": 18.447,
-   "end": 19.949,
+   "start": 21.147,
+   "end": 22.649,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "The",
-     "start": 18.447,
+     "start": 21.147,
      "key": false
     },
     {
      "text": "Word",
-     "start": 18.707,
+     "start": 21.407,
      "key": false
     },
     {
      "text": "became",
-     "start": 19.025,
+     "start": 21.725,
      "key": false
     },
     {
      "text": "flesh,",
-     "start": 19.458,
+     "start": 22.158,
      "key": true
     }
    ]
   },
   {
-   "start": 19.949,
-   "end": 21.773,
+   "start": 22.649,
+   "end": 24.473,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "and",
-     "start": 19.949,
+     "start": 22.649,
      "key": false
     },
     {
      "text": "lived",
-     "start": 20.209,
+     "start": 22.909,
      "key": false
     },
     {
      "text": "among",
-     "start": 20.585,
+     "start": 23.285,
      "key": false
     },
     {
      "text": "us.",
-     "start": 20.96,
+     "start": 23.66,
      "key": false
     }
    ]
   },
   {
-   "start": 22.023,
-   "end": 23.112,
+   "start": 24.723,
+   "end": 25.812,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Do",
-     "start": 22.023,
+     "start": 24.723,
      "key": false
     },
     {
      "text": "not",
-     "start": 22.185,
+     "start": 24.885,
      "key": false
     },
     {
      "text": "be",
-     "start": 22.394,
+     "start": 25.094,
      "key": false
     },
     {
      "text": "afraid.",
-     "start": 22.556,
+     "start": 25.256,
      "key": false
     }
    ]
   },
   {
-   "start": 23.112,
-   "end": 23.994,
+   "start": 25.812,
+   "end": 26.694,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "I",
-     "start": 23.112,
+     "start": 25.812,
      "key": false
     },
     {
      "text": "bring",
-     "start": 23.228,
+     "start": 25.928,
      "key": false
     },
     {
      "text": "you",
-     "start": 23.53,
+     "start": 26.23,
      "key": false
     },
     {
      "text": "good",
-     "start": 23.739,
+     "start": 26.439,
      "key": false
     }
    ]
   },
   {
-   "start": 23.994,
-   "end": 24.921,
+   "start": 26.694,
+   "end": 27.621,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "news",
-     "start": 23.994,
+     "start": 26.694,
      "key": false
     },
     {
      "text": "of",
-     "start": 24.249,
+     "start": 26.949,
      "key": false
     },
     {
      "text": "great",
-     "start": 24.411,
+     "start": 27.111,
      "key": false
     },
     {
      "text": "joy",
-     "start": 24.713,
+     "start": 27.413,
      "key": true
     }
    ]
   },
   {
-   "start": 24.921,
-   "end": 26.104,
+   "start": 27.621,
+   "end": 28.804,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "for",
-     "start": 24.921,
+     "start": 27.621,
      "key": false
     },
     {
      "text": "all",
-     "start": 25.13,
+     "start": 27.83,
      "key": false
     },
     {
      "text": "the",
-     "start": 25.339,
+     "start": 28.039,
      "key": false
     },
     {
      "text": "people.",
-     "start": 25.547,
+     "start": 28.247,
      "key": false
     }
    ]
   },
   {
-   "start": 26.104,
-   "end": 27.124,
+   "start": 28.804,
+   "end": 29.824,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Today",
-     "start": 26.104,
+     "start": 28.804,
      "key": false
     },
     {
      "text": "a",
-     "start": 26.405,
+     "start": 29.105,
      "key": false
     },
     {
      "text": "Saviour",
-     "start": 26.521,
+     "start": 29.221,
      "key": true
     },
     {
      "text": "has",
-     "start": 26.916,
+     "start": 29.616,
      "key": false
     }
    ]
   },
   {
-   "start": 27.124,
-   "end": 28.214,
+   "start": 29.824,
+   "end": 30.914,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "been",
-     "start": 27.124,
+     "start": 29.824,
      "key": false
     },
     {
      "text": "born",
-     "start": 27.379,
+     "start": 30.079,
      "key": false
     },
     {
      "text": "to",
-     "start": 27.635,
+     "start": 30.335,
      "key": false
     },
     {
      "text": "you.",
-     "start": 27.797,
+     "start": 30.497,
      "key": false
     }
    ]
   },
   {
-   "start": 28.214,
-   "end": 29.909,
+   "start": 30.914,
+   "end": 32.609,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "He",
-     "start": 28.214,
+     "start": 30.914,
      "key": false
     },
     {
      "text": "is",
-     "start": 28.377,
+     "start": 31.077,
      "key": false
     },
     {
      "text": "Christ",
-     "start": 28.539,
+     "start": 31.239,
      "key": false
     },
     {
      "text": "the",
-     "start": 28.887,
+     "start": 31.587,
      "key": false
     },
     {
      "text": "Lord.",
-     "start": 29.096,
+     "start": 31.796,
      "key": false
     }
    ]
   },
   {
-   "start": 30.259,
-   "end": 31.795,
+   "start": 32.959,
+   "end": 34.495,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "His",
-     "start": 30.259,
+     "start": 32.959,
      "key": false
     },
     {
      "text": "name",
-     "start": 30.536,
+     "start": 33.236,
      "key": false
     },
     {
      "text": "is",
-     "start": 30.874,
+     "start": 33.574,
      "key": false
     },
     {
      "text": "Emmanuel,",
-     "start": 31.089,
+     "start": 33.789,
      "key": true
     }
    ]
   },
   {
-   "start": 31.795,
-   "end": 32.871,
+   "start": 34.495,
+   "end": 35.571,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "which",
-     "start": 31.795,
+     "start": 34.495,
      "key": false
     },
     {
      "text": "means:",
-     "start": 32.195,
+     "start": 34.895,
      "key": false
     }
    ]
   },
   {
-   "start": 32.871,
-   "end": 34.327,
+   "start": 35.571,
+   "end": 37.027,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "God",
-     "start": 32.871,
+     "start": 35.571,
      "key": false
     },
     {
      "text": "with",
-     "start": 33.147,
+     "start": 35.847,
      "key": false
     },
     {
      "text": "us.",
-     "start": 33.485,
+     "start": 36.185,
      "key": false
     }
    ]
   },
   {
-   "start": 34.677,
-   "end": 36.109,
+   "start": 37.377,
+   "end": 38.809,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Christmas",
-     "start": 34.677,
+     "start": 37.377,
      "key": false
     },
     {
      "text": "is",
-     "start": 35.303,
+     "start": 38.003,
      "key": false
     },
     {
      "text": "not",
-     "start": 35.512,
+     "start": 38.212,
      "key": false
     },
     {
      "text": "just",
-     "start": 35.781,
+     "start": 38.481,
      "key": false
     }
    ]
   },
   {
-   "start": 36.109,
-   "end": 37.094,
+   "start": 38.809,
+   "end": 39.794,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "a",
-     "start": 36.109,
+     "start": 38.809,
      "key": false
     },
     {
      "text": "birthday.",
-     "start": 36.258,
+     "start": 38.958,
      "key": false
     }
    ]
   },
   {
-   "start": 37.094,
-   "end": 38.049,
+   "start": 39.794,
+   "end": 40.749,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "It",
-     "start": 37.094,
+     "start": 39.794,
      "key": false
     },
     {
      "text": "is",
-     "start": 37.303,
+     "start": 40.003,
      "key": false
     },
     {
      "text": "the",
-     "start": 37.512,
+     "start": 40.212,
      "key": false
     },
     {
      "text": "day",
-     "start": 37.781,
+     "start": 40.481,
      "key": false
     }
    ]
   },
   {
-   "start": 38.049,
-   "end": 39.422,
+   "start": 40.749,
+   "end": 42.122,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "we",
-     "start": 38.049,
+     "start": 40.749,
      "key": false
     },
     {
      "text": "remember",
-     "start": 38.258,
+     "start": 40.958,
      "key": false
     },
     {
      "text": "that",
-     "start": 38.825,
+     "start": 41.525,
      "key": false
     },
     {
      "text": "God",
-     "start": 39.154,
+     "start": 41.854,
      "key": false
     }
    ]
   },
   {
-   "start": 39.422,
-   "end": 40.557,
+   "start": 42.122,
+   "end": 43.257,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "did",
-     "start": 39.422,
+     "start": 42.122,
      "key": false
     },
     {
      "text": "not",
-     "start": 39.691,
+     "start": 42.391,
      "key": false
     },
     {
      "text": "stay",
-     "start": 39.96,
+     "start": 42.66,
      "key": false
     },
     {
      "text": "far",
-     "start": 40.288,
+     "start": 42.988,
      "key": false
     }
    ]
   },
   {
-   "start": 40.557,
-   "end": 42.697,
+   "start": 43.257,
+   "end": 45.397,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "away.",
-     "start": 40.557,
+     "start": 43.257,
      "key": false
     },
     {
      "text": "He",
-     "start": 41.153,
+     "start": 43.853,
      "key": false
     },
     {
      "text": "came",
-     "start": 41.362,
+     "start": 44.062,
      "key": false
     },
     {
      "text": "close.",
-     "start": 41.691,
+     "start": 44.391,
      "key": true
     }
    ]
   },
   {
-   "start": 43.147,
-   "end": 44.384,
+   "start": 45.847,
+   "end": 47.084,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Now,",
-     "start": 43.147,
+     "start": 45.847,
      "key": false
     },
     {
      "text": "the",
-     "start": 43.53,
+     "start": 46.23,
      "key": false
     },
     {
      "text": "date.",
-     "start": 43.795,
+     "start": 46.495,
      "key": true
     }
    ]
   },
   {
-   "start": 44.384,
-   "end": 45.798,
+   "start": 47.084,
+   "end": 48.498,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Is",
-     "start": 44.384,
+     "start": 47.084,
      "key": false
     },
     {
      "text": "the",
-     "start": 44.591,
+     "start": 47.291,
      "key": false
     },
     {
      "text": "twenty-fifth",
-     "start": 44.856,
+     "start": 47.556,
      "key": false
     },
     {
      "text": "of",
-     "start": 45.592,
+     "start": 48.292,
      "key": false
     }
    ]
   },
   {
-   "start": 45.798,
-   "end": 48.239,
+   "start": 48.498,
+   "end": 50.939,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "December",
-     "start": 45.798,
+     "start": 48.498,
      "key": false
     },
     {
      "text": "really",
-     "start": 46.358,
+     "start": 49.058,
      "key": false
     },
     {
      "text": "his",
-     "start": 46.8,
+     "start": 49.5,
      "key": false
     },
     {
      "text": "birthday?",
-     "start": 47.065,
+     "start": 49.765,
      "key": false
     }
    ]
   },
   {
-   "start": 48.489,
-   "end": 49.861,
+   "start": 51.189,
+   "end": 52.561,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "The",
-     "start": 48.489,
+     "start": 51.189,
      "key": false
     },
     {
      "text": "honest",
-     "start": 48.746,
+     "start": 51.446,
      "key": false
     },
     {
      "text": "answer:",
-     "start": 49.175,
+     "start": 51.875,
      "key": false
     }
    ]
   },
   {
-   "start": 49.861,
-   "end": 51.233,
+   "start": 52.561,
+   "end": 53.933,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "the",
-     "start": 49.861,
+     "start": 52.561,
      "key": false
     },
     {
      "text": "Bible",
-     "start": 50.118,
+     "start": 52.818,
      "key": false
     },
     {
      "text": "never",
-     "start": 50.49,
+     "start": 53.19,
      "key": true
     },
     {
      "text": "tells",
-     "start": 50.861,
+     "start": 53.561,
      "key": false
     }
    ]
   },
   {
-   "start": 51.233,
-   "end": 52.612,
+   "start": 53.933,
+   "end": 55.312,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "us",
-     "start": 51.233,
+     "start": 53.933,
      "key": false
     },
     {
      "text": "the",
-     "start": 51.433,
+     "start": 54.133,
      "key": false
     },
     {
      "text": "date.",
-     "start": 51.69,
+     "start": 54.39,
      "key": false
     }
    ]
   },
   {
-   "start": 52.862,
-   "end": 54.328,
+   "start": 55.562,
+   "end": 57.028,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "The",
-     "start": 52.862,
+     "start": 55.562,
      "key": false
     },
     {
      "text": "oldest",
-     "start": 53.149,
+     "start": 55.849,
      "key": false
     },
     {
      "text": "record",
-     "start": 53.627,
+     "start": 56.327,
      "key": false
     },
     {
      "text": "of",
-     "start": 54.105,
+     "start": 56.805,
      "key": false
     }
    ]
   },
   {
-   "start": 54.328,
-   "end": 56.304,
+   "start": 57.028,
+   "end": 59.004,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Christmas",
-     "start": 54.328,
+     "start": 57.028,
      "key": false
     },
     {
      "text": "on",
-     "start": 54.997,
+     "start": 57.697,
      "key": false
     },
     {
      "text": "the",
-     "start": 55.22,
+     "start": 57.92,
      "key": false
     },
     {
      "text": "twenty-fifth",
-     "start": 55.507,
+     "start": 58.207,
      "key": false
     }
    ]
   },
   {
-   "start": 56.304,
-   "end": 57.898,
+   "start": 59.004,
+   "end": 60.598,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "of",
-     "start": 56.304,
+     "start": 59.004,
      "key": false
     },
     {
      "text": "December",
-     "start": 56.527,
+     "start": 59.227,
      "key": false
     },
     {
      "text": "comes",
-     "start": 57.133,
+     "start": 59.833,
      "key": false
     },
     {
      "text": "from",
-     "start": 57.547,
+     "start": 60.247,
      "key": false
     }
    ]
   },
   {
-   "start": 57.898,
-   "end": 59.491,
+   "start": 60.598,
+   "end": 62.191,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Rome,",
-     "start": 57.898,
+     "start": 60.598,
      "key": true
     },
     {
      "text": "around",
-     "start": 58.376,
+     "start": 61.076,
      "key": false
     },
     {
      "text": "the",
-     "start": 58.854,
+     "start": 61.554,
      "key": false
     },
     {
      "text": "year",
-     "start": 59.141,
+     "start": 61.841,
      "key": false
     }
    ]
   },
   {
-   "start": 59.491,
-   "end": 62.04,
+   "start": 62.191,
+   "end": 64.74,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "three",
-     "start": 59.491,
+     "start": 62.191,
      "key": false
     },
     {
      "text": "hundred",
-     "start": 59.905,
+     "start": 62.605,
      "key": false
     },
     {
      "text": "and",
-     "start": 60.447,
+     "start": 63.147,
      "key": false
     },
     {
      "text": "thirty-six.",
-     "start": 60.734,
+     "start": 63.434,
      "key": false
     }
    ]
   },
   {
-   "start": 62.29,
-   "end": 63.66,
+   "start": 64.99,
+   "end": 66.36,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "So",
-     "start": 62.29,
+     "start": 64.99,
      "key": false
     },
     {
      "text": "why",
-     "start": 62.503,
+     "start": 65.203,
      "key": false
     },
     {
      "text": "that",
-     "start": 62.777,
+     "start": 65.477,
      "key": false
     },
     {
      "text": "day?",
-     "start": 63.112,
+     "start": 65.812,
      "key": false
     }
    ]
   },
   {
-   "start": 63.66,
-   "end": 66.446,
+   "start": 66.36,
+   "end": 69.146,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Historians",
-     "start": 63.66,
+     "start": 66.36,
      "key": false
     },
     {
      "text": "give",
-     "start": 64.361,
+     "start": 67.061,
      "key": false
     },
     {
      "text": "two",
-     "start": 64.695,
+     "start": 67.395,
      "key": true
     },
     {
      "text": "main",
-     "start": 64.969,
+     "start": 67.669,
      "key": false
     },
     {
      "text": "reasons.",
-     "start": 65.304,
+     "start": 68.004,
      "key": false
     }
    ]
   },
   {
-   "start": 66.596,
-   "end": 68.171,
+   "start": 69.296,
+   "end": 70.871,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "One:",
-     "start": 66.596,
+     "start": 69.296,
      "key": false
     },
     {
      "text": "the",
-     "start": 67.131,
+     "start": 69.831,
      "key": false
     },
     {
      "text": "Romans",
-     "start": 67.398,
+     "start": 70.098,
      "key": false
     },
     {
      "text": "held",
-     "start": 67.844,
+     "start": 70.544,
      "key": false
     }
    ]
   },
   {
-   "start": 68.171,
-   "end": 69.419,
+   "start": 70.871,
+   "end": 72.119,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "a",
-     "start": 68.171,
+     "start": 70.871,
      "key": false
     },
     {
      "text": "festival",
-     "start": 68.32,
+     "start": 71.02,
      "key": false
     },
     {
      "text": "for",
-     "start": 68.884,
+     "start": 71.584,
      "key": false
     },
     {
      "text": "the",
-     "start": 69.152,
+     "start": 71.852,
      "key": false
     }
    ]
   },
   {
-   "start": 69.419,
-   "end": 70.489,
+   "start": 72.119,
+   "end": 73.189,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "sun",
-     "start": 69.419,
+     "start": 72.119,
      "key": true
     },
     {
      "text": "god",
-     "start": 69.687,
+     "start": 72.387,
      "key": false
     },
     {
      "text": "on",
-     "start": 69.954,
+     "start": 72.654,
      "key": false
     },
     {
      "text": "that",
-     "start": 70.162,
+     "start": 72.862,
      "key": false
     }
    ]
   },
   {
-   "start": 70.489,
-   "end": 72.54,
+   "start": 73.189,
+   "end": 75.24,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "day.",
-     "start": 70.489,
+     "start": 73.189,
      "key": false
     },
     {
      "text": "Many",
-     "start": 71.024,
+     "start": 73.724,
      "key": false
     },
     {
      "text": "believe",
-     "start": 71.351,
+     "start": 74.051,
      "key": false
     },
     {
      "text": "Christians",
-     "start": 71.856,
+     "start": 74.556,
      "key": false
     }
    ]
   },
   {
-   "start": 72.54,
-   "end": 73.967,
+   "start": 75.24,
+   "end": 76.667,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "chose",
-     "start": 72.54,
+     "start": 75.24,
      "key": false
     },
     {
      "text": "it",
-     "start": 72.926,
+     "start": 75.626,
      "key": false
     },
     {
      "text": "to",
-     "start": 73.134,
+     "start": 75.834,
      "key": false
     },
     {
      "text": "celebrate",
-     "start": 73.343,
+     "start": 76.043,
      "key": false
     }
    ]
   },
   {
-   "start": 73.967,
-   "end": 75.72,
+   "start": 76.667,
+   "end": 78.42,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "the",
-     "start": 73.967,
+     "start": 76.667,
      "key": false
     },
     {
      "text": "true",
-     "start": 74.234,
+     "start": 76.934,
      "key": false
     },
     {
      "text": "light",
-     "start": 74.561,
+     "start": 77.261,
      "key": true
     },
     {
      "text": "instead:",
-     "start": 74.947,
+     "start": 77.647,
      "key": false
     }
    ]
   },
   {
-   "start": 75.72,
-   "end": 76.724,
+   "start": 78.42,
+   "end": 79.424,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Jesus.",
-     "start": 75.72,
+     "start": 78.42,
      "key": false
     }
    ]
   },
   {
-   "start": 76.974,
-   "end": 79.137,
+   "start": 79.674,
+   "end": 81.837,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Two:",
-     "start": 76.974,
+     "start": 79.674,
      "key": false
     },
     {
      "text": "early",
-     "start": 77.507,
+     "start": 80.207,
      "key": false
     },
     {
      "text": "Christians",
-     "start": 77.893,
+     "start": 80.593,
      "key": false
     },
     {
      "text": "believed",
-     "start": 78.574,
+     "start": 81.274,
      "key": false
     }
    ]
   },
   {
-   "start": 79.137,
-   "end": 80.619,
+   "start": 81.837,
+   "end": 83.319,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Jesus",
-     "start": 79.137,
+     "start": 81.837,
      "key": false
     },
     {
      "text": "was",
-     "start": 79.522,
+     "start": 82.222,
      "key": false
     },
     {
      "text": "conceived",
-     "start": 79.789,
+     "start": 82.489,
      "key": false
     },
     {
      "text": "on",
-     "start": 80.411,
+     "start": 83.111,
      "key": false
     }
    ]
   },
   {
-   "start": 80.619,
-   "end": 81.745,
+   "start": 83.319,
+   "end": 84.445,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "the",
-     "start": 80.619,
+     "start": 83.319,
      "key": false
     },
     {
      "text": "same",
-     "start": 80.885,
+     "start": 83.585,
      "key": false
     },
     {
      "text": "date",
-     "start": 81.211,
+     "start": 83.911,
      "key": false
     },
     {
      "text": "he",
-     "start": 81.537,
+     "start": 84.237,
      "key": false
     }
    ]
   },
   {
-   "start": 81.745,
-   "end": 83.404,
+   "start": 84.445,
+   "end": 86.104,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "died,",
-     "start": 81.745,
+     "start": 84.445,
      "key": false
     },
     {
      "text": "the",
-     "start": 82.189,
+     "start": 84.889,
      "key": false
     },
     {
      "text": "twenty-fifth",
-     "start": 82.456,
+     "start": 85.156,
      "key": false
     },
     {
      "text": "of",
-     "start": 83.197,
+     "start": 85.897,
      "key": false
     }
    ]
   },
   {
-   "start": 83.404,
-   "end": 85.33,
+   "start": 86.104,
+   "end": 88.03,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "March.",
-     "start": 83.404,
+     "start": 86.104,
      "key": true
     },
     {
      "text": "Count",
-     "start": 84.056,
+     "start": 86.756,
      "key": false
     },
     {
      "text": "nine",
-     "start": 84.441,
+     "start": 87.141,
      "key": true
     },
     {
      "text": "months,",
-     "start": 84.767,
+     "start": 87.467,
      "key": false
     }
    ]
   },
   {
-   "start": 85.33,
-   "end": 86.515,
+   "start": 88.03,
+   "end": 89.215,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "and",
-     "start": 85.33,
+     "start": 88.03,
      "key": false
     },
     {
      "text": "you",
-     "start": 85.597,
+     "start": 88.297,
      "key": false
     },
     {
      "text": "reach",
-     "start": 85.863,
+     "start": 88.563,
      "key": false
     },
     {
      "text": "the",
-     "start": 86.249,
+     "start": 88.949,
      "key": false
     }
    ]
   },
   {
-   "start": 86.515,
-   "end": 88.643,
+   "start": 89.215,
+   "end": 91.343,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "twenty-fifth",
-     "start": 86.515,
+     "start": 89.215,
      "key": false
     },
     {
      "text": "of",
-     "start": 87.256,
+     "start": 89.956,
      "key": false
     },
     {
      "text": "December.",
-     "start": 87.463,
+     "start": 90.163,
      "key": true
     }
    ]
   },
   {
-   "start": 88.893,
-   "end": 90.145,
+   "start": 91.593,
+   "end": 92.845,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "That",
-     "start": 88.893,
+     "start": 91.593,
      "key": false
     },
     {
      "text": "day",
-     "start": 89.237,
+     "start": 91.937,
      "key": false
     },
     {
      "text": "in",
-     "start": 89.519,
+     "start": 92.219,
      "key": false
     },
     {
      "text": "March",
-     "start": 89.738,
+     "start": 92.438,
      "key": false
     }
    ]
   },
   {
-   "start": 90.145,
-   "end": 91.709,
+   "start": 92.845,
+   "end": 94.409,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "is",
-     "start": 90.145,
+     "start": 92.845,
      "key": false
     },
     {
      "text": "still",
-     "start": 90.364,
+     "start": 93.064,
      "key": false
     },
     {
      "text": "celebrated",
-     "start": 90.771,
+     "start": 93.471,
      "key": false
     },
     {
      "text": "as",
-     "start": 91.49,
+     "start": 94.19,
      "key": false
     }
    ]
   },
   {
-   "start": 91.709,
-   "end": 92.961,
+   "start": 94.409,
+   "end": 95.661,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "the",
-     "start": 91.709,
+     "start": 94.409,
      "key": false
     },
     {
      "text": "Annunciation,",
-     "start": 91.991,
+     "start": 94.691,
      "key": true
     }
    ]
   },
   {
-   "start": 92.961,
-   "end": 94.338,
+   "start": 95.661,
+   "end": 97.038,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "when",
-     "start": 92.961,
+     "start": 95.661,
      "key": false
     },
     {
      "text": "the",
-     "start": 93.305,
+     "start": 96.005,
      "key": false
     },
     {
      "text": "angel",
-     "start": 93.587,
+     "start": 96.287,
      "key": false
     },
     {
      "text": "came",
-     "start": 93.993,
+     "start": 96.693,
      "key": false
     }
    ]
   },
   {
-   "start": 94.338,
-   "end": 95.533,
+   "start": 97.038,
+   "end": 98.233,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "to",
-     "start": 94.338,
+     "start": 97.038,
      "key": false
     },
     {
      "text": "Mary.",
-     "start": 94.557,
+     "start": 97.257,
      "key": false
     }
    ]
   },
   {
-   "start": 95.783,
-   "end": 97.596,
+   "start": 98.483,
+   "end": 100.296,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Many",
-     "start": 95.783,
+     "start": 98.483,
      "key": false
     },
     {
      "text": "historians",
-     "start": 96.126,
+     "start": 98.826,
      "key": false
     },
     {
      "text": "think",
-     "start": 96.845,
+     "start": 99.545,
      "key": false
     },
     {
      "text": "both",
-     "start": 97.252,
+     "start": 99.952,
      "key": true
     }
    ]
   },
   {
-   "start": 97.596,
-   "end": 99.727,
+   "start": 100.296,
+   "end": 102.427,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "reasons",
-     "start": 97.596,
+     "start": 100.296,
      "key": false
     },
     {
      "text": "played",
-     "start": 98.127,
+     "start": 100.827,
      "key": false
     },
     {
      "text": "a",
-     "start": 98.596,
+     "start": 101.296,
      "key": false
     },
     {
      "text": "part.",
-     "start": 98.752,
+     "start": 101.452,
      "key": false
     }
    ]
   },
   {
-   "start": 99.977,
-   "end": 100.987,
+   "start": 102.677,
+   "end": 103.687,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "So",
-     "start": 99.977,
+     "start": 102.677,
      "key": false
     },
     {
      "text": "is",
-     "start": 100.185,
+     "start": 102.885,
      "key": false
     },
     {
      "text": "the",
-     "start": 100.393,
+     "start": 103.093,
      "key": false
     },
     {
      "text": "date",
-     "start": 100.66,
+     "start": 103.36,
      "key": false
     }
    ]
   },
   {
-   "start": 100.987,
-   "end": 102.738,
+   "start": 103.687,
+   "end": 105.438,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "false?",
-     "start": 100.987,
+     "start": 103.687,
      "key": false
     },
     {
      "text": "The",
-     "start": 101.64,
+     "start": 104.34,
      "key": false
     },
     {
      "text": "Church",
-     "start": 101.907,
+     "start": 104.607,
      "key": false
     },
     {
      "text": "never",
-     "start": 102.352,
+     "start": 105.052,
      "key": false
     }
    ]
   },
   {
-   "start": 102.738,
-   "end": 103.807,
+   "start": 105.438,
+   "end": 106.507,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "said",
-     "start": 102.738,
+     "start": 105.438,
      "key": false
     },
     {
      "text": "it",
-     "start": 103.065,
+     "start": 105.765,
      "key": false
     },
     {
      "text": "was",
-     "start": 103.272,
+     "start": 105.972,
      "key": false
     },
     {
      "text": "his",
-     "start": 103.539,
+     "start": 106.239,
      "key": false
     }
    ]
   },
   {
-   "start": 103.807,
-   "end": 105.024,
+   "start": 106.507,
+   "end": 107.724,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "exact",
-     "start": 103.807,
+     "start": 106.507,
      "key": false
     },
     {
      "text": "birthday.",
-     "start": 104.192,
+     "start": 106.892,
      "key": false
     }
    ]
   },
   {
-   "start": 105.024,
-   "end": 105.973,
+   "start": 107.724,
+   "end": 108.673,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "It",
-     "start": 105.024,
+     "start": 107.724,
      "key": false
     },
     {
      "text": "is",
-     "start": 105.231,
+     "start": 107.931,
      "key": false
     },
     {
      "text": "the",
-     "start": 105.439,
+     "start": 108.139,
      "key": false
     },
     {
      "text": "day",
-     "start": 105.706,
+     "start": 108.406,
      "key": false
     }
    ]
   },
   {
-   "start": 105.973,
-   "end": 107.873,
+   "start": 108.673,
+   "end": 110.573,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Christians",
-     "start": 105.973,
+     "start": 108.673,
      "key": false
     },
     {
      "text": "chose",
-     "start": 106.656,
+     "start": 109.356,
      "key": true
     },
     {
      "text": "to",
-     "start": 107.042,
+     "start": 109.742,
      "key": false
     },
     {
      "text": "celebrate",
-     "start": 107.25,
+     "start": 109.95,
      "key": false
     }
    ]
   },
   {
-   "start": 107.873,
-   "end": 108.645,
+   "start": 110.573,
+   "end": 111.345,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "his",
-     "start": 107.873,
+     "start": 110.573,
      "key": false
     },
     {
      "text": "birth,",
-     "start": 108.14,
+     "start": 110.84,
      "key": false
     }
    ]
   },
   {
-   "start": 108.645,
-   "end": 109.826,
+   "start": 111.345,
+   "end": 112.526,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "together.",
-     "start": 108.645,
+     "start": 111.345,
      "key": true
     }
    ]
   },
   {
-   "start": 110.176,
-   "end": 111.579,
+   "start": 112.876,
+   "end": 114.279,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "What",
-     "start": 110.176,
+     "start": 112.876,
      "key": false
     },
     {
      "text": "matters",
-     "start": 110.527,
+     "start": 113.227,
      "key": false
     },
     {
      "text": "is",
-     "start": 111.069,
+     "start": 113.769,
      "key": false
     },
     {
      "text": "not",
-     "start": 111.292,
+     "start": 113.992,
      "key": false
     }
    ]
   },
   {
-   "start": 111.579,
-   "end": 112.664,
+   "start": 114.279,
+   "end": 115.364,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "the",
-     "start": 111.579,
+     "start": 114.279,
      "key": false
     },
     {
      "text": "day",
-     "start": 111.866,
+     "start": 114.566,
      "key": false
     },
     {
      "text": "he",
-     "start": 112.153,
+     "start": 114.853,
      "key": false
     },
     {
      "text": "was",
-     "start": 112.377,
+     "start": 115.077,
      "key": false
     }
    ]
   },
   {
-   "start": 112.664,
-   "end": 114.418,
+   "start": 115.364,
+   "end": 117.118,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "born.",
-     "start": 112.664,
+     "start": 115.364,
      "key": true
     },
     {
      "text": "What",
-     "start": 113.301,
+     "start": 116.001,
      "key": false
     },
     {
      "text": "matters",
-     "start": 113.652,
+     "start": 116.352,
      "key": false
     },
     {
      "text": "is",
-     "start": 114.194,
+     "start": 116.894,
      "key": false
     }
    ]
   },
   {
-   "start": 114.418,
-   "end": 116.266,
+   "start": 117.118,
+   "end": 118.966,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "that",
-     "start": 114.418,
+     "start": 117.118,
      "key": false
     },
     {
      "text": "he",
-     "start": 114.768,
+     "start": 117.468,
      "key": false
     },
     {
      "text": "was",
-     "start": 114.992,
+     "start": 117.692,
      "key": false
     },
     {
      "text": "born.",
-     "start": 115.279,
+     "start": 117.979,
      "key": true
     }
    ]
   },
   {
-   "start": 116.716,
-   "end": 117.791,
+   "start": 119.416,
+   "end": 120.491,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "And",
-     "start": 116.716,
+     "start": 119.416,
      "key": false
     },
     {
      "text": "in",
-     "start": 116.971,
+     "start": 119.671,
      "key": false
     },
     {
      "text": "the",
-     "start": 117.169,
+     "start": 119.869,
      "key": false
     },
     {
      "text": "lands",
-     "start": 117.423,
+     "start": 120.123,
      "key": false
     }
    ]
   },
   {
-   "start": 117.791,
-   "end": 119.234,
+   "start": 120.491,
+   "end": 121.934,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "where",
-     "start": 117.791,
+     "start": 120.491,
      "key": false
     },
     {
      "text": "Christmas",
-     "start": 118.159,
+     "start": 120.859,
      "key": false
     },
     {
      "text": "began,",
-     "start": 118.753,
+     "start": 121.453,
      "key": false
     }
    ]
   },
   {
-   "start": 119.234,
-   "end": 120.252,
+   "start": 121.934,
+   "end": 122.952,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "it",
-     "start": 119.234,
+     "start": 121.934,
      "key": false
     },
     {
      "text": "comes",
-     "start": 119.432,
+     "start": 122.132,
      "key": false
     },
     {
      "text": "in",
-     "start": 119.799,
+     "start": 122.499,
      "key": false
     },
     {
      "text": "the",
-     "start": 119.997,
+     "start": 122.697,
      "key": false
     }
    ]
   },
   {
-   "start": 120.252,
-   "end": 121.496,
+   "start": 122.952,
+   "end": 124.196,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "darkest",
-     "start": 120.252,
+     "start": 122.952,
      "key": true
     },
     {
      "text": "time",
-     "start": 120.733,
+     "start": 123.433,
      "key": false
     },
     {
      "text": "of",
-     "start": 121.044,
+     "start": 123.744,
      "key": false
     },
     {
      "text": "the",
-     "start": 121.242,
+     "start": 123.942,
      "key": false
     }
    ]
   },
   {
-   "start": 121.496,
-   "end": 122.911,
+   "start": 124.196,
+   "end": 125.611,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "year,",
-     "start": 121.496,
+     "start": 124.196,
      "key": false
     },
     {
      "text": "when",
-     "start": 121.921,
+     "start": 124.621,
      "key": false
     },
     {
      "text": "the",
-     "start": 122.232,
+     "start": 124.932,
      "key": false
     },
     {
      "text": "nights",
-     "start": 122.486,
+     "start": 125.186,
      "key": false
     }
    ]
   },
   {
-   "start": 122.911,
-   "end": 123.901,
+   "start": 125.611,
+   "end": 126.601,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "are",
-     "start": 122.911,
+     "start": 125.611,
      "key": false
     },
     {
      "text": "longest.",
-     "start": 123.165,
+     "start": 125.865,
      "key": false
     }
    ]
   },
   {
-   "start": 123.901,
-   "end": 125.665,
+   "start": 126.601,
+   "end": 128.365,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Because",
-     "start": 123.901,
+     "start": 126.601,
      "key": false
     },
     {
      "text": "Jesus",
-     "start": 124.381,
+     "start": 127.081,
      "key": false
     },
     {
      "text": "said:",
-     "start": 124.749,
+     "start": 127.449,
      "key": false
     }
    ]
   },
   {
-   "start": 125.715,
-   "end": 126.544,
+   "start": 128.415,
+   "end": 129.244,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "I",
-     "start": 125.715,
+     "start": 128.415,
      "key": false
     },
     {
      "text": "am",
-     "start": 125.837,
+     "start": 128.537,
      "key": false
     },
     {
      "text": "the",
-     "start": 126.007,
+     "start": 128.707,
      "key": false
     },
     {
      "text": "light",
-     "start": 126.227,
+     "start": 128.927,
      "key": true
     }
    ]
   },
   {
-   "start": 126.544,
-   "end": 127.821,
+   "start": 129.244,
+   "end": 130.521,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "of",
-     "start": 126.544,
+     "start": 129.244,
      "key": false
     },
     {
      "text": "the",
-     "start": 126.715,
+     "start": 129.415,
      "key": false
     },
     {
      "text": "world.",
-     "start": 126.934,
+     "start": 129.634,
      "key": false
     }
    ]
   },
   {
-   "start": 128.271,
-   "end": 129.443,
+   "start": 130.971,
+   "end": 132.143,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "For",
-     "start": 128.271,
+     "start": 130.971,
      "key": false
     },
     {
      "text": "God",
-     "start": 128.548,
+     "start": 131.248,
      "key": false
     },
     {
      "text": "so",
-     "start": 128.826,
+     "start": 131.526,
      "key": false
     },
     {
      "text": "loved",
-     "start": 129.042,
+     "start": 131.742,
      "key": false
     }
    ]
   },
   {
-   "start": 129.443,
-   "end": 130.245,
+   "start": 132.143,
+   "end": 132.945,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "the",
-     "start": 129.443,
+     "start": 132.143,
      "key": false
     },
     {
      "text": "world,",
-     "start": 129.72,
+     "start": 132.42,
      "key": false
     }
    ]
   },
   {
-   "start": 130.245,
-   "end": 131.417,
+   "start": 132.945,
+   "end": 134.117,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "that",
-     "start": 130.245,
+     "start": 132.945,
      "key": false
     },
     {
      "text": "he",
-     "start": 130.584,
+     "start": 133.284,
      "key": false
     },
     {
      "text": "gave",
-     "start": 130.8,
+     "start": 133.5,
      "key": true
     },
     {
      "text": "his",
-     "start": 131.139,
+     "start": 133.839,
      "key": false
     }
    ]
   },
   {
-   "start": 131.417,
-   "end": 132.867,
+   "start": 134.117,
+   "end": 135.567,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "one",
-     "start": 131.417,
+     "start": 134.117,
      "key": false
     },
     {
      "text": "and",
-     "start": 131.695,
+     "start": 134.395,
      "key": false
     },
     {
      "text": "only",
-     "start": 131.972,
+     "start": 134.672,
      "key": false
     },
     {
      "text": "Son.",
-     "start": 132.311,
+     "start": 135.011,
      "key": false
     }
    ]
   },
   {
-   "start": 132.867,
-   "end": 134.162,
+   "start": 135.567,
+   "end": 136.862,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "That",
-     "start": 132.867,
+     "start": 135.567,
      "key": false
     },
     {
      "text": "was",
-     "start": 133.206,
+     "start": 135.906,
      "key": false
     },
     {
      "text": "the",
-     "start": 133.484,
+     "start": 136.184,
      "key": false
     },
     {
      "text": "first",
-     "start": 133.761,
+     "start": 136.461,
      "key": false
     }
    ]
   },
   {
-   "start": 134.162,
-   "end": 135.777,
+   "start": 136.862,
+   "end": 138.477,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Christmas",
-     "start": 134.162,
+     "start": 136.862,
      "key": false
     },
     {
      "text": "gift.",
-     "start": 134.81,
+     "start": 137.51,
      "key": true
     }
    ]
   },
   {
-   "start": 137.927,
-   "end": 139.043,
+   "start": 140.627,
+   "end": 141.743,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "Merry",
-     "start": 137.927,
+     "start": 140.627,
      "key": true
     },
     {
      "text": "Christmas.",
-     "start": 138.264,
+     "start": 140.964,
      "key": false
     }
    ]
   },
   {
-   "start": 139.043,
-   "end": 140.794,
+   "start": 141.743,
+   "end": 143.494,
    "tempter": false,
    "god": false,
    "words": [
     {
      "text": "May",
-     "start": 139.043,
+     "start": 141.743,
      "key": false
     },
     {
      "text": "God",
-     "start": 139.276,
+     "start": 141.976,
      "key": false
     },
     {
      "text": "be",
-     "start": 139.51,
+     "start": 142.21,
      "key": false
     },
     {
      "text": "with",
-     "start": 139.692,
+     "start": 142.392,
      "key": false
     },
     {
      "text": "you.",
-     "start": 139.977,
+     "start": 142.677,
      "key": false
     }
    ]
@@ -4322,128 +4322,128 @@
  ],
  "lines": [
   {
-   "start": 0.5,
-   "end": 9.82,
+   "start": 3.2,
+   "end": 12.52,
    "text": "Every December, Christians all over the world celebrate Christmas. But why? And was Jesus really born on the twenty-fifth of December?",
    "tempter": false
   },
   {
-   "start": 10.42,
-   "end": 12.372,
+   "start": 13.12,
+   "end": 15.072,
    "text": "First: why do we celebrate?",
    "tempter": false
   },
   {
-   "start": 12.772,
-   "end": 16.993,
+   "start": 15.472,
+   "end": 19.693,
    "text": "Because on that night in Bethlehem, God became one of us.",
    "tempter": false
   },
   {
-   "start": 17.493,
-   "end": 21.523,
+   "start": 20.193,
+   "end": 24.223,
    "text": "John wrote: The Word became flesh, and lived among us.",
    "tempter": false
   },
   {
-   "start": 22.023,
-   "end": 29.659,
+   "start": 24.723,
+   "end": 32.359,
    "text": "Do not be afraid. I bring you good news of great joy for all the people. Today a Saviour has been born to you. He is Christ the Lord.",
    "tempter": false
   },
   {
-   "start": 30.259,
-   "end": 34.077,
+   "start": 32.959,
+   "end": 36.777,
    "text": "His name is Emmanuel, which means: God with us.",
    "tempter": false
   },
   {
-   "start": 34.677,
-   "end": 42.447,
+   "start": 37.377,
+   "end": 45.147,
    "text": "Christmas is not just a birthday. It is the day we remember that God did not stay far away. He came close.",
    "tempter": false
   },
   {
-   "start": 43.147,
-   "end": 47.989,
+   "start": 45.847,
+   "end": 50.689,
    "text": "Now, the date. Is the twenty-fifth of December really his birthday?",
    "tempter": false
   },
   {
-   "start": 48.489,
-   "end": 52.362,
+   "start": 51.189,
+   "end": 55.062,
    "text": "The honest answer: the Bible never tells us the date.",
    "tempter": false
   },
   {
-   "start": 52.862,
-   "end": 61.79,
+   "start": 55.562,
+   "end": 64.49,
    "text": "The oldest record of Christmas on the twenty-fifth of December comes from Rome, around the year three hundred and thirty-six.",
    "tempter": false
   },
   {
-   "start": 62.29,
-   "end": 66.196,
+   "start": 64.99,
+   "end": 68.896,
    "text": "So why that day? Historians give two main reasons.",
    "tempter": false
   },
   {
-   "start": 66.596,
-   "end": 76.474,
+   "start": 69.296,
+   "end": 79.174,
    "text": "One: the Romans held a festival for the sun god on that day. Many believe Christians chose it to celebrate the true light instead: Jesus.",
    "tempter": false
   },
   {
-   "start": 76.974,
-   "end": 88.393,
+   "start": 79.674,
+   "end": 91.093,
    "text": "Two: early Christians believed Jesus was conceived on the same date he died, the twenty-fifth of March. Count nine months, and you reach the twenty-fifth of December.",
    "tempter": false
   },
   {
-   "start": 88.893,
-   "end": 95.283,
+   "start": 91.593,
+   "end": 97.983,
    "text": "That day in March is still celebrated as the Annunciation, when the angel came to Mary.",
    "tempter": false
   },
   {
-   "start": 95.783,
-   "end": 99.477,
+   "start": 98.483,
+   "end": 102.177,
    "text": "Many historians think both reasons played a part.",
    "tempter": false
   },
   {
-   "start": 99.977,
-   "end": 109.576,
+   "start": 102.677,
+   "end": 112.276,
    "text": "So is the date false? The Church never said it was his exact birthday. It is the day Christians chose to celebrate his birth, together.",
    "tempter": false
   },
   {
-   "start": 110.176,
-   "end": 116.016,
+   "start": 112.876,
+   "end": 118.716,
    "text": "What matters is not the day he was born. What matters is that he was born.",
    "tempter": false
   },
   {
-   "start": 116.716,
-   "end": 125.415,
+   "start": 119.416,
+   "end": 128.115,
    "text": "And in the lands where Christmas began, it comes in the darkest time of the year, when the nights are longest. Because Jesus said:",
    "tempter": false
   },
   {
-   "start": 125.715,
-   "end": 127.571,
+   "start": 128.415,
+   "end": 130.271,
    "text": "I am the light of the world.",
    "tempter": false
   },
   {
-   "start": 128.271,
-   "end": 135.527,
+   "start": 130.971,
+   "end": 138.227,
    "text": "For God so loved the world, that he gave his one and only Son. That was the first Christmas gift.",
    "tempter": false
   },
   {
-   "start": 136.227,
-   "end": 140.544,
+   "start": 138.927,
+   "end": 143.244,
    "text": "Merry Christmas. May God be with you.",
    "tempter": false
   }

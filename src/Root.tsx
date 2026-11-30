@@ -52,6 +52,7 @@ import {Ep16Cover} from './v23/Cover';
 import {XmasTall, XMAS_DUR, XMAS_DUR_BDY} from './v102/Xmas';
 import {XmasCover} from './v102/Cover';
 import {VerseTall, VERSE_DUR} from './v103/Verse';
+import {XmasPastel, XMASP_DUR, XMASP_DUR_BDY} from './v102/Pastel';
 import {MuayLong, MuayTall, MuayShort, MUAY_LONG_DUR, MUAY_SHORT_DUR} from './v7/Muay';
 
 export const RemotionRoot: React.FC = () => (
@@ -187,6 +188,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Special3CoverBdy" component={XmasCover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'bdy' as const}} />
     {/* Word of God 1: Joshua 1:9 (pastel hand-drawn verse film), TikTok only */}
     <Composition id="VerseTall" component={VerseTall} durationInFrames={Math.ceil(VERSE_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'en' as const}} />
+    <Composition id="XmasPastel" component={XmasPastel} durationInFrames={Math.ceil(XMASP_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'en' as const}} />
+    <Composition id="XmasPastelBdy" component={XmasPastel} durationInFrames={Math.ceil(XMASP_DUR_BDY * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'bdy' as const}} />
     <Composition id="MuayStyle" component={MuayStyle} durationInFrames={3} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="Test3D" component={Test3D} durationInFrames={30} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="RigTest" component={RigTest} durationInFrames={30} fps={FPS} width={1920} height={1080} />
