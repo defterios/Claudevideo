@@ -359,8 +359,32 @@ LINES16 = [  # episode 16 (clean take; "Nuna koih" recorded separately and appen
     ("Jaga-jaga nya. Doi nyaa de puan sinie Onu Pingituong rie neg.", 95.45, 99.15, ["Jagajaga"], {"watch": "Jaga-jaga"}),
     ("Nuna koih suo part 17.", 103.1, 104.9, ["Nuna"], {}),
 ]
+LINES95 = [  # special 3: Christmas (denoised; lines 16-17 taken from the creator's re-record at 122-138 s, first attempts skipped)
+    ("Stiap buran 12, otte Kristian ni ribuo dunia nyamut Krismas. Pak oni ruban eh? Ju tek keh Jesus en eh obuoh branak dang 25 onu buran 12?", 6.6, 15.05, ["Krismas", "oni"], {"why": "oni", "december": "12#2"}),
+    ("Sibayuh inuh, oni wat otte nyamut?", 15.5, 17.8, ["oni"], {"why": "oni"}),
+    ("Ngaruom takar dang Bethlehem, Topa meh muun ke tana duoh otte.", 18.4, 21.65, ["Topa", "otte"], {"god": "Topa", "us": "otte"}),
+    ("John nang: Pingunang meh jagin misia, ju meh idip daang ruk otte misia.", 22.1, 26.5, ["misia"], {"flesh": "misia"}),
+    ("", 27.1, 34.85, ["paguh", "Pinubuos"], {"joy": "paguh", "saviour": "Pinubuos"}),
+    ("Aden eh Emmanuel, roti eh: Topa ogi duoh ingan.", 35.4, 38.3, ["Emmanuel"], {}),
+    ("Krismas ideh di eh onu branak sija. Inuh geh onu pinginatong nudu Topa de ideh di eh rie buu juo. Pak eh makin sinek duoh otte.", 39.25, 46.4, ["sinek"], {"close": "sinek"}),
+    ("Jadi, bonar keh 25 onuburan 12 inuh onu Yeh meh obuoh branak?", 47.0, 50.95, ["onuburan"], {"date": "onuburan"}),
+    ("Sibonar eh neh: Bible doi pronah sobut onu buran Jesus meh obuoh branak.", 51.65, 55.95, ["pronah"], {"never": "pronah"}),
+    ("Rekod paring awal pasal onu Krismas neh neg suo Rome. 25 onuburan 12, sowa 336.", 56.2, 62.25, ["Rome", "336"], {}),
+    ("Ju oni wat onuburan itih? Pakar sjarah ogi ngin 2 sobab.", 62.75, 66.4, ["2"], {"two": "2"}),
+    ("Sobab de 1: Bala Roman nyamut onu ayuh Tuhan botenonu eh dang onu de samah. Pak eh boge nya bisaya nang kaum Kristian piris onu inuh ngan eh nyamut jawa dunia de sibotul eh.", 67.0, 76.65, ["botenonu", "jawa"], {"sun": "botenonu", "light": "jawa"}),
+    ("Sobab no. 2: Kaum Kristian de awar bisaya nang Jesus meh obuoh nai dang onu de samah Yeh meh kobes, 25 onuburan 3. Ngira ke dopan 9 buran, ingan meh neg ke 25 onuburan 12.", 77.25, 87.8, ["3", "9", "12"], {"march": "3", "nine": "9", "december": "12"}),
+    ("Inuh ruban 25 onuburan 3 masih te nyamut onu Annunciation, takar malaikat meh neg nudu Mary.", 88.95, 94.45, ["Annunciation"], {}),
+    ("Boge pakar sjarah bisaya nang itih mungkin ruban te nyamut dang onuburan inuh.", 95.2, 99.0, ["bisaya"], {"both": "bisaya"}),
+    ("Ju botur keh ideh onuburan itih? Grija doi pronah sobut nang inuh leh onu Yeh obuoh branak. Pak eh inuh onu otte Kristian pirih, ngan te bisamah nyamut onu ayuh Yeh.", 122.35, 131.3, ["pirih", "bisamah"], {"chose": "pirih", "together": "bisamah"}),
+    ("Jadi doi hal asa otte doi puan sinie Jesus obuoh branak. Pak otte mesti rie puan Yeh meh obuoh branak.", 132.15, 137.95, ["branak"], {"born": "branak#2"}),
+    ("Ruban tana takar Krismas meh die obuoh nyamut, yereh tana de onu ngaruom eh robih tui suo onu jawa eh. Sobab Jesus meh nang:", 138.45, 145.5, ["ngaruom"], {"darkest": "ngaruom"}),
+    ("Oku leh Jawa de pijawa otin pikir misia dang dunia.", 145.9, 148.95, ["Jawa"], {"light": "Jawa"}),
+    ("Topa tek-tek eh nyayang otte misia, sapai Yeh ngin Onak Tomo eh duoh otte. Inuh leh bua tongan Krismas de kasen-kasen die suo suo dep te de dunia.", 150.0, 158.3, ["ngin", "bua"], {"gave": "ngin", "gift": "bua"}),
+    ("Merry Christmas. Sa Topa ogi duoh ingan.", 158.95, 161.6, ["Merry"], {"merry": "Merry"}),
+]
 # (episode, line index) -> parts: (text, raw start, raw end, voice effect or None for the narrator)
 PARTS = {
+    (95, 4): [("Ma ingan toru. Oku toban brita de paguh suo suo ingan. Onu itih Pinubuos meh obuoh branak. Yeh inuh reh Tuhan Kristus.", 27.1, 34.85, "angel")],
     (16, 1): [("Mistar, patut keh ideh nya bayar sukie nudu Caesar?", 8.05, 10.55, "pharisee")],
     (16, 3): [("Caesar.", 16.05, 16.6, "pharisee")],
     (16, 12): [("Mistar, duok ninga! Mun kona romin de munu! Mun jongon batuh sinung eh!", 76.6, 80.8, "disciple")],
@@ -440,6 +464,7 @@ VOICE_FX = {  # character voices (ffmpeg chains); the narrator stays natural
     "blind": "rubberband=pitch=1.1:formant=preserved,highpass=f=180,equalizer=f=2200:t=q:w=1:g=3",
     "peter": "rubberband=pitch=0.94:formant=preserved,lowshelf=f=160:g=2,equalizer=f=2400:t=q:w=1:g=2",
     "pharisee": "rubberband=pitch=0.84:formant=preserved,highpass=f=220,lowpass=f=4200,equalizer=f=1300:t=q:w=0.8:g=7,equalizer=f=300:t=q:w=1:g=-4,aecho=0.8:0.4:45:0.18",
+    "angel": "chorus=0.6:0.85:40|62:0.3|0.25:0.3|0.45:1.6|2.1,aecho=0.85:0.6:90|180:0.25|0.14,highshelf=f=5000:g=2",
     "young": "rubberband=pitch=1.12:formant=preserved,highpass=f=200,equalizer=f=3000:t=q:w=1:g=2",
     "crowd": "asplit=3[a][b][c];[b]rubberband=pitch=0.92:formant=preserved,adelay=35,volume=0.55[b2];[c]rubberband=pitch=1.08:formant=preserved,adelay=60,volume=0.5[c2];[a][b2][c2]amix=inputs=3:normalize=0,aecho=0.8:0.5:70:0.2",
     "disciple": "rubberband=pitch=1.06:formant=preserved,highpass=f=160,equalizer=f=2600:t=q:w=1:g=3",
@@ -487,6 +512,8 @@ if EP == 94:
     LINES = LINES94
 if EP == 16:
     LINES = LINES16
+if EP == 95:
+    LINES = LINES95
 if EP == 3:
     LINES = LINES3
     EXTRA_PAUSE = {3: 0.4, 4: 0.8, 6: 0.8}
@@ -510,6 +537,8 @@ if EP == 11:
     TH = -34
 if EP == 93:
     TH = -43
+if EP == 95:
+    TH = -40
 if EP == 12:
     TH = -43
 # Episode 1, second recording (TAKE=2): denoised first (ffmpeg highpass=f=90,afftdn=nr=18:nf=-38:tn=1), noisier room,

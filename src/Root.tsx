@@ -49,6 +49,8 @@ import {DeadTall, DEAD_DUR, DEAD_DUR_BDY} from './v101/Dead';
 import {DeadCover} from './v101/Cover';
 import {EverythingTall, EVERY_DUR, EVERY_DUR_BDY} from './v23/Everything';
 import {Ep16Cover} from './v23/Cover';
+import {XmasTall, XMAS_DUR, XMAS_DUR_BDY} from './v102/Xmas';
+import {XmasCover} from './v102/Cover';
 import {MuayLong, MuayTall, MuayShort, MUAY_LONG_DUR, MUAY_SHORT_DUR} from './v7/Muay';
 
 export const RemotionRoot: React.FC = () => (
@@ -177,6 +179,11 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="EverythingTallBdy" component={EverythingTall} durationInFrames={Math.ceil(EVERY_DUR_BDY * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{bed: 0.95, lang: 'bdy' as const}} />
     <Composition id="Ep16CoverEn" component={Ep16Cover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'en' as const}} />
     <Composition id="Ep16CoverBdy" component={Ep16Cover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'bdy' as const}} />
+    {/* Jesus series, Special 3: Why Christmas? Why December 25?, TikTok only */}
+    <Composition id="XmasTall" component={XmasTall} durationInFrames={Math.ceil(XMAS_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{bed: 0.95}} />
+    <Composition id="XmasTallBdy" component={XmasTall} durationInFrames={Math.ceil(XMAS_DUR_BDY * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{bed: 0.95, lang: 'bdy' as const}} />
+    <Composition id="Special3CoverEn" component={XmasCover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'en' as const}} />
+    <Composition id="Special3CoverBdy" component={XmasCover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'bdy' as const}} />
     <Composition id="MuayStyle" component={MuayStyle} durationInFrames={3} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="Test3D" component={Test3D} durationInFrames={30} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="RigTest" component={RigTest} durationInFrames={30} fps={FPS} width={1920} height={1080} />

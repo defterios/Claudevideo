@@ -29,5 +29,5 @@ LINES = [
     ("dark",     "And in the lands where Christmas began, it comes in the darkest time of the year, when the nights are longest. Because Jesus said:", N, 0.88, 0.3, ["darkest"]),
     ("light",    "I am the light of the world.",                                                       J, 0.82, 0.7, ["light"]),
     ("gift",     "For God so loved the world, that he gave his one and only Son. That was the first Christmas gift.", N, 0.86, 0.7, ["gave", "gift"]),
-    ("end",      "Merry Christmas. Share this with someone you love.",                                 N, 0.95, 1.0, ["Merry"]),
+    ("end",      "Merry Christmas. May God be with you.",                                 N, 0.95, 1.0, ["Merry"]),
 ]
