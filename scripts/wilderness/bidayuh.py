@@ -583,7 +583,21 @@ def tighten(x, cap=0.42):
             i = j
         else:
             i += 1
-    return x[keep]
+    # join the kept pieces with a short crossfade so no splice can click
+    out = []; i = 0; n = len(x); xf = int(0.008 * SR)
+    while i < n:
+        if keep[i]:
+            j = i
+            while j < n and keep[j]: j += 1
+            piece = x[i:j].copy()
+            if out and len(piece) > xf and len(out[-1]) > xf:
+                r = np.linspace(0, 1, xf, dtype=np.float32)
+                out[-1][-xf:] = out[-1][-xf:] * (1 - r) + piece[:xf] * r
+                piece = piece[xf:]
+            out.append(piece); i = j
+        else:
+            i += 1
+    return np.concatenate(out) if out else x[:0]
 
 def fade(x, ms=12):
     n = int(ms / 1000 * SR); f = np.linspace(0, 1, n, dtype=np.float32)
@@ -595,7 +609,10 @@ def clip(s, e, src=None):
     for cs, ce in reversed(CUTS.get(EP, [])):
         if src is None and s - 0.06 < cs and ce < e + 0.1:
             i0, i1 = int((cs - s + 0.06) * SR), int((ce - s + 0.06) * SR)
-            x = np.concatenate([x[:i0], x[i1:]])
+            xf = int(0.008 * SR); r = np.linspace(0, 1, xf, dtype=np.float32)
+            head, tail = x[:i0].copy(), x[i1:]
+            head[-xf:] = head[-xf:] * (1 - r) + tail[:xf] * r
+            x = np.concatenate([head, tail[xf:]])
     d = env_db(x); v = np.nonzero(d > TH)[0]  # trim to first/last voiced frame
     x = x[max(0, v[0] * H - int(0.05 * SR)): min(len(x), (v[-1] + 1) * H + int(0.12 * SR))]
     return fade(tighten(x))

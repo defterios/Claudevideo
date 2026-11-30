@@ -130,6 +130,13 @@ tmp = os.path.join(bd, "bed.wav")
 with wave.open(tmp, "wb") as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((bed * 32767).astype(np.int16).tobytes())
 subprocess.check_call(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-b:a", "160k", os.path.join(ROOT, f"{PUB}/bed{OUT}.mp3")])
-subprocess.check_call(["ffmpeg", "-loglevel", "error", "-y", "-i", os.path.join(bd, "voice.wav"), "-af",
-    ("highpass=f=70," + ("agate=threshold=0.02:ratio=3:range=0.25:attack=5:release=150,equalizer=f=300:t=q:w=1:g=-3,equalizer=f=3200:t=q:w=1.2:g=3.5,deesser=i=0.4," if os.environ.get("CLEAR") else "") + "acompressor=threshold=-18dB:ratio=3:attack=8:release=120:makeup=3,loudnorm=I=-14:TP=-1.5:LRA=7"), "-ar", "44100", "-b:a", "160k", os.path.join(ROOT, f"{PUB}/voice{OUT}.mp3")])
+# voice: clean-up chain, then ONE fixed gain to -14 LUFS (measured) + a safety limiter.
+# (single-pass dynamic loudnorm could over-boost a quiet ending and buzz on the next syllable)
+_chain = "highpass=f=70," + ("agate=threshold=0.02:ratio=3:range=0.25:attack=5:release=150,equalizer=f=300:t=q:w=1:g=-3,equalizer=f=3200:t=q:w=1.2:g=3.5,deesser=i=0.4," if os.environ.get("CLEAR") else "") + "acompressor=threshold=-18dB:ratio=3:attack=8:release=120:makeup=3"
+_vtmp = os.path.join(bd, "voice_chain.wav")
+subprocess.check_call(["ffmpeg", "-loglevel", "error", "-y", "-i", os.path.join(bd, "voice.wav"), "-af", _chain, "-ar", "44100", _vtmp])
+_m = subprocess.run(["ffmpeg", "-i", _vtmp, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+_I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", _m)[-1])
+subprocess.check_call(["ffmpeg", "-loglevel", "error", "-y", "-i", _vtmp, "-af", f"volume={-14 - _I:.2f}dB,aresample=176400,alimiter=limit=0.84:attack=1:release=60:level=disabled,aresample=44100",
+    "-b:a", "160k", os.path.join(ROOT, f"{PUB}/voice{OUT}.mp3")])
 print("ok", DUR)
