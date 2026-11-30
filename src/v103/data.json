@@ -1,0 +1,463 @@
+{
+ "duration": 27.28,
+ "scenes": [
+  {
+   "id": "have",
+   "start": 0.0,
+   "segs": [
+    3.2
+   ],
+   "w": {
+    "have": 3.2,
+    "not": 3.6,
+    "i": 3.928,
+    "commanded": 4.11,
+    "thee": 4.874
+   },
+   "end": 6.222,
+   "ws": [
+    [
+     "have",
+     3.2
+    ],
+    [
+     "not",
+     3.6
+    ],
+    [
+     "i",
+     3.928
+    ],
+    [
+     "commanded",
+     4.11
+    ],
+    [
+     "thee",
+     4.874
+    ]
+   ]
+  },
+  {
+   "id": "strong",
+   "start": 6.222,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "be": 0.28,
+    "strong": 0.549,
+    "and": 1.281,
+    "of": 1.628,
+    "a": 1.897,
+    "good": 2.09,
+    "courage": 2.513
+   },
+   "end": 10.11,
+   "ws": [
+    [
+     "be",
+     0.28
+    ],
+    [
+     "strong",
+     0.549
+    ],
+    [
+     "and",
+     1.281
+    ],
+    [
+     "of",
+     1.628
+    ],
+    [
+     "a",
+     1.897
+    ],
+    [
+     "good",
+     2.09
+    ],
+    [
+     "courage",
+     2.513
+    ]
+   ]
+  },
+  {
+   "id": "afraid",
+   "start": 10.11,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "be": 0.28,
+    "not": 0.544,
+    "afraid": 0.884,
+    "neither": 1.6,
+    "be2": 2.242,
+    "thou": 2.506,
+    "dismayed": 2.921
+   },
+   "end": 14.807,
+   "ws": [
+    [
+     "be",
+     0.28
+    ],
+    [
+     "not",
+     0.544
+    ],
+    [
+     "afraid",
+     0.884
+    ],
+    [
+     "neither",
+     1.6
+    ],
+    [
+     "be",
+     2.242
+    ],
+    [
+     "thou",
+     2.506
+    ],
+    [
+     "dismayed",
+     2.921
+    ]
+   ]
+  },
+  {
+   "id": "lord",
+   "start": 14.807,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "for": 0.28,
+    "the": 0.646,
+    "lord": 1.013,
+    "thy": 1.461,
+    "god": 1.828,
+    "is": 2.194,
+    "with": 2.48,
+    "thee": 2.928
+   },
+   "end": 18.966,
+   "ws": [
+    [
+     "for",
+     0.28
+    ],
+    [
+     "the",
+     0.646
+    ],
+    [
+     "lord",
+     1.013
+    ],
+    [
+     "thy",
+     1.461
+    ],
+    [
+     "god",
+     1.828
+    ],
+    [
+     "is",
+     2.194
+    ],
+    [
+     "with",
+     2.48
+    ],
+    [
+     "thee",
+     2.928
+    ]
+   ]
+  },
+  {
+   "id": "goest",
+   "start": 18.966,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "whithersoever": 0.28,
+    "thou": 1.652,
+    "goest": 2.173
+   },
+   "end": 27.28,
+   "ws": [
+    [
+     "whithersoever",
+     0.28
+    ],
+    [
+     "thou",
+     1.652
+    ],
+    [
+     "goest",
+     2.173
+    ]
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "start": 3.2,
+   "end": 5.952,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Have",
+     "start": 3.2,
+     "key": false
+    },
+    {
+     "text": "not",
+     "start": 3.6,
+     "key": false
+    },
+    {
+     "text": "I",
+     "start": 3.928,
+     "key": false
+    },
+    {
+     "text": "commanded",
+     "start": 4.11,
+     "key": false
+    },
+    {
+     "text": "thee?",
+     "start": 4.874,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 6.502,
+   "end": 7.503,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Be",
+     "start": 6.502,
+     "key": false
+    },
+    {
+     "text": "strong,",
+     "start": 6.771,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 7.503,
+   "end": 9.74,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 7.503,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 7.85,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 8.119,
+     "key": false
+    },
+    {
+     "text": "good",
+     "start": 8.312,
+     "key": false
+    },
+    {
+     "text": "courage;",
+     "start": 8.735,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 10.39,
+   "end": 11.71,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "be",
+     "start": 10.39,
+     "key": false
+    },
+    {
+     "text": "not",
+     "start": 10.654,
+     "key": false
+    },
+    {
+     "text": "afraid,",
+     "start": 10.994,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 11.71,
+   "end": 14.437,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "neither",
+     "start": 11.71,
+     "key": false
+    },
+    {
+     "text": "be",
+     "start": 12.352,
+     "key": false
+    },
+    {
+     "text": "thou",
+     "start": 12.616,
+     "key": false
+    },
+    {
+     "text": "dismayed:",
+     "start": 13.031,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 15.087,
+   "end": 16.635,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "for",
+     "start": 15.087,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 15.453,
+     "key": false
+    },
+    {
+     "text": "LORD",
+     "start": 15.82,
+     "key": true
+    },
+    {
+     "text": "thy",
+     "start": 16.268,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 16.635,
+   "end": 18.696,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "God",
+     "start": 16.635,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 17.001,
+     "key": false
+    },
+    {
+     "text": "with",
+     "start": 17.287,
+     "key": false
+    },
+    {
+     "text": "thee,",
+     "start": 17.735,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 19.246,
+   "end": 22.53,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "whithersoever",
+     "start": 19.246,
+     "key": false
+    },
+    {
+     "text": "thou",
+     "start": 20.618,
+     "key": false
+    },
+    {
+     "text": "goest.",
+     "start": 21.139,
+     "key": true
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "start": 3.2,
+   "end": 5.702,
+   "text": "Have not I commanded thee?",
+   "tempter": false
+  },
+  {
+   "start": 6.502,
+   "end": 9.49,
+   "text": "Be strong, and of a good courage;",
+   "tempter": false
+  },
+  {
+   "start": 10.39,
+   "end": 14.187,
+   "text": "be not afraid, neither be thou dismayed:",
+   "tempter": false
+  },
+  {
+   "start": 15.087,
+   "end": 18.446,
+   "text": "for the LORD thy God is with thee,",
+   "tempter": false
+  },
+  {
+   "start": 19.246,
+   "end": 22.28,
+   "text": "whithersoever thou goest.",
+   "tempter": false
+  }
+ ]
+}
