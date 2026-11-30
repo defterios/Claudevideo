@@ -84,12 +84,17 @@ const Land: React.FC<{t: number; sun: number}> = ({t, sun}) => {
 };
 
 const VerseText: React.FC<{pages: Pg[]; t: number}> = ({pages, t}) => {
-  const p = pages.find((x) => t >= x.start - 0.05 && t < x.end + 0.35);
+  // the newest phrase wins as soon as it starts (no hold-over of the previous one), shown a touch early
+  let k = -1;
+  for (let i = 0; i < pages.length; i++) if (t >= pages[i].start - 0.15) k = i;
+  const p = k >= 0 ? pages[k] : null;
   if (!p) return null;
-  const o = interpolate(t, [p.start - 0.05, p.start + 0.2, p.end + 0.15, p.end + 0.35], [0, 1, 1, 0], cl);
+  const nextStart = k + 1 < pages.length ? pages[k + 1].start - 0.15 : Infinity;
+  if (t >= Math.min(p.end + 0.6, nextStart)) return null;
+  const o = interpolate(t, [p.start - 0.15, p.start - 0.03, p.end + 0.4, p.end + 0.6], [0, 1, 1, 0], cl);
   return (
     <div style={{opacity: o, fontFamily: 'EB Garamond', fontSize: 74, lineHeight: 1.18, textAlign: 'center', color: '#2E2824', maxWidth: 860}}>
-      {p.words.map((w, i) => { const on = t >= w.start - 0.05; return <span key={i} style={{opacity: on ? 1 : 0.28, transition: 'none', letterSpacing: w.text === 'LORD' ? 4 : 0, fontSize: w.text === 'LORD' ? 60 : 74}}>{w.text}{i < p.words.length - 1 ? ' ' : ''}</span>; })}
+      {p.words.map((w, i) => { const on = t >= w.start - 0.08; return <span key={i} style={{opacity: on ? 1 : 0.28, transition: 'none', letterSpacing: w.text === 'LORD' ? 4 : 0, fontSize: w.text === 'LORD' ? 60 : 74}}>{w.text}{i < p.words.length - 1 ? ' ' : ''}</span>; })}
     </div>
   );
 };

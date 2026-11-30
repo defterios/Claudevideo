@@ -32,7 +32,7 @@ loop = sum(b for _, b in MEL) * BEAT
 # loudness curve: soft under the narration, swelling over the last third, full on the end card
 ed = S["end"]["start"]
 def lvl(t0):
-    if t0 >= ed - 0.3: return 1.0
+    if t0 >= ed - 0.3: return 0.85
     f = t0 / max(1.0, ed)
     return 0.5 + 0.5 * max(0.0, (f - 0.6) / 0.4) ** 1.3
 music = np.zeros(N, np.float32)
@@ -53,9 +53,11 @@ while t0 < DUR:
             for f in ch: put(pluck(f * 2, 0.4), bt + j * BEAT, 0.13 * lvl(bt))
         for j in range(3): put(jingle(), bt + j * BEAT, (0.35 if j == 0 else 0.22) * lvl(bt))
     t0 += loop
+music *= np.clip((DUR - 0.15 - tt) / 3.0, 0, 1).astype(np.float32)
+music *= np.float32(min(1.0, 2.2 / max(1e-6, float(np.abs(music).max()))))  # cap the carol's peaks so the mix never saturates  # gentle fade so the carol ends cleanly (no cut-off click)
 add(music, 0.12)
 # warm sparkle on key joyful words and a bright finale
 for sid, w in (("became", "god"), ("angel", "joy"), ("emmanuel", "emmanuel"), ("light", "light"), ("gift", "gift")):
     t = W_(sid, w)
     if t is not None: place(swell(0.7, 500, 9000), t - 0.65, 0.025); add(shim * env(t, t + 2.5, 0.1, 1.5), 0.02)
-add(shim * env(ed - 0.5, DUR, 0.5, 1.5), 0.03)
+add(shim * env(ed - 0.5, DUR - 0.2, 0.5, 2.5), 0.03)

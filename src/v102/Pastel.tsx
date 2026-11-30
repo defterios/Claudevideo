@@ -172,12 +172,17 @@ const S: Record<string, React.FC<P>> = {
 
 const NIGHT = new Set(['became', 'word', 'angel', 'emmanuel', 'close', 'born', 'dark']);
 const Caption: React.FC<{pages: Pg[]; t: number; night?: boolean}> = ({pages, t, night}) => {
-  const p = pages.find((x) => t >= x.start - 0.05 && t < x.end + 0.35);
+  // the newest phrase wins as soon as it starts (no hold-over of the previous one), shown a touch early
+  let k = -1;
+  for (let i = 0; i < pages.length; i++) if (t >= pages[i].start - 0.15) k = i;
+  const p = k >= 0 ? pages[k] : null;
   if (!p) return null;
-  const o = interpolate(t, [p.start - 0.05, p.start + 0.2, p.end + 0.15, p.end + 0.35], [0, 1, 1, 0], cl);
+  const nextStart = k + 1 < pages.length ? pages[k + 1].start - 0.15 : Infinity;
+  if (t >= Math.min(p.end + 0.6, nextStart)) return null;
+  const o = interpolate(t, [p.start - 0.15, p.start - 0.03, p.end + 0.4, p.end + 0.6], [0, 1, 1, 0], cl);
   return (
     <div style={{opacity: o, fontFamily: 'EB Garamond', fontSize: 72, lineHeight: 1.18, textAlign: 'center', color: night ? '#F5EFE6' : '#2E2824', maxWidth: 900}}>
-      {p.words.map((w, i) => { const on = t >= w.start - 0.05; return <span key={i} style={{opacity: on ? 1 : 0.28, color: w.key ? (night ? '#F2C46A' : '#B9862A') : night ? '#F5EFE6' : '#2E2824', fontWeight: w.key ? 500 : 400, fontStyle: w.key ? 'italic' : 'normal'}}>{w.text}{i < p.words.length - 1 ? ' ' : ''}</span>; })}
+      {p.words.map((w, i) => { const on = t >= w.start - 0.08; return <span key={i} style={{opacity: on ? 1 : 0.28, color: w.key ? (night ? '#F2C46A' : '#B9862A') : night ? '#F5EFE6' : '#2E2824', fontWeight: w.key ? 500 : 400, fontStyle: w.key ? 'italic' : 'normal'}}>{w.text}{i < p.words.length - 1 ? ' ' : ''}</span>; })}
     </div>
   );
 };
