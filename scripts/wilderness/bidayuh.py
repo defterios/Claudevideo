@@ -382,8 +382,57 @@ LINES95 = [  # special 3: Christmas — full re-record (Bible_special_3.m4a, den
     ("Topa tek-tek eh nyayang otte misia, sapai Yeh ngin Onak Tomo eh duoh otte. Inuh leh bua tongan Krismas de kasen-kasen die suo suo dep te de dunia.", 126.42, 135.3, ["ngin", "bua"], {"gave": "ngin", "gift": "bua"}),
     ("Merry Christmas. Sa Topa ogi duoh ingan.", 135.47, 139.6, ["Merry"], {"merry": "Merry"}),
 ]
+LINES17 = [  # episode 17 (denoised; line 9 = the creator's final retake at 67.6 s, first read + stutter at 56-66 s skipped)
+    ("2 onu sibayuh Onu Ayuh Paska, kipara padri meh bipokat karik oran ngan eh rie noku nakap Jesus.", 2.4, 8.2, ["nakap"], {"arrest": "nakap"}),
+    ("Daang Bethany, ogi dayung neg toban ni jobur nyuo onar de boye maar roga eh. Yeh meh motah tubung jobur inuh, ju meh duyen nyuo inuh de bak Jesus.", 8.4, 17.25, ["nyuo"], {"perfume": "nyuo"}),
+    ("Tanah negeh yeh. Tek-tek paguh koyuh de nai dayung itih duoh Oku. Yeh rie nyidia gonan Ku suo onu nyaa rie ngubur Oku.", 17.55, 24.5, ["paguh", "ngubur"], {"beautiful": "paguh", "burial": "ngubur"}),
+    ("Mokuo inuh, Judas Iscariot, ni suo onak murid Jesus de 12, meh odi nudu bara kipara padri ngan eh rie jua Jesus. Nya munu janyi rie bayar yeh ngan duit.", 24.75, 34.7, ["Judas", "duit"], {"money": "duit"}),
+    ("Daang singumi Onu Ayuh Paska, Jesus meh guru de mija ayuo 12 onak murid eh.", 35.35, 40.1, ["Paska"], {"passover": "Paska"}),
+    ("Oku rie tanen duoh ingan tek-tek eh dep eh neh, ni urang dep ingan de samah guru man duoh Oku adin, rie jua Oku.", 40.6, 47.5, ["jua"], {"betray": "jua"}),
+    ("Yeh meh mit ruti, ngin trima kasih, nyipiek eh, ju meh ngin nudu onak murid eh.", 47.8, 52.33, ["ruti"], {"bread": "ruti"}),
+    ("Nah mit man. Itih gonan Oku.", 52.47, 55.8, ["gonan"], {"body": "gonan"}),
+    ("Mokuo inuh Yeh meh mit makup, ngin trima kasih, ju suo dep eh meh nuok suo makup inuh.", 67.6, 72.85, ["makup"], {"cup": "makup"}),
+    ("Itih doya Ku, doya de soyang suo nyaa de boge.", 73.5, 76.8, ["doya"], {"blood": "doya"}),
+    ("Bara de munu meh odi ke topat de den Gethsemane. Otin Jesus sukup-sukup nyam toru eh.", 76.95, 82.9, ["Gethsemane"], {}),
+    ("Abba, Sama, suo koyuh daped geh Ingan nai eh. Turung negeh kadi makup pinyusah sengsara itih suo Oku. Pak eh nai negeh wat de raan Ingan, ideh di de raan Oku.", 83.0, 93.7, ["Abba", "raan"], {"will": "raan"}),
+    ("3 sideh Yeh pari ninga onak murid eh, 3 sideh geh Yeh daped nya munu gonget bees.", 93.95, 99.2, ["bees"], {"sleeping": "bees"}),
+    ("Mokat tia! Ninga, nya de rie jua Oku meh neg!", 99.45, 102.7, ["neg"], {"hour": "neg"}),
+    ("Judas neg duoh nyaa de toban podang toban pupu. Yeh meh odi sinek Jesus, ju meh rasu sium Eh.", 103.05, 109.6, ["sium"], {"kissed": "sium"}),
+    ("Nya munu meh mit Jesus. Onak murid eh meh bikoduh buu togan Yeh.", 109.85, 113.6, ["bikoduh"], {"fled": "bikoduh"}),
+    ("Peter nuna Jesus suo juo. Takar sinek topat de ogi opui eh, 3 sideh yeh nang: Doi ku piruh osi inuh. Jam inuh geh babang meh bitadu sowo.", 113.95, 123.35, ["3", "babang"], {"three": "3", "rooster": "babang"}),
+    ("Peter meh tongong-tongong sien.", 123.45, 126.2, ["sien"], {"wept": "sien"}),
+    ("Nuna koih suo part 18.", 126.6, 128.9, ["Nuna"], {}),
+]
+LINES18 = [  # episode 18 (denoised; noisier room → TH -36; line 19 = second take at 128.6 s, the stuttered first take skipped)
+    ("Tan buka jawa, kipara padri meh masung tongan Jesus, toban Yeh nudu Pilatus.", 5.2, 9.95, ["Pilatus"], {"pilate": "Pilatus"}),
+    ("", 10.3, 12.2, ["raja"], {"king": "raja"}),
+    ("Ingan de nang in ninu neh.", 12.95, 14.5, ["nang"], {"said": "nang"}),
+    ("Bala kipara padri meh nudoh Yeh masam-masam in eh. Pak eh Jesus ngorek sija, boyo ngowa Pilatus da eh.", 15.0, 21.6, ["ngorek"], {"reply": "ngorek"}),
+    ("Birang Onu Ayuh Paska, Pilatus biasa eh gia propas ni urang nyaa suo jier. Ju ogi ni naan de den Barabbas de dowoh jier ruban eh ngabes nya.", 22.0, 30.1, ["Barabbas"], {}),
+    ("", 30.6, 33.45, ["piruah"], {"release": "piruah"}),
+    ("", 34.05, 35.7, ["Barabbas"], {}),
+    ("", 36.65, 39.5, ["ngan"], {"do": "ngan"}),
+    ("", 40.0, 41.65, ["Nyarip"], {"crucify": "Nyarip"}),
+    ("Pilatus meh propas Barabbas ngan eh rie pimunuos otin ratus de munu. Yeh meh da nya biposut duoh Jesus, mokuo inuh yeh meh serah nudu sidadu da nyarip Eh.", 42.5, 51.85, ["biposut"], {"flogged": "biposut"}),
+    ("Sidadu de munu meh gan jubah budus dang Jesus, ju meh ngorung ade daan de roja de bak Eh koda nya pakai tupi raja. Sidadu de munu koduk yeh: Tabi, raja daya Judi!", 52.65, 64.8, ["roja"], {"thorns": "roja"}),
+    ("Sidadu de munu meh kawa dari de ogi dang ruk nya de boge danu, Simon de suo Cyrene, goreng sarip Jesus. Nya munu toban Jesus kang Golgotha, de aden Topat Tikuruok.", 65.6, 75.85, ["sarip", "Golgotha"], {"cross": "sarip"}),
+    ("Jesus meh obuoh nyarip pukul 9 sipagi. Ogi turis de tun bak eh nang: Raja Daya Judi.", 76.6, 82.3, ["nyarip", "Raja"], {"crucified": "nyarip", "king": "Raja"}),
+    ("Ngaran tongah onu inuh tia, suo-suo purau inuh meh braap, neg pukul 3 singumi.", 82.65, 87.85, ["braap"], {"darkness": "braap"}),
+    ("Eloi, Eloi, lama sabachtani? O Topa Ku, O Topa Ku, oni Ingan pak tanah Oku?", 88.9, 98.75, ["Eloi", "tanah"], {"forsaken": "tanah"}),
+    ("Mokuo inuh Jesus meh nai bogan eh doras-doras, ju aseng Eh meh poted. Ju takar inuh geh tabier de dang romin Topa meh tipirie, suo somu neg dou.", 99.4, 109.85, ["poted", "tipirie"], {"last": "poted", "torn": "tipirie"}),
+    ("", 110.5, 113.05, ["onak"], {"son": "onak"}),
+    ("Joseph de suo Arimathea meh mit gonan Eh, morut pakai kain linen, ju meh gan todang Jesus dang kubur de ngiribuong nya pakai batuh.", 114.1, 122.15, ["kubur", "batuh"], {"tomb": "kubur", "stone": "batuh"}),
+    ("Mary Magdalene duoh Mary sine Joseph ogi ninga daki Yeh obuoh ngubur.", 128.65, 133.55, ["ninga"], {"saw": "ninga"}),
+    ("Nuna koih suo piobuo eh.", 134.3, 136.4, ["piobuo"], {"final": "piobuo"}),
+]
 # (episode, line index) -> parts: (text, raw start, raw end, voice effect or None for the narrator)
 PARTS = {
+    (18, 1): [("Ingan raja daya Judi keh?", 10.3, 12.2, "pilate")],
+    (18, 5): [("Raan ingan oku piruah raja daya Judi itih neh?", 30.6, 33.45, "pilate")],
+    (18, 6): [("Koih raan Barabbas!", 34.05, 35.7, "crowd")],
+    (18, 7): [("Ju watki ku rie ngan nyaa de nang ingan raja daya Judi itih?", 36.65, 39.5, "pilate")],
+    (18, 8): [("Nyarip da kobes!", 40.0, 41.65, "crowd")],
+    (18, 16): [("Tok-tok Onak Topa nyaa itih neh!", 110.5, 113.05, "centurion")],
     (95, 4): [("Ma ingan toru. Oku toban brita de paguh suo suo ingan. Onu itih Pinubuos meh obuoh branak. Yeh inuh reh Tuhan Kristus.", 28.32, 36.01, "angel")],
     (16, 1): [("Mistar, patut keh ideh nya bayar sukie nudu Caesar?", 8.05, 10.55, "pharisee")],
     (16, 3): [("Caesar.", 16.05, 16.6, "pharisee")],
@@ -465,6 +514,8 @@ VOICE_FX = {  # character voices (ffmpeg chains); the narrator stays natural
     "peter": "rubberband=pitch=0.94:formant=preserved,lowshelf=f=160:g=2,equalizer=f=2400:t=q:w=1:g=2",
     "pharisee": "rubberband=pitch=0.84:formant=preserved,highpass=f=220,lowpass=f=4200,equalizer=f=1300:t=q:w=0.8:g=7,equalizer=f=300:t=q:w=1:g=-4,aecho=0.8:0.4:45:0.18",
     "angel": "chorus=0.6:0.85:40|62:0.3|0.25:0.3|0.45:1.6|2.1,aecho=0.85:0.6:90|180:0.25|0.14,highshelf=f=5000:g=2",
+    "pilate": "rubberband=pitch=0.9:formant=preserved,lowshelf=f=150:g=3,equalizer=f=1800:t=q:w=1:g=2,aecho=0.8:0.4:60:0.15",
+    "centurion": "rubberband=pitch=0.86:formant=preserved,lowshelf=f=140:g=3,equalizer=f=2400:t=q:w=1:g=2",
     "young": "rubberband=pitch=1.12:formant=preserved,highpass=f=200,equalizer=f=3000:t=q:w=1:g=2",
     "crowd": "asplit=3[a][b][c];[b]rubberband=pitch=0.92:formant=preserved,adelay=35,volume=0.55[b2];[c]rubberband=pitch=1.08:formant=preserved,adelay=60,volume=0.5[c2];[a][b2][c2]amix=inputs=3:normalize=0,aecho=0.8:0.5:70:0.2",
     "disciple": "rubberband=pitch=1.06:formant=preserved,highpass=f=160,equalizer=f=2600:t=q:w=1:g=3",
@@ -514,6 +565,10 @@ if EP == 16:
     LINES = LINES16
 if EP == 95:
     LINES = LINES95
+if EP == 17:
+    LINES = LINES17
+if EP == 18:
+    LINES = LINES18
 if EP == 3:
     LINES = LINES3
     EXTRA_PAUSE = {3: 0.4, 4: 0.8, 6: 0.8}
@@ -539,6 +594,10 @@ if EP == 93:
     TH = -43
 if EP == 95:
     TH = -40
+if EP == 17:
+    TH = -38
+if EP == 18:
+    TH = -36
 if EP == 12:
     TH = -43
 # Episode 1, second recording (TAKE=2): denoised first (ffmpeg highpass=f=90,afftdn=nr=18:nf=-38:tn=1), noisier room,

@@ -1,0 +1,3793 @@
+{
+ "duration": 113.412,
+ "scenes": [
+  {
+   "id": "morning",
+   "start": 0.0,
+   "segs": [
+    0.5
+   ],
+   "w": {
+    "very": 0.49,
+    "early": 0.74,
+    "in": 1.16,
+    "the": 1.38,
+    "morning": 1.46,
+    "the2": 2.26,
+    "chief": 2.36,
+    "priests": 2.56,
+    "tied": 3.02,
+    "up": 3.38,
+    "jesus": 3.58,
+    "and": 3.94,
+    "handed": 4.64,
+    "him": 5.0,
+    "over": 5.2,
+    "to": 5.48,
+    "pilate": 5.7
+   },
+   "end": 6.364,
+   "ws": [
+    [
+     "very",
+     0.49
+    ],
+    [
+     "early",
+     0.74
+    ],
+    [
+     "in",
+     1.16
+    ],
+    [
+     "the",
+     1.38
+    ],
+    [
+     "morning",
+     1.46
+    ],
+    [
+     "the",
+     2.26
+    ],
+    [
+     "chief",
+     2.36
+    ],
+    [
+     "priests",
+     2.56
+    ],
+    [
+     "tied",
+     3.02
+    ],
+    [
+     "up",
+     3.38
+    ],
+    [
+     "jesus",
+     3.58
+    ],
+    [
+     "and",
+     3.94
+    ],
+    [
+     "handed",
+     4.64
+    ],
+    [
+     "him",
+     5.0
+    ],
+    [
+     "over",
+     5.2
+    ],
+    [
+     "to",
+     5.48
+    ],
+    [
+     "pilate",
+     5.7
+    ]
+   ]
+  },
+  {
+   "id": "king",
+   "start": 6.364,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "are": 0.276,
+    "you": 0.456,
+    "the": 0.636,
+    "king": 0.776,
+    "of": 1.076,
+    "the2": 1.356,
+    "jews": 1.496
+   },
+   "end": 8.842,
+   "ws": [
+    [
+     "are",
+     0.276
+    ],
+    [
+     "you",
+     0.456
+    ],
+    [
+     "the",
+     0.636
+    ],
+    [
+     "king",
+     0.776
+    ],
+    [
+     "of",
+     1.076
+    ],
+    [
+     "the",
+     1.356
+    ],
+    [
+     "jews",
+     1.496
+    ]
+   ]
+  },
+  {
+   "id": "said",
+   "start": 8.842,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "you": 0.27,
+    "have": 0.478,
+    "said": 0.618,
+    "so": 0.878
+   },
+   "end": 10.565,
+   "ws": [
+    [
+     "you",
+     0.27
+    ],
+    [
+     "have",
+     0.478
+    ],
+    [
+     "said",
+     0.618
+    ],
+    [
+     "so",
+     0.878
+    ]
+   ]
+  },
+  {
+   "id": "silent",
+   "start": 10.565,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "the": 0.27,
+    "chief": 0.375,
+    "priests": 0.635,
+    "accused": 1.055,
+    "him": 1.555,
+    "of": 1.855,
+    "many": 2.015,
+    "things": 2.255,
+    "but": 3.255,
+    "jesus": 3.455,
+    "made": 3.815,
+    "no": 4.175,
+    "reply": 4.435,
+    "and": 4.895,
+    "pilate": 5.555,
+    "was": 5.995,
+    "amazed": 6.195
+   },
+   "end": 17.804,
+   "ws": [
+    [
+     "the",
+     0.27
+    ],
+    [
+     "chief",
+     0.375
+    ],
+    [
+     "priests",
+     0.635
+    ],
+    [
+     "accused",
+     1.055
+    ],
+    [
+     "him",
+     1.555
+    ],
+    [
+     "of",
+     1.855
+    ],
+    [
+     "many",
+     2.015
+    ],
+    [
+     "things",
+     2.255
+    ],
+    [
+     "but",
+     3.255
+    ],
+    [
+     "jesus",
+     3.455
+    ],
+    [
+     "made",
+     3.815
+    ],
+    [
+     "no",
+     4.175
+    ],
+    [
+     "reply",
+     4.435
+    ],
+    [
+     "and",
+     4.895
+    ],
+    [
+     "pilate",
+     5.555
+    ],
+    [
+     "was",
+     5.995
+    ],
+    [
+     "amazed",
+     6.195
+    ]
+   ]
+  },
+  {
+   "id": "custom",
+   "start": 17.804,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "at": 0.27,
+    "the": 0.396,
+    "festival": 0.516,
+    "pilate": 1.396,
+    "used": 1.736,
+    "to": 1.976,
+    "release": 2.216,
+    "one": 2.496,
+    "prisoner": 2.836,
+    "a": 3.956,
+    "man": 4.096,
+    "called": 4.376,
+    "barabbas": 4.696,
+    "was": 5.396,
+    "in": 5.796,
+    "prison": 5.976,
+    "for": 6.336,
+    "murder": 6.636
+   },
+   "end": 25.124,
+   "ws": [
+    [
+     "at",
+     0.27
+    ],
+    [
+     "the",
+     0.396
+    ],
+    [
+     "festival",
+     0.516
+    ],
+    [
+     "pilate",
+     1.396
+    ],
+    [
+     "used",
+     1.736
+    ],
+    [
+     "to",
+     1.976
+    ],
+    [
+     "release",
+     2.216
+    ],
+    [
+     "one",
+     2.496
+    ],
+    [
+     "prisoner",
+     2.836
+    ],
+    [
+     "a",
+     3.956
+    ],
+    [
+     "man",
+     4.096
+    ],
+    [
+     "called",
+     4.376
+    ],
+    [
+     "barabbas",
+     4.696
+    ],
+    [
+     "was",
+     5.396
+    ],
+    [
+     "in",
+     5.796
+    ],
+    [
+     "prison",
+     5.976
+    ],
+    [
+     "for",
+     6.336
+    ],
+    [
+     "murder",
+     6.636
+    ]
+   ]
+  },
+  {
+   "id": "release",
+   "start": 25.124,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "do": 0.27,
+    "you": 0.376,
+    "want": 0.456,
+    "me": 0.636,
+    "to": 0.776,
+    "release": 0.896,
+    "to2": 1.176,
+    "you2": 1.396,
+    "the": 1.576,
+    "king": 1.756,
+    "of": 1.956,
+    "the2": 2.116,
+    "jews": 2.276
+   },
+   "end": 28.189,
+   "ws": [
+    [
+     "do",
+     0.27
+    ],
+    [
+     "you",
+     0.376
+    ],
+    [
+     "want",
+     0.456
+    ],
+    [
+     "me",
+     0.636
+    ],
+    [
+     "to",
+     0.776
+    ],
+    [
+     "release",
+     0.896
+    ],
+    [
+     "to",
+     1.176
+    ],
+    [
+     "you",
+     1.396
+    ],
+    [
+     "the",
+     1.576
+    ],
+    [
+     "king",
+     1.756
+    ],
+    [
+     "of",
+     1.956
+    ],
+    [
+     "the",
+     2.116
+    ],
+    [
+     "jews",
+     2.276
+    ]
+   ]
+  },
+  {
+   "id": "barabbas",
+   "start": 28.189,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "give": 0.27,
+    "us": 0.411,
+    "barabbas": 0.551
+   },
+   "end": 29.675,
+   "ws": [
+    [
+     "give",
+     0.27
+    ],
+    [
+     "us",
+     0.411
+    ],
+    [
+     "barabbas",
+     0.551
+    ]
+   ]
+  },
+  {
+   "id": "what",
+   "start": 29.675,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "then": 0.27,
+    "what": 0.445,
+    "shall": 0.685,
+    "i": 0.885,
+    "do": 1.045,
+    "with": 1.305,
+    "the": 1.525,
+    "one": 1.625,
+    "you": 1.785,
+    "call": 1.945,
+    "the2": 2.165,
+    "king": 2.345,
+    "of": 2.565,
+    "the3": 2.725,
+    "jews": 2.865
+   },
+   "end": 33.274,
+   "ws": [
+    [
+     "then",
+     0.27
+    ],
+    [
+     "what",
+     0.445
+    ],
+    [
+     "shall",
+     0.685
+    ],
+    [
+     "i",
+     0.885
+    ],
+    [
+     "do",
+     1.045
+    ],
+    [
+     "with",
+     1.305
+    ],
+    [
+     "the",
+     1.525
+    ],
+    [
+     "one",
+     1.625
+    ],
+    [
+     "you",
+     1.785
+    ],
+    [
+     "call",
+     1.945
+    ],
+    [
+     "the",
+     2.165
+    ],
+    [
+     "king",
+     2.345
+    ],
+    [
+     "of",
+     2.565
+    ],
+    [
+     "the",
+     2.725
+    ],
+    [
+     "jews",
+     2.865
+    ]
+   ]
+  },
+  {
+   "id": "crucify",
+   "start": 33.274,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "crucify": 0.27,
+    "him": 0.726
+   },
+   "end": 34.974,
+   "ws": [
+    [
+     "crucify",
+     0.27
+    ],
+    [
+     "him",
+     0.726
+    ]
+   ]
+  },
+  {
+   "id": "handed",
+   "start": 34.974,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "to": 0.27,
+    "please": 0.386,
+    "the": 0.706,
+    "crowd": 0.946,
+    "pilate": 1.786,
+    "released": 2.126,
+    "barabbas": 2.506,
+    "he": 3.706,
+    "had": 3.826,
+    "jesus": 3.966,
+    "flogged": 4.326,
+    "and": 5.046,
+    "handed": 5.446,
+    "him": 5.786,
+    "over": 5.966,
+    "to2": 6.246,
+    "be": 6.426,
+    "crucified": 6.566
+   },
+   "end": 42.815,
+   "ws": [
+    [
+     "to",
+     0.27
+    ],
+    [
+     "please",
+     0.386
+    ],
+    [
+     "the",
+     0.706
+    ],
+    [
+     "crowd",
+     0.946
+    ],
+    [
+     "pilate",
+     1.786
+    ],
+    [
+     "released",
+     2.126
+    ],
+    [
+     "barabbas",
+     2.506
+    ],
+    [
+     "he",
+     3.706
+    ],
+    [
+     "had",
+     3.826
+    ],
+    [
+     "jesus",
+     3.966
+    ],
+    [
+     "flogged",
+     4.326
+    ],
+    [
+     "and",
+     5.046
+    ],
+    [
+     "handed",
+     5.446
+    ],
+    [
+     "him",
+     5.786
+    ],
+    [
+     "over",
+     5.966
+    ],
+    [
+     "to",
+     6.246
+    ],
+    [
+     "be",
+     6.426
+    ],
+    [
+     "crucified",
+     6.566
+    ]
+   ]
+  },
+  {
+   "id": "thorns",
+   "start": 42.815,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "the": 0.27,
+    "soldiers": 0.385,
+    "put": 0.785,
+    "a": 1.105,
+    "purple": 1.265,
+    "robe": 1.505,
+    "on": 1.905,
+    "him": 2.105,
+    "and": 2.365,
+    "a2": 2.765,
+    "crown": 2.905,
+    "of": 3.165,
+    "thorns": 3.385,
+    "they": 4.525,
+    "mocked": 4.685,
+    "him2": 5.025,
+    "hail": 5.525,
+    "king": 5.825,
+    "of2": 6.285,
+    "the2": 6.465,
+    "jews": 6.605
+   },
+   "end": 50.36,
+   "ws": [
+    [
+     "the",
+     0.27
+    ],
+    [
+     "soldiers",
+     0.385
+    ],
+    [
+     "put",
+     0.785
+    ],
+    [
+     "a",
+     1.105
+    ],
+    [
+     "purple",
+     1.265
+    ],
+    [
+     "robe",
+     1.505
+    ],
+    [
+     "on",
+     1.905
+    ],
+    [
+     "him",
+     2.105
+    ],
+    [
+     "and",
+     2.365
+    ],
+    [
+     "a",
+     2.765
+    ],
+    [
+     "crown",
+     2.905
+    ],
+    [
+     "of",
+     3.165
+    ],
+    [
+     "thorns",
+     3.385
+    ],
+    [
+     "they",
+     4.525
+    ],
+    [
+     "mocked",
+     4.685
+    ],
+    [
+     "him",
+     5.025
+    ],
+    [
+     "hail",
+     5.525
+    ],
+    [
+     "king",
+     5.825
+    ],
+    [
+     "of",
+     6.285
+    ],
+    [
+     "the",
+     6.465
+    ],
+    [
+     "jews",
+     6.605
+    ]
+   ]
+  },
+  {
+   "id": "simon",
+   "start": 50.36,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "they": 0.27,
+    "forced": 0.4,
+    "a": 0.72,
+    "man": 0.96,
+    "passing": 1.18,
+    "by": 1.6,
+    "simon": 2.36,
+    "of": 2.58,
+    "cyrene": 2.87,
+    "to": 3.52,
+    "carry": 3.64,
+    "his": 3.92,
+    "cross": 4.14,
+    "they2": 4.46,
+    "brought": 4.92,
+    "jesus": 5.58,
+    "to2": 6.04,
+    "golgotha": 6.32,
+    "the": 7.3,
+    "place": 7.42,
+    "of2": 7.66,
+    "the2": 7.92,
+    "skull": 8.06
+   },
+   "end": 59.141,
+   "ws": [
+    [
+     "they",
+     0.27
+    ],
+    [
+     "forced",
+     0.4
+    ],
+    [
+     "a",
+     0.72
+    ],
+    [
+     "man",
+     0.96
+    ],
+    [
+     "passing",
+     1.18
+    ],
+    [
+     "by",
+     1.6
+    ],
+    [
+     "simon",
+     2.36
+    ],
+    [
+     "of",
+     2.58
+    ],
+    [
+     "cyrene",
+     2.87
+    ],
+    [
+     "to",
+     3.52
+    ],
+    [
+     "carry",
+     3.64
+    ],
+    [
+     "his",
+     3.92
+    ],
+    [
+     "cross",
+     4.14
+    ],
+    [
+     "they",
+     4.46
+    ],
+    [
+     "brought",
+     4.92
+    ],
+    [
+     "jesus",
+     5.58
+    ],
+    [
+     "to",
+     6.04
+    ],
+    [
+     "golgotha",
+     6.32
+    ],
+    [
+     "the",
+     7.3
+    ],
+    [
+     "place",
+     7.42
+    ],
+    [
+     "of",
+     7.66
+    ],
+    [
+     "the",
+     7.92
+    ],
+    [
+     "skull",
+     8.06
+    ]
+   ]
+  },
+  {
+   "id": "cross",
+   "start": 59.141,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "it": 0.27,
+    "was": 0.379,
+    "nine": 0.519,
+    "in": 0.879,
+    "the": 1.119,
+    "morning": 1.199,
+    "when": 1.519,
+    "they": 1.859,
+    "crucified": 1.999,
+    "him": 2.499,
+    "the2": 3.479,
+    "sign": 3.619,
+    "above": 3.979,
+    "him2": 4.239,
+    "read": 4.559,
+    "the3": 5.559,
+    "king": 5.639,
+    "of": 5.919,
+    "the4": 6.279,
+    "jews": 6.439
+   },
+   "end": 66.715,
+   "ws": [
+    [
+     "it",
+     0.27
+    ],
+    [
+     "was",
+     0.379
+    ],
+    [
+     "nine",
+     0.519
+    ],
+    [
+     "in",
+     0.879
+    ],
+    [
+     "the",
+     1.119
+    ],
+    [
+     "morning",
+     1.199
+    ],
+    [
+     "when",
+     1.519
+    ],
+    [
+     "they",
+     1.859
+    ],
+    [
+     "crucified",
+     1.999
+    ],
+    [
+     "him",
+     2.499
+    ],
+    [
+     "the",
+     3.479
+    ],
+    [
+     "sign",
+     3.619
+    ],
+    [
+     "above",
+     3.979
+    ],
+    [
+     "him",
+     4.239
+    ],
+    [
+     "read",
+     4.559
+    ],
+    [
+     "the",
+     5.559
+    ],
+    [
+     "king",
+     5.639
+    ],
+    [
+     "of",
+     5.919
+    ],
+    [
+     "the",
+     6.279
+    ],
+    [
+     "jews",
+     6.439
+    ]
+   ]
+  },
+  {
+   "id": "dark",
+   "start": 66.715,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "at": 0.27,
+    "noon": 0.425,
+    "darkness": 1.145,
+    "came": 1.405,
+    "over": 1.765,
+    "the": 2.025,
+    "whole": 2.165,
+    "land": 2.385,
+    "until": 3.145,
+    "three": 3.585,
+    "in": 4.045,
+    "the2": 4.385,
+    "afternoon": 4.485
+   },
+   "end": 72.401,
+   "ws": [
+    [
+     "at",
+     0.27
+    ],
+    [
+     "noon",
+     0.425
+    ],
+    [
+     "darkness",
+     1.145
+    ],
+    [
+     "came",
+     1.405
+    ],
+    [
+     "over",
+     1.765
+    ],
+    [
+     "the",
+     2.025
+    ],
+    [
+     "whole",
+     2.165
+    ],
+    [
+     "land",
+     2.385
+    ],
+    [
+     "until",
+     3.145
+    ],
+    [
+     "three",
+     3.585
+    ],
+    [
+     "in",
+     4.045
+    ],
+    [
+     "the",
+     4.385
+    ],
+    [
+     "afternoon",
+     4.485
+    ]
+   ]
+  },
+  {
+   "id": "eloi",
+   "start": 72.401,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "eloi": 0.279,
+    "eloi2": 0.959,
+    "lama": 1.659,
+    "sabachthani": 1.97,
+    "my": 3.519,
+    "god": 3.739,
+    "my2": 4.379,
+    "god2": 4.479,
+    "why": 5.239,
+    "have": 5.379,
+    "you": 5.579,
+    "forsaken": 5.739,
+    "me": 6.359
+   },
+   "end": 79.762,
+   "ws": [
+    [
+     "eloi",
+     0.279
+    ],
+    [
+     "eloi",
+     0.959
+    ],
+    [
+     "lama",
+     1.659
+    ],
+    [
+     "sabachthani",
+     1.97
+    ],
+    [
+     "my",
+     3.519
+    ],
+    [
+     "god",
+     3.739
+    ],
+    [
+     "my",
+     4.379
+    ],
+    [
+     "god",
+     4.479
+    ],
+    [
+     "why",
+     5.239
+    ],
+    [
+     "have",
+     5.379
+    ],
+    [
+     "you",
+     5.579
+    ],
+    [
+     "forsaken",
+     5.739
+    ],
+    [
+     "me",
+     6.359
+    ]
+   ]
+  },
+  {
+   "id": "torn",
+   "start": 79.762,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "with": 0.27,
+    "a": 0.398,
+    "loud": 0.578,
+    "cry": 0.858,
+    "jesus": 1.658,
+    "breathed": 1.998,
+    "his": 2.678,
+    "last": 2.798,
+    "and": 3.278,
+    "the": 3.698,
+    "curtain": 4.158,
+    "of": 4.438,
+    "the2": 4.658,
+    "temple": 4.778,
+    "was": 5.118,
+    "torn": 5.418,
+    "in": 5.758,
+    "two": 5.998,
+    "from": 6.778,
+    "top": 6.998,
+    "to": 7.318,
+    "bottom": 7.578
+   },
+   "end": 88.824,
+   "ws": [
+    [
+     "with",
+     0.27
+    ],
+    [
+     "a",
+     0.398
+    ],
+    [
+     "loud",
+     0.578
+    ],
+    [
+     "cry",
+     0.858
+    ],
+    [
+     "jesus",
+     1.658
+    ],
+    [
+     "breathed",
+     1.998
+    ],
+    [
+     "his",
+     2.678
+    ],
+    [
+     "last",
+     2.798
+    ],
+    [
+     "and",
+     3.278
+    ],
+    [
+     "the",
+     3.698
+    ],
+    [
+     "curtain",
+     4.158
+    ],
+    [
+     "of",
+     4.438
+    ],
+    [
+     "the",
+     4.658
+    ],
+    [
+     "temple",
+     4.778
+    ],
+    [
+     "was",
+     5.118
+    ],
+    [
+     "torn",
+     5.418
+    ],
+    [
+     "in",
+     5.758
+    ],
+    [
+     "two",
+     5.998
+    ],
+    [
+     "from",
+     6.778
+    ],
+    [
+     "top",
+     6.998
+    ],
+    [
+     "to",
+     7.318
+    ],
+    [
+     "bottom",
+     7.578
+    ]
+   ]
+  },
+  {
+   "id": "son",
+   "start": 88.824,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "surely": 0.27,
+    "this": 0.596,
+    "man": 0.916,
+    "was": 1.256,
+    "the": 1.496,
+    "son": 1.656,
+    "of": 1.916,
+    "god": 2.076
+   },
+   "end": 92.138,
+   "ws": [
+    [
+     "surely",
+     0.27
+    ],
+    [
+     "this",
+     0.596
+    ],
+    [
+     "man",
+     0.916
+    ],
+    [
+     "was",
+     1.256
+    ],
+    [
+     "the",
+     1.496
+    ],
+    [
+     "son",
+     1.656
+    ],
+    [
+     "of",
+     1.916
+    ],
+    [
+     "god",
+     2.076
+    ]
+   ]
+  },
+  {
+   "id": "tomb",
+   "start": 92.138,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "joseph": 0.27,
+    "of": 0.662,
+    "arimathea": 0.942,
+    "took": 1.602,
+    "his": 1.862,
+    "body": 2.062,
+    "wrapped": 2.842,
+    "it": 3.042,
+    "in": 3.262,
+    "linen": 3.402,
+    "and": 4.242,
+    "laid": 4.322,
+    "it2": 4.482,
+    "in2": 4.682,
+    "a": 4.882,
+    "tomb": 4.982,
+    "cut": 5.382,
+    "out": 5.722,
+    "of2": 5.982,
+    "rock": 6.142,
+    "then": 7.022,
+    "he": 7.362,
+    "rolled": 7.562,
+    "a2": 7.862,
+    "stone": 8.082,
+    "against": 8.422,
+    "the": 8.882,
+    "entrance": 9.162
+   },
+   "end": 102.376,
+   "ws": [
+    [
+     "joseph",
+     0.27
+    ],
+    [
+     "of",
+     0.662
+    ],
+    [
+     "arimathea",
+     0.942
+    ],
+    [
+     "took",
+     1.602
+    ],
+    [
+     "his",
+     1.862
+    ],
+    [
+     "body",
+     2.062
+    ],
+    [
+     "wrapped",
+     2.842
+    ],
+    [
+     "it",
+     3.042
+    ],
+    [
+     "in",
+     3.262
+    ],
+    [
+     "linen",
+     3.402
+    ],
+    [
+     "and",
+     4.242
+    ],
+    [
+     "laid",
+     4.322
+    ],
+    [
+     "it",
+     4.482
+    ],
+    [
+     "in",
+     4.682
+    ],
+    [
+     "a",
+     4.882
+    ],
+    [
+     "tomb",
+     4.982
+    ],
+    [
+     "cut",
+     5.382
+    ],
+    [
+     "out",
+     5.722
+    ],
+    [
+     "of",
+     5.982
+    ],
+    [
+     "rock",
+     6.142
+    ],
+    [
+     "then",
+     7.022
+    ],
+    [
+     "he",
+     7.362
+    ],
+    [
+     "rolled",
+     7.562
+    ],
+    [
+     "a",
+     7.862
+    ],
+    [
+     "stone",
+     8.082
+    ],
+    [
+     "against",
+     8.422
+    ],
+    [
+     "the",
+     8.882
+    ],
+    [
+     "entrance",
+     9.162
+    ]
+   ]
+  },
+  {
+   "id": "women",
+   "start": 102.376,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "mary": 0.344,
+    "magdalene": 0.624,
+    "and": 1.464,
+    "mary2": 1.984,
+    "the": 2.664,
+    "mother": 2.704,
+    "of": 2.884,
+    "joseph": 3.104,
+    "saw": 4.044,
+    "where": 4.304,
+    "he": 4.544,
+    "was": 4.784,
+    "laid": 4.964
+   },
+   "end": 108.58,
+   "ws": [
+    [
+     "mary",
+     0.344
+    ],
+    [
+     "magdalene",
+     0.624
+    ],
+    [
+     "and",
+     1.464
+    ],
+    [
+     "mary",
+     1.984
+    ],
+    [
+     "the",
+     2.664
+    ],
+    [
+     "mother",
+     2.704
+    ],
+    [
+     "of",
+     2.884
+    ],
+    [
+     "joseph",
+     3.104
+    ],
+    [
+     "saw",
+     4.044
+    ],
+    [
+     "where",
+     4.304
+    ],
+    [
+     "he",
+     4.544
+    ],
+    [
+     "was",
+     4.784
+    ],
+    [
+     "laid",
+     4.964
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "start": 108.58,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "follow": 1.4,
+    "for": 2.22,
+    "the": 2.64,
+    "final": 2.74,
+    "part": 3.12
+   },
+   "end": 113.412,
+   "ws": [
+    [
+     "follow",
+     1.4
+    ],
+    [
+     "for",
+     2.22
+    ],
+    [
+     "the",
+     2.64
+    ],
+    [
+     "final",
+     2.74
+    ],
+    [
+     "part",
+     3.12
+    ]
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.49,
+   "end": 1.46,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Very",
+     "start": 0.49,
+     "key": false
+    },
+    {
+     "text": "early",
+     "start": 0.74,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 1.16,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 1.38,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 1.46,
+   "end": 3.02,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "morning,",
+     "start": 1.46,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 2.26,
+     "key": false
+    },
+    {
+     "text": "chief",
+     "start": 2.36,
+     "key": false
+    },
+    {
+     "text": "priests",
+     "start": 2.56,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 3.02,
+   "end": 3.94,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "tied",
+     "start": 3.02,
+     "key": false
+    },
+    {
+     "text": "up",
+     "start": 3.38,
+     "key": false
+    },
+    {
+     "text": "Jesus,",
+     "start": 3.58,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 3.94,
+   "end": 5.48,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 3.94,
+     "key": false
+    },
+    {
+     "text": "handed",
+     "start": 4.64,
+     "key": false
+    },
+    {
+     "text": "him",
+     "start": 5.0,
+     "key": false
+    },
+    {
+     "text": "over",
+     "start": 5.2,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 5.48,
+   "end": 6.594,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "to",
+     "start": 5.48,
+     "key": false
+    },
+    {
+     "text": "Pilate.",
+     "start": 5.7,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 6.64,
+   "end": 7.44,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Are",
+     "start": 6.64,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 6.82,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 7.0,
+     "key": false
+    },
+    {
+     "text": "king",
+     "start": 7.14,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 7.44,
+   "end": 8.972,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "of",
+     "start": 7.44,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 7.72,
+     "key": false
+    },
+    {
+     "text": "Jews?",
+     "start": 7.86,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 9.112,
+   "end": 10.595,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "You",
+     "start": 9.112,
+     "key": false
+    },
+    {
+     "text": "have",
+     "start": 9.32,
+     "key": false
+    },
+    {
+     "text": "said",
+     "start": 9.46,
+     "key": true
+    },
+    {
+     "text": "so.",
+     "start": 9.72,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 10.835,
+   "end": 12.12,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "The",
+     "start": 10.835,
+     "key": false
+    },
+    {
+     "text": "chief",
+     "start": 10.94,
+     "key": false
+    },
+    {
+     "text": "priests",
+     "start": 11.2,
+     "key": false
+    },
+    {
+     "text": "accused",
+     "start": 11.62,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 12.12,
+   "end": 13.82,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "him",
+     "start": 12.12,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 12.42,
+     "key": false
+    },
+    {
+     "text": "many",
+     "start": 12.58,
+     "key": false
+    },
+    {
+     "text": "things.",
+     "start": 12.82,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 13.82,
+   "end": 15.0,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "But",
+     "start": 13.82,
+     "key": false
+    },
+    {
+     "text": "Jesus",
+     "start": 14.02,
+     "key": false
+    },
+    {
+     "text": "made",
+     "start": 14.38,
+     "key": false
+    },
+    {
+     "text": "no",
+     "start": 14.74,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 15.0,
+   "end": 17.834,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "reply,",
+     "start": 15.0,
+     "key": true
+    },
+    {
+     "text": "and",
+     "start": 15.46,
+     "key": false
+    },
+    {
+     "text": "Pilate",
+     "start": 16.12,
+     "key": false
+    },
+    {
+     "text": "was",
+     "start": 16.56,
+     "key": false
+    },
+    {
+     "text": "amazed.",
+     "start": 16.76,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 18.074,
+   "end": 19.2,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "At",
+     "start": 18.074,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 18.2,
+     "key": false
+    },
+    {
+     "text": "festival,",
+     "start": 18.32,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 19.2,
+   "end": 20.3,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Pilate",
+     "start": 19.2,
+     "key": false
+    },
+    {
+     "text": "used",
+     "start": 19.54,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 19.78,
+     "key": false
+    },
+    {
+     "text": "release",
+     "start": 20.02,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 20.3,
+   "end": 21.76,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "one",
+     "start": 20.3,
+     "key": false
+    },
+    {
+     "text": "prisoner.",
+     "start": 20.64,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 21.76,
+   "end": 23.2,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "A",
+     "start": 21.76,
+     "key": false
+    },
+    {
+     "text": "man",
+     "start": 21.9,
+     "key": false
+    },
+    {
+     "text": "called",
+     "start": 22.18,
+     "key": false
+    },
+    {
+     "text": "Barabbas",
+     "start": 22.5,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 23.2,
+   "end": 25.354,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "was",
+     "start": 23.2,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 23.6,
+     "key": false
+    },
+    {
+     "text": "prison",
+     "start": 23.78,
+     "key": false
+    },
+    {
+     "text": "for",
+     "start": 24.14,
+     "key": false
+    },
+    {
+     "text": "murder.",
+     "start": 24.44,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 25.394,
+   "end": 25.9,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Do",
+     "start": 25.394,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 25.5,
+     "key": false
+    },
+    {
+     "text": "want",
+     "start": 25.58,
+     "key": false
+    },
+    {
+     "text": "me",
+     "start": 25.76,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 25.9,
+   "end": 26.7,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "to",
+     "start": 25.9,
+     "key": false
+    },
+    {
+     "text": "release",
+     "start": 26.02,
+     "key": true
+    },
+    {
+     "text": "to",
+     "start": 26.3,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 26.52,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 26.7,
+   "end": 28.419,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 26.7,
+     "key": false
+    },
+    {
+     "text": "king",
+     "start": 26.88,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 27.08,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 27.24,
+     "key": false
+    },
+    {
+     "text": "Jews?",
+     "start": 27.4,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 28.459,
+   "end": 29.805,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Give",
+     "start": 28.459,
+     "key": false
+    },
+    {
+     "text": "us",
+     "start": 28.6,
+     "key": false
+    },
+    {
+     "text": "Barabbas!",
+     "start": 28.74,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 29.945,
+   "end": 30.72,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Then",
+     "start": 29.945,
+     "key": false
+    },
+    {
+     "text": "what",
+     "start": 30.12,
+     "key": false
+    },
+    {
+     "text": "shall",
+     "start": 30.36,
+     "key": false
+    },
+    {
+     "text": "I",
+     "start": 30.56,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 30.72,
+   "end": 31.46,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "do",
+     "start": 30.72,
+     "key": true
+    },
+    {
+     "text": "with",
+     "start": 30.98,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 31.2,
+     "key": false
+    },
+    {
+     "text": "one",
+     "start": 31.3,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 31.46,
+   "end": 32.24,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "you",
+     "start": 31.46,
+     "key": false
+    },
+    {
+     "text": "call",
+     "start": 31.62,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 31.84,
+     "key": false
+    },
+    {
+     "text": "king",
+     "start": 32.02,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 32.24,
+   "end": 33.504,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "of",
+     "start": 32.24,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 32.4,
+     "key": false
+    },
+    {
+     "text": "Jews?",
+     "start": 32.54,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 33.544,
+   "end": 34.804,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Crucify",
+     "start": 33.544,
+     "key": true
+    },
+    {
+     "text": "him!",
+     "start": 34.0,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 35.244,
+   "end": 36.76,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "To",
+     "start": 35.244,
+     "key": false
+    },
+    {
+     "text": "please",
+     "start": 35.36,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 35.68,
+     "key": false
+    },
+    {
+     "text": "crowd,",
+     "start": 35.92,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 36.76,
+   "end": 38.68,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Pilate",
+     "start": 36.76,
+     "key": false
+    },
+    {
+     "text": "released",
+     "start": 37.1,
+     "key": false
+    },
+    {
+     "text": "Barabbas.",
+     "start": 37.48,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 38.68,
+   "end": 40.02,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "He",
+     "start": 38.68,
+     "key": false
+    },
+    {
+     "text": "had",
+     "start": 38.8,
+     "key": false
+    },
+    {
+     "text": "Jesus",
+     "start": 38.94,
+     "key": false
+    },
+    {
+     "text": "flogged,",
+     "start": 39.3,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 40.02,
+   "end": 41.22,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 40.02,
+     "key": false
+    },
+    {
+     "text": "handed",
+     "start": 40.42,
+     "key": false
+    },
+    {
+     "text": "him",
+     "start": 40.76,
+     "key": false
+    },
+    {
+     "text": "over",
+     "start": 40.94,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 41.22,
+   "end": 42.845,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "to",
+     "start": 41.22,
+     "key": false
+    },
+    {
+     "text": "be",
+     "start": 41.4,
+     "key": false
+    },
+    {
+     "text": "crucified.",
+     "start": 41.54,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 43.085,
+   "end": 44.08,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "The",
+     "start": 43.085,
+     "key": false
+    },
+    {
+     "text": "soldiers",
+     "start": 43.2,
+     "key": false
+    },
+    {
+     "text": "put",
+     "start": 43.6,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 43.92,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 44.08,
+   "end": 45.18,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "purple",
+     "start": 44.08,
+     "key": false
+    },
+    {
+     "text": "robe",
+     "start": 44.32,
+     "key": false
+    },
+    {
+     "text": "on",
+     "start": 44.72,
+     "key": false
+    },
+    {
+     "text": "him,",
+     "start": 44.92,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 45.18,
+   "end": 46.2,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 45.18,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 45.58,
+     "key": false
+    },
+    {
+     "text": "crown",
+     "start": 45.72,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 45.98,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 46.2,
+   "end": 48.34,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "thorns.",
+     "start": 46.2,
+     "key": true
+    },
+    {
+     "text": "They",
+     "start": 47.34,
+     "key": false
+    },
+    {
+     "text": "mocked",
+     "start": 47.5,
+     "key": false
+    },
+    {
+     "text": "him:",
+     "start": 47.84,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 48.34,
+   "end": 50.39,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Hail,",
+     "start": 48.34,
+     "key": false
+    },
+    {
+     "text": "king",
+     "start": 48.64,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 49.1,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 49.28,
+     "key": false
+    },
+    {
+     "text": "Jews!",
+     "start": 49.42,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 50.63,
+   "end": 51.54,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "They",
+     "start": 50.63,
+     "key": false
+    },
+    {
+     "text": "forced",
+     "start": 50.76,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 51.08,
+     "key": false
+    },
+    {
+     "text": "man",
+     "start": 51.32,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 51.54,
+   "end": 52.72,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "passing",
+     "start": 51.54,
+     "key": false
+    },
+    {
+     "text": "by,",
+     "start": 51.96,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 52.72,
+   "end": 53.88,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Simon",
+     "start": 52.72,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 52.94,
+     "key": false
+    },
+    {
+     "text": "Cyrene,",
+     "start": 53.23,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 53.88,
+   "end": 54.82,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "to",
+     "start": 53.88,
+     "key": false
+    },
+    {
+     "text": "carry",
+     "start": 54.0,
+     "key": false
+    },
+    {
+     "text": "his",
+     "start": 54.28,
+     "key": false
+    },
+    {
+     "text": "cross.",
+     "start": 54.5,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 54.82,
+   "end": 56.68,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "They",
+     "start": 54.82,
+     "key": false
+    },
+    {
+     "text": "brought",
+     "start": 55.28,
+     "key": false
+    },
+    {
+     "text": "Jesus",
+     "start": 55.94,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 56.4,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 56.68,
+   "end": 58.28,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Golgotha,",
+     "start": 56.68,
+     "key": true
+    },
+    {
+     "text": "the",
+     "start": 57.66,
+     "key": false
+    },
+    {
+     "text": "place",
+     "start": 57.78,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 58.02,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 58.28,
+   "end": 59.271,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 58.28,
+     "key": false
+    },
+    {
+     "text": "skull.",
+     "start": 58.42,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 59.411,
+   "end": 60.26,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "It",
+     "start": 59.411,
+     "key": false
+    },
+    {
+     "text": "was",
+     "start": 59.52,
+     "key": false
+    },
+    {
+     "text": "nine",
+     "start": 59.66,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 60.02,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 60.26,
+   "end": 61.14,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 60.26,
+     "key": false
+    },
+    {
+     "text": "morning",
+     "start": 60.34,
+     "key": false
+    },
+    {
+     "text": "when",
+     "start": 60.66,
+     "key": false
+    },
+    {
+     "text": "they",
+     "start": 61.0,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 61.14,
+   "end": 62.62,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "crucified",
+     "start": 61.14,
+     "key": true
+    },
+    {
+     "text": "him.",
+     "start": 61.64,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 62.62,
+   "end": 63.7,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "The",
+     "start": 62.62,
+     "key": false
+    },
+    {
+     "text": "sign",
+     "start": 62.76,
+     "key": false
+    },
+    {
+     "text": "above",
+     "start": 63.12,
+     "key": false
+    },
+    {
+     "text": "him",
+     "start": 63.38,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 63.7,
+   "end": 65.42,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "read:",
+     "start": 63.7,
+     "key": false
+    },
+    {
+     "text": "The",
+     "start": 64.7,
+     "key": false
+    },
+    {
+     "text": "King",
+     "start": 64.78,
+     "key": true
+    },
+    {
+     "text": "of",
+     "start": 65.06,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 65.42,
+   "end": 66.645,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 65.42,
+     "key": false
+    },
+    {
+     "text": "Jews.",
+     "start": 65.58,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 66.985,
+   "end": 67.86,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "At",
+     "start": 66.985,
+     "key": false
+    },
+    {
+     "text": "noon,",
+     "start": 67.14,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 67.86,
+   "end": 68.88,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "darkness",
+     "start": 67.86,
+     "key": true
+    },
+    {
+     "text": "came",
+     "start": 68.12,
+     "key": false
+    },
+    {
+     "text": "over",
+     "start": 68.48,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 68.74,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 68.88,
+   "end": 69.86,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "whole",
+     "start": 68.88,
+     "key": false
+    },
+    {
+     "text": "land,",
+     "start": 69.1,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 69.86,
+   "end": 72.331,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "until",
+     "start": 69.86,
+     "key": false
+    },
+    {
+     "text": "three",
+     "start": 70.3,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 70.76,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 71.1,
+     "key": false
+    },
+    {
+     "text": "afternoon.",
+     "start": 71.2,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 72.68,
+   "end": 74.06,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Eloi,",
+     "start": 72.68,
+     "key": true
+    },
+    {
+     "text": "Eloi,",
+     "start": 73.36,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 74.06,
+   "end": 75.92,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "lama",
+     "start": 74.06,
+     "key": false
+    },
+    {
+     "text": "sabachthani?",
+     "start": 74.371,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 75.92,
+   "end": 76.78,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "My",
+     "start": 75.92,
+     "key": false
+    },
+    {
+     "text": "God,",
+     "start": 76.14,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 76.78,
+   "end": 77.64,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "my",
+     "start": 76.78,
+     "key": false
+    },
+    {
+     "text": "God,",
+     "start": 76.88,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 77.64,
+   "end": 79.492,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "why",
+     "start": 77.64,
+     "key": false
+    },
+    {
+     "text": "have",
+     "start": 77.78,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 77.98,
+     "key": false
+    },
+    {
+     "text": "forsaken",
+     "start": 78.14,
+     "key": true
+    },
+    {
+     "text": "me?",
+     "start": 78.76,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 80.032,
+   "end": 81.42,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "With",
+     "start": 80.032,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 80.16,
+     "key": false
+    },
+    {
+     "text": "loud",
+     "start": 80.34,
+     "key": false
+    },
+    {
+     "text": "cry,",
+     "start": 80.62,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 81.42,
+   "end": 83.04,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Jesus",
+     "start": 81.42,
+     "key": false
+    },
+    {
+     "text": "breathed",
+     "start": 81.76,
+     "key": false
+    },
+    {
+     "text": "his",
+     "start": 82.44,
+     "key": false
+    },
+    {
+     "text": "last.",
+     "start": 82.56,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 83.04,
+   "end": 84.42,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "And",
+     "start": 83.04,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 83.46,
+     "key": false
+    },
+    {
+     "text": "curtain",
+     "start": 83.92,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 84.2,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 84.42,
+   "end": 85.52,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 84.42,
+     "key": false
+    },
+    {
+     "text": "temple",
+     "start": 84.54,
+     "key": false
+    },
+    {
+     "text": "was",
+     "start": 84.88,
+     "key": false
+    },
+    {
+     "text": "torn",
+     "start": 85.18,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 85.52,
+   "end": 86.54,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "in",
+     "start": 85.52,
+     "key": false
+    },
+    {
+     "text": "two,",
+     "start": 85.76,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 86.54,
+   "end": 88.354,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "from",
+     "start": 86.54,
+     "key": false
+    },
+    {
+     "text": "top",
+     "start": 86.76,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 87.08,
+     "key": false
+    },
+    {
+     "text": "bottom.",
+     "start": 87.34,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 89.094,
+   "end": 90.32,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Surely",
+     "start": 89.094,
+     "key": false
+    },
+    {
+     "text": "this",
+     "start": 89.42,
+     "key": false
+    },
+    {
+     "text": "man",
+     "start": 89.74,
+     "key": false
+    },
+    {
+     "text": "was",
+     "start": 90.08,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 90.32,
+   "end": 91.868,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 90.32,
+     "key": false
+    },
+    {
+     "text": "Son",
+     "start": 90.48,
+     "key": true
+    },
+    {
+     "text": "of",
+     "start": 90.74,
+     "key": false
+    },
+    {
+     "text": "God!",
+     "start": 90.9,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 92.408,
+   "end": 94.0,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Joseph",
+     "start": 92.408,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 92.8,
+     "key": false
+    },
+    {
+     "text": "Arimathea",
+     "start": 93.08,
+     "key": false
+    },
+    {
+     "text": "took",
+     "start": 93.74,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 94.0,
+   "end": 94.98,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "his",
+     "start": 94.0,
+     "key": false
+    },
+    {
+     "text": "body,",
+     "start": 94.2,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 94.98,
+   "end": 96.38,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "wrapped",
+     "start": 94.98,
+     "key": false
+    },
+    {
+     "text": "it",
+     "start": 95.18,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 95.4,
+     "key": false
+    },
+    {
+     "text": "linen,",
+     "start": 95.54,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 96.38,
+   "end": 97.02,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 96.38,
+     "key": false
+    },
+    {
+     "text": "laid",
+     "start": 96.46,
+     "key": false
+    },
+    {
+     "text": "it",
+     "start": 96.62,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 96.82,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 97.02,
+   "end": 98.12,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "a",
+     "start": 97.02,
+     "key": false
+    },
+    {
+     "text": "tomb",
+     "start": 97.12,
+     "key": true
+    },
+    {
+     "text": "cut",
+     "start": 97.52,
+     "key": false
+    },
+    {
+     "text": "out",
+     "start": 97.86,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 98.12,
+   "end": 99.16,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "of",
+     "start": 98.12,
+     "key": false
+    },
+    {
+     "text": "rock.",
+     "start": 98.28,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 99.16,
+   "end": 100.22,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Then",
+     "start": 99.16,
+     "key": false
+    },
+    {
+     "text": "he",
+     "start": 99.5,
+     "key": false
+    },
+    {
+     "text": "rolled",
+     "start": 99.7,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 100.0,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 100.22,
+   "end": 102.306,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "stone",
+     "start": 100.22,
+     "key": true
+    },
+    {
+     "text": "against",
+     "start": 100.56,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 101.02,
+     "key": false
+    },
+    {
+     "text": "entrance.",
+     "start": 101.3,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 102.72,
+   "end": 105.04,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Mary",
+     "start": 102.72,
+     "key": false
+    },
+    {
+     "text": "Magdalene",
+     "start": 103.0,
+     "key": false
+    },
+    {
+     "text": "and",
+     "start": 103.84,
+     "key": false
+    },
+    {
+     "text": "Mary",
+     "start": 104.36,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 105.04,
+   "end": 106.42,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 105.04,
+     "key": false
+    },
+    {
+     "text": "mother",
+     "start": 105.08,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 105.26,
+     "key": false
+    },
+    {
+     "text": "Joseph",
+     "start": 105.48,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 106.42,
+   "end": 108.21,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "saw",
+     "start": 106.42,
+     "key": true
+    },
+    {
+     "text": "where",
+     "start": 106.68,
+     "key": false
+    },
+    {
+     "text": "he",
+     "start": 106.92,
+     "key": false
+    },
+    {
+     "text": "was",
+     "start": 107.16,
+     "key": false
+    },
+    {
+     "text": "laid.",
+     "start": 107.34,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 109.98,
+   "end": 112.662,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Follow",
+     "start": 109.98,
+     "key": false
+    },
+    {
+     "text": "for",
+     "start": 110.8,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 111.22,
+     "key": false
+    },
+    {
+     "text": "final",
+     "start": 111.32,
+     "key": true
+    },
+    {
+     "text": "part.",
+     "start": 111.7,
+     "key": false
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "start": 0.5,
+   "end": 6.344,
+   "text": "Very early in the morning, the chief priests tied up Jesus, and handed him over to Pilate.",
+   "tempter": false
+  },
+  {
+   "start": 6.644,
+   "end": 8.722,
+   "text": "Are you the king of the Jews?",
+   "tempter": false
+  },
+  {
+   "start": 9.122,
+   "end": 10.345,
+   "text": "You have said so.",
+   "tempter": false
+  },
+  {
+   "start": 10.845,
+   "end": 17.584,
+   "text": "The chief priests accused him of many things. But Jesus made no reply, and Pilate was amazed.",
+   "tempter": false
+  },
+  {
+   "start": 18.084,
+   "end": 25.104,
+   "text": "At the festival, Pilate used to release one prisoner. A man called Barabbas was in prison for murder.",
+   "tempter": false
+  },
+  {
+   "start": 25.404,
+   "end": 28.169,
+   "text": "Do you want me to release to you the king of the Jews?",
+   "tempter": false
+  },
+  {
+   "start": 28.469,
+   "end": 29.555,
+   "text": "Give us Barabbas!",
+   "tempter": false
+  },
+  {
+   "start": 29.955,
+   "end": 33.254,
+   "text": "Then what shall I do with the one you call the king of the Jews?",
+   "tempter": false
+  },
+  {
+   "start": 33.554,
+   "end": 34.554,
+   "text": "Crucify him!",
+   "tempter": false
+  },
+  {
+   "start": 35.254,
+   "end": 42.595,
+   "text": "To please the crowd, Pilate released Barabbas. He had Jesus flogged, and handed him over to be crucified.",
+   "tempter": false
+  },
+  {
+   "start": 43.095,
+   "end": 50.14,
+   "text": "The soldiers put a purple robe on him, and a crown of thorns. They mocked him: Hail, king of the Jews!",
+   "tempter": false
+  },
+  {
+   "start": 50.64,
+   "end": 59.021,
+   "text": "They forced a man passing by, Simon of Cyrene, to carry his cross. They brought Jesus to Golgotha, the place of the skull.",
+   "tempter": false
+  },
+  {
+   "start": 59.421,
+   "end": 66.395,
+   "text": "It was nine in the morning when they crucified him. The sign above him read: The King of the Jews.",
+   "tempter": false
+  },
+  {
+   "start": 66.995,
+   "end": 72.081,
+   "text": "At noon, darkness came over the whole land, until three in the afternoon.",
+   "tempter": false
+  },
+  {
+   "start": 72.681,
+   "end": 79.242,
+   "text": "Eloi, Eloi, lama sabachthani? My God, my God, why have you forsaken me?",
+   "tempter": false
+  },
+  {
+   "start": 80.042,
+   "end": 88.104,
+   "text": "With a loud cry, Jesus breathed his last. And the curtain of the temple was torn in two, from top to bottom.",
+   "tempter": false
+  },
+  {
+   "start": 89.104,
+   "end": 91.618,
+   "text": "Surely this man was the Son of God!",
+   "tempter": false
+  },
+  {
+   "start": 92.418,
+   "end": 102.056,
+   "text": "Joseph of Arimathea took his body, wrapped it in linen, and laid it in a tomb cut out of rock. Then he rolled a stone against the entrance.",
+   "tempter": false
+  },
+  {
+   "start": 102.656,
+   "end": 107.96,
+   "text": "Mary Magdalene and Mary the mother of Joseph saw where he was laid.",
+   "tempter": false
+  },
+  {
+   "start": 108.86,
+   "end": 112.412,
+   "text": "Follow for the final part.",
+   "tempter": false
+  }
+ ]
+}

@@ -1,0 +1,3567 @@
+{
+ "duration": 106.112,
+ "scenes": [
+  {
+   "id": "plot",
+   "start": 0.0,
+   "segs": [
+    0.5
+   ],
+   "w": {
+    "two": 0.49,
+    "days": 0.66,
+    "before": 0.94,
+    "the": 1.32,
+    "passover": 1.52,
+    "the2": 2.48,
+    "chief": 2.6,
+    "priests": 2.84,
+    "were": 3.26,
+    "looking": 3.64,
+    "for": 3.88,
+    "a": 4.08,
+    "way": 4.24,
+    "to": 4.36,
+    "arrest": 4.56,
+    "jesus": 4.94,
+    "in": 5.42,
+    "secret": 5.96
+   },
+   "end": 6.804,
+   "ws": [
+    [
+     "two",
+     0.49
+    ],
+    [
+     "days",
+     0.66
+    ],
+    [
+     "before",
+     0.94
+    ],
+    [
+     "the",
+     1.32
+    ],
+    [
+     "passover",
+     1.52
+    ],
+    [
+     "the",
+     2.48
+    ],
+    [
+     "chief",
+     2.6
+    ],
+    [
+     "priests",
+     2.84
+    ],
+    [
+     "were",
+     3.26
+    ],
+    [
+     "looking",
+     3.64
+    ],
+    [
+     "for",
+     3.88
+    ],
+    [
+     "a",
+     4.08
+    ],
+    [
+     "way",
+     4.24
+    ],
+    [
+     "to",
+     4.36
+    ],
+    [
+     "arrest",
+     4.56
+    ],
+    [
+     "jesus",
+     4.94
+    ],
+    [
+     "in",
+     5.42
+    ],
+    [
+     "secret",
+     5.96
+    ]
+   ]
+  },
+  {
+   "id": "perfume",
+   "start": 6.804,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "in": 0.27,
+    "bethany": 0.416,
+    "a": 1.216,
+    "woman": 1.316,
+    "came": 1.516,
+    "with": 1.816,
+    "a2": 2.056,
+    "jar": 2.156,
+    "of": 2.496,
+    "very": 2.836,
+    "expensive": 3.116,
+    "perfume": 3.756,
+    "she": 4.976,
+    "broke": 5.196,
+    "the": 5.416,
+    "jar2": 5.656,
+    "and": 5.996,
+    "poured": 6.536,
+    "it": 6.836,
+    "on": 6.996,
+    "his": 7.096,
+    "head": 7.236
+   },
+   "end": 14.659,
+   "ws": [
+    [
+     "in",
+     0.27
+    ],
+    [
+     "bethany",
+     0.416
+    ],
+    [
+     "a",
+     1.216
+    ],
+    [
+     "woman",
+     1.316
+    ],
+    [
+     "came",
+     1.516
+    ],
+    [
+     "with",
+     1.816
+    ],
+    [
+     "a",
+     2.056
+    ],
+    [
+     "jar",
+     2.156
+    ],
+    [
+     "of",
+     2.496
+    ],
+    [
+     "very",
+     2.836
+    ],
+    [
+     "expensive",
+     3.116
+    ],
+    [
+     "perfume",
+     3.756
+    ],
+    [
+     "she",
+     4.976
+    ],
+    [
+     "broke",
+     5.196
+    ],
+    [
+     "the",
+     5.416
+    ],
+    [
+     "jar",
+     5.656
+    ],
+    [
+     "and",
+     5.996
+    ],
+    [
+     "poured",
+     6.536
+    ],
+    [
+     "it",
+     6.836
+    ],
+    [
+     "on",
+     6.996
+    ],
+    [
+     "his",
+     7.096
+    ],
+    [
+     "head",
+     7.236
+    ]
+   ]
+  },
+  {
+   "id": "beautiful",
+   "start": 14.659,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "leave": 0.27,
+    "her": 0.521,
+    "alone": 0.781,
+    "she": 1.881,
+    "has": 2.101,
+    "done": 2.241,
+    "a": 2.441,
+    "beautiful": 2.601,
+    "thing": 2.981,
+    "to": 3.481,
+    "me": 3.681,
+    "she2": 4.281,
+    "prepared": 4.481,
+    "my": 4.881,
+    "body": 5.161,
+    "for": 5.561,
+    "burial": 5.781
+   },
+   "end": 21.421,
+   "ws": [
+    [
+     "leave",
+     0.27
+    ],
+    [
+     "her",
+     0.521
+    ],
+    [
+     "alone",
+     0.781
+    ],
+    [
+     "she",
+     1.881
+    ],
+    [
+     "has",
+     2.101
+    ],
+    [
+     "done",
+     2.241
+    ],
+    [
+     "a",
+     2.441
+    ],
+    [
+     "beautiful",
+     2.601
+    ],
+    [
+     "thing",
+     2.981
+    ],
+    [
+     "to",
+     3.481
+    ],
+    [
+     "me",
+     3.681
+    ],
+    [
+     "she",
+     4.281
+    ],
+    [
+     "prepared",
+     4.481
+    ],
+    [
+     "my",
+     4.881
+    ],
+    [
+     "body",
+     5.161
+    ],
+    [
+     "for",
+     5.561
+    ],
+    [
+     "burial",
+     5.781
+    ]
+   ]
+  },
+  {
+   "id": "judas",
+   "start": 21.421,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "then": 0.27,
+    "judas": 0.459,
+    "iscariot": 0.799,
+    "one": 1.859,
+    "of": 2.099,
+    "the": 2.219,
+    "twelve": 2.319,
+    "went": 3.159,
+    "to": 3.339,
+    "the2": 3.499,
+    "chief": 3.599,
+    "priests": 3.919,
+    "to2": 4.359,
+    "betray": 4.599,
+    "jesus": 4.939,
+    "they": 6.139,
+    "promised": 6.299,
+    "him": 6.679,
+    "money": 6.919
+   },
+   "end": 29.142,
+   "ws": [
+    [
+     "then",
+     0.27
+    ],
+    [
+     "judas",
+     0.459
+    ],
+    [
+     "iscariot",
+     0.799
+    ],
+    [
+     "one",
+     1.859
+    ],
+    [
+     "of",
+     2.099
+    ],
+    [
+     "the",
+     2.219
+    ],
+    [
+     "twelve",
+     2.319
+    ],
+    [
+     "went",
+     3.159
+    ],
+    [
+     "to",
+     3.339
+    ],
+    [
+     "the",
+     3.499
+    ],
+    [
+     "chief",
+     3.599
+    ],
+    [
+     "priests",
+     3.919
+    ],
+    [
+     "to",
+     4.359
+    ],
+    [
+     "betray",
+     4.599
+    ],
+    [
+     "jesus",
+     4.939
+    ],
+    [
+     "they",
+     6.139
+    ],
+    [
+     "promised",
+     6.299
+    ],
+    [
+     "him",
+     6.679
+    ],
+    [
+     "money",
+     6.919
+    ]
+   ]
+  },
+  {
+   "id": "supper",
+   "start": 29.142,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "on": 0.27,
+    "the": 0.31,
+    "evening": 0.578,
+    "of": 0.938,
+    "the2": 1.238,
+    "passover": 1.358,
+    "jesus": 2.398,
+    "sat": 2.718,
+    "at": 3.198,
+    "the3": 3.358,
+    "table": 3.458,
+    "with": 3.858,
+    "the4": 4.118,
+    "twelve": 4.218
+   },
+   "end": 34.087,
+   "ws": [
+    [
+     "on",
+     0.27
+    ],
+    [
+     "the",
+     0.31
+    ],
+    [
+     "evening",
+     0.578
+    ],
+    [
+     "of",
+     0.938
+    ],
+    [
+     "the",
+     1.238
+    ],
+    [
+     "passover",
+     1.358
+    ],
+    [
+     "jesus",
+     2.398
+    ],
+    [
+     "sat",
+     2.718
+    ],
+    [
+     "at",
+     3.198
+    ],
+    [
+     "the",
+     3.358
+    ],
+    [
+     "table",
+     3.458
+    ],
+    [
+     "with",
+     3.858
+    ],
+    [
+     "the",
+     4.118
+    ],
+    [
+     "twelve",
+     4.218
+    ]
+   ]
+  },
+  {
+   "id": "betray",
+   "start": 34.087,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "truly": 0.273,
+    "i": 0.593,
+    "tell": 0.853,
+    "you": 1.113,
+    "one": 1.573,
+    "of": 1.673,
+    "you2": 1.753,
+    "will": 1.893,
+    "betray": 2.013,
+    "me": 2.453,
+    "one2": 3.333,
+    "who": 3.693,
+    "is": 3.913,
+    "eating": 4.093,
+    "with": 4.473,
+    "me2": 4.793
+   },
+   "end": 39.577,
+   "ws": [
+    [
+     "truly",
+     0.273
+    ],
+    [
+     "i",
+     0.593
+    ],
+    [
+     "tell",
+     0.853
+    ],
+    [
+     "you",
+     1.113
+    ],
+    [
+     "one",
+     1.573
+    ],
+    [
+     "of",
+     1.673
+    ],
+    [
+     "you",
+     1.753
+    ],
+    [
+     "will",
+     1.893
+    ],
+    [
+     "betray",
+     2.013
+    ],
+    [
+     "me",
+     2.453
+    ],
+    [
+     "one",
+     3.333
+    ],
+    [
+     "who",
+     3.693
+    ],
+    [
+     "is",
+     3.913
+    ],
+    [
+     "eating",
+     4.093
+    ],
+    [
+     "with",
+     4.473
+    ],
+    [
+     "me",
+     4.793
+    ]
+   ]
+  },
+  {
+   "id": "bread",
+   "start": 39.577,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "he": 0.283,
+    "took": 0.383,
+    "bread": 0.603,
+    "gave": 1.363,
+    "thanks": 1.523,
+    "broke": 2.323,
+    "it": 2.483,
+    "and": 3.023,
+    "gave2": 3.123,
+    "it2": 3.343,
+    "to": 3.483,
+    "them": 3.663
+   },
+   "end": 43.736,
+   "ws": [
+    [
+     "he",
+     0.283
+    ],
+    [
+     "took",
+     0.383
+    ],
+    [
+     "bread",
+     0.603
+    ],
+    [
+     "gave",
+     1.363
+    ],
+    [
+     "thanks",
+     1.523
+    ],
+    [
+     "broke",
+     2.323
+    ],
+    [
+     "it",
+     2.483
+    ],
+    [
+     "and",
+     3.023
+    ],
+    [
+     "gave",
+     3.123
+    ],
+    [
+     "it",
+     3.343
+    ],
+    [
+     "to",
+     3.483
+    ],
+    [
+     "them",
+     3.663
+    ]
+   ]
+  },
+  {
+   "id": "body",
+   "start": 43.736,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "take": 0.284,
+    "it": 0.544,
+    "this": 0.944,
+    "is": 1.104,
+    "my": 1.344,
+    "body": 1.564
+   },
+   "end": 46.359,
+   "ws": [
+    [
+     "take",
+     0.284
+    ],
+    [
+     "it",
+     0.544
+    ],
+    [
+     "this",
+     0.944
+    ],
+    [
+     "is",
+     1.104
+    ],
+    [
+     "my",
+     1.344
+    ],
+    [
+     "body",
+     1.564
+    ]
+   ]
+  },
+  {
+   "id": "cup",
+   "start": 46.359,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "then": 0.27,
+    "he": 0.461,
+    "took": 0.561,
+    "the": 0.741,
+    "cup": 0.921,
+    "gave": 1.581,
+    "thanks": 1.781,
+    "and": 2.581,
+    "they": 2.781,
+    "all": 2.901,
+    "drank": 3.141,
+    "from": 3.461,
+    "it": 3.721
+   },
+   "end": 50.546,
+   "ws": [
+    [
+     "then",
+     0.27
+    ],
+    [
+     "he",
+     0.461
+    ],
+    [
+     "took",
+     0.561
+    ],
+    [
+     "the",
+     0.741
+    ],
+    [
+     "cup",
+     0.921
+    ],
+    [
+     "gave",
+     1.581
+    ],
+    [
+     "thanks",
+     1.781
+    ],
+    [
+     "and",
+     2.581
+    ],
+    [
+     "they",
+     2.781
+    ],
+    [
+     "all",
+     2.901
+    ],
+    [
+     "drank",
+     3.141
+    ],
+    [
+     "from",
+     3.461
+    ],
+    [
+     "it",
+     3.721
+    ]
+   ]
+  },
+  {
+   "id": "blood",
+   "start": 50.546,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "this": 0.294,
+    "is": 0.554,
+    "my": 0.794,
+    "blood": 1.074,
+    "of": 1.474,
+    "the": 1.694,
+    "covenant": 1.814,
+    "which": 2.674,
+    "is2": 2.994,
+    "poured": 3.174,
+    "out": 3.554,
+    "for": 3.814,
+    "many": 4.054
+   },
+   "end": 55.504,
+   "ws": [
+    [
+     "this",
+     0.294
+    ],
+    [
+     "is",
+     0.554
+    ],
+    [
+     "my",
+     0.794
+    ],
+    [
+     "blood",
+     1.074
+    ],
+    [
+     "of",
+     1.474
+    ],
+    [
+     "the",
+     1.694
+    ],
+    [
+     "covenant",
+     1.814
+    ],
+    [
+     "which",
+     2.674
+    ],
+    [
+     "is",
+     2.994
+    ],
+    [
+     "poured",
+     3.174
+    ],
+    [
+     "out",
+     3.554
+    ],
+    [
+     "for",
+     3.814
+    ],
+    [
+     "many",
+     4.054
+    ]
+   ]
+  },
+  {
+   "id": "garden",
+   "start": 55.504,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "they": 0.27,
+    "went": 0.31,
+    "to": 0.596,
+    "a": 0.776,
+    "garden": 0.876,
+    "called": 1.256,
+    "gethsemane": 1.716,
+    "jesus": 2.976,
+    "was": 3.336,
+    "deeply": 3.896,
+    "troubled": 4.276
+   },
+   "end": 60.722,
+   "ws": [
+    [
+     "they",
+     0.27
+    ],
+    [
+     "went",
+     0.31
+    ],
+    [
+     "to",
+     0.596
+    ],
+    [
+     "a",
+     0.776
+    ],
+    [
+     "garden",
+     0.876
+    ],
+    [
+     "called",
+     1.256
+    ],
+    [
+     "gethsemane",
+     1.716
+    ],
+    [
+     "jesus",
+     2.976
+    ],
+    [
+     "was",
+     3.336
+    ],
+    [
+     "deeply",
+     3.896
+    ],
+    [
+     "troubled",
+     4.276
+    ]
+   ]
+  },
+  {
+   "id": "abba",
+   "start": 60.722,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "abba": 0.278,
+    "father": 0.878,
+    "everything": 1.458,
+    "is": 1.838,
+    "possible": 2.158,
+    "for": 2.738,
+    "you": 3.078,
+    "take": 3.938,
+    "this": 4.178,
+    "cup": 4.478,
+    "from": 4.778,
+    "me": 5.058,
+    "yet": 5.958,
+    "not": 6.158,
+    "what": 6.438,
+    "i": 6.698,
+    "will": 6.918,
+    "but": 7.498,
+    "what2": 7.598,
+    "you2": 7.858,
+    "will2": 8.098
+   },
+   "end": 70.058,
+   "ws": [
+    [
+     "abba",
+     0.278
+    ],
+    [
+     "father",
+     0.878
+    ],
+    [
+     "everything",
+     1.458
+    ],
+    [
+     "is",
+     1.838
+    ],
+    [
+     "possible",
+     2.158
+    ],
+    [
+     "for",
+     2.738
+    ],
+    [
+     "you",
+     3.078
+    ],
+    [
+     "take",
+     3.938
+    ],
+    [
+     "this",
+     4.178
+    ],
+    [
+     "cup",
+     4.478
+    ],
+    [
+     "from",
+     4.778
+    ],
+    [
+     "me",
+     5.058
+    ],
+    [
+     "yet",
+     5.958
+    ],
+    [
+     "not",
+     6.158
+    ],
+    [
+     "what",
+     6.438
+    ],
+    [
+     "i",
+     6.698
+    ],
+    [
+     "will",
+     6.918
+    ],
+    [
+     "but",
+     7.498
+    ],
+    [
+     "what",
+     7.598
+    ],
+    [
+     "you",
+     7.858
+    ],
+    [
+     "will",
+     8.098
+    ]
+   ]
+  },
+  {
+   "id": "sleeping",
+   "start": 70.058,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "three": 0.27,
+    "times": 0.462,
+    "he": 1.002,
+    "came": 1.202,
+    "back": 1.402,
+    "and": 1.742,
+    "found": 2.322,
+    "his": 2.602,
+    "disciples": 2.822,
+    "sleeping": 3.382
+   },
+   "end": 74.546,
+   "ws": [
+    [
+     "three",
+     0.27
+    ],
+    [
+     "times",
+     0.462
+    ],
+    [
+     "he",
+     1.002
+    ],
+    [
+     "came",
+     1.202
+    ],
+    [
+     "back",
+     1.402
+    ],
+    [
+     "and",
+     1.742
+    ],
+    [
+     "found",
+     2.322
+    ],
+    [
+     "his",
+     2.602
+    ],
+    [
+     "disciples",
+     2.822
+    ],
+    [
+     "sleeping",
+     3.382
+    ]
+   ]
+  },
+  {
+   "id": "hour",
+   "start": 74.546,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "enough": 0.294,
+    "the": 0.594,
+    "hour": 0.854,
+    "has": 1.154,
+    "come": 1.354,
+    "look": 2.214,
+    "my": 2.454,
+    "betrayer": 2.554,
+    "is": 3.114,
+    "here": 3.254
+   },
+   "end": 78.345,
+   "ws": [
+    [
+     "enough",
+     0.294
+    ],
+    [
+     "the",
+     0.594
+    ],
+    [
+     "hour",
+     0.854
+    ],
+    [
+     "has",
+     1.154
+    ],
+    [
+     "come",
+     1.354
+    ],
+    [
+     "look",
+     2.214
+    ],
+    [
+     "my",
+     2.454
+    ],
+    [
+     "betrayer",
+     2.554
+    ],
+    [
+     "is",
+     3.114
+    ],
+    [
+     "here",
+     3.254
+    ]
+   ]
+  },
+  {
+   "id": "kiss",
+   "start": 78.345,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "judas": 0.315,
+    "came": 0.535,
+    "with": 0.935,
+    "a": 1.115,
+    "crowd": 1.255,
+    "carrying": 1.675,
+    "swords": 2.115,
+    "and": 2.575,
+    "clubs": 2.875,
+    "he": 3.635,
+    "went": 3.975,
+    "up": 4.135,
+    "to": 4.315,
+    "jesus": 4.475,
+    "and2": 4.795,
+    "kissed": 5.415,
+    "him": 5.755
+   },
+   "end": 84.792,
+   "ws": [
+    [
+     "judas",
+     0.315
+    ],
+    [
+     "came",
+     0.535
+    ],
+    [
+     "with",
+     0.935
+    ],
+    [
+     "a",
+     1.115
+    ],
+    [
+     "crowd",
+     1.255
+    ],
+    [
+     "carrying",
+     1.675
+    ],
+    [
+     "swords",
+     2.115
+    ],
+    [
+     "and",
+     2.575
+    ],
+    [
+     "clubs",
+     2.875
+    ],
+    [
+     "he",
+     3.635
+    ],
+    [
+     "went",
+     3.975
+    ],
+    [
+     "up",
+     4.135
+    ],
+    [
+     "to",
+     4.315
+    ],
+    [
+     "jesus",
+     4.475
+    ],
+    [
+     "and",
+     4.795
+    ],
+    [
+     "kissed",
+     5.415
+    ],
+    [
+     "him",
+     5.755
+    ]
+   ]
+  },
+  {
+   "id": "fled",
+   "start": 84.792,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "they": 0.27,
+    "seized": 0.428,
+    "jesus": 0.908,
+    "and": 2.048,
+    "everyone": 2.248,
+    "deserted": 2.668,
+    "him": 3.088,
+    "and2": 3.568,
+    "fled": 3.908
+   },
+   "end": 89.718,
+   "ws": [
+    [
+     "they",
+     0.27
+    ],
+    [
+     "seized",
+     0.428
+    ],
+    [
+     "jesus",
+     0.908
+    ],
+    [
+     "and",
+     2.048
+    ],
+    [
+     "everyone",
+     2.248
+    ],
+    [
+     "deserted",
+     2.668
+    ],
+    [
+     "him",
+     3.088
+    ],
+    [
+     "and",
+     3.568
+    ],
+    [
+     "fled",
+     3.908
+    ]
+   ]
+  },
+  {
+   "id": "deny",
+   "start": 89.718,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "peter": 0.27,
+    "followed": 0.502,
+    "at": 0.922,
+    "a": 1.202,
+    "distance": 1.322,
+    "by": 2.402,
+    "a2": 2.502,
+    "fire": 2.642,
+    "three": 2.922,
+    "times": 3.302,
+    "he": 3.782,
+    "said": 3.902,
+    "i": 4.522,
+    "do": 4.642,
+    "not": 4.782,
+    "know": 4.922,
+    "the": 5.182,
+    "man": 5.322,
+    "then": 6.162,
+    "the2": 6.342,
+    "rooster": 6.542,
+    "crowed": 6.862
+   },
+   "end": 97.6,
+   "ws": [
+    [
+     "peter",
+     0.27
+    ],
+    [
+     "followed",
+     0.502
+    ],
+    [
+     "at",
+     0.922
+    ],
+    [
+     "a",
+     1.202
+    ],
+    [
+     "distance",
+     1.322
+    ],
+    [
+     "by",
+     2.402
+    ],
+    [
+     "a",
+     2.502
+    ],
+    [
+     "fire",
+     2.642
+    ],
+    [
+     "three",
+     2.922
+    ],
+    [
+     "times",
+     3.302
+    ],
+    [
+     "he",
+     3.782
+    ],
+    [
+     "said",
+     3.902
+    ],
+    [
+     "i",
+     4.522
+    ],
+    [
+     "do",
+     4.642
+    ],
+    [
+     "not",
+     4.782
+    ],
+    [
+     "know",
+     4.922
+    ],
+    [
+     "the",
+     5.182
+    ],
+    [
+     "man",
+     5.322
+    ],
+    [
+     "then",
+     6.162
+    ],
+    [
+     "the",
+     6.342
+    ],
+    [
+     "rooster",
+     6.542
+    ],
+    [
+     "crowed",
+     6.862
+    ]
+   ]
+  },
+  {
+   "id": "wept",
+   "start": 97.6,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "and": 0.27,
+    "peter": 0.44,
+    "broke": 0.78,
+    "down": 1.14,
+    "and2": 1.62,
+    "wept": 2.24
+   },
+   "end": 101.204,
+   "ws": [
+    [
+     "and",
+     0.27
+    ],
+    [
+     "peter",
+     0.44
+    ],
+    [
+     "broke",
+     0.78
+    ],
+    [
+     "down",
+     1.14
+    ],
+    [
+     "and",
+     1.62
+    ],
+    [
+     "wept",
+     2.24
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "start": 101.204,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "follow": 1.576,
+    "for": 2.256,
+    "part": 2.556,
+    "eighteen": 2.875
+   },
+   "end": 106.112,
+   "ws": [
+    [
+     "follow",
+     1.576
+    ],
+    [
+     "for",
+     2.256
+    ],
+    [
+     "part",
+     2.556
+    ],
+    [
+     "eighteen",
+     2.875
+    ]
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.49,
+   "end": 1.52,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Two",
+     "start": 0.49,
+     "key": false
+    },
+    {
+     "text": "days",
+     "start": 0.66,
+     "key": false
+    },
+    {
+     "text": "before",
+     "start": 0.94,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 1.32,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 1.52,
+   "end": 3.26,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Passover,",
+     "start": 1.52,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 2.48,
+     "key": false
+    },
+    {
+     "text": "chief",
+     "start": 2.6,
+     "key": false
+    },
+    {
+     "text": "priests",
+     "start": 2.84,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 3.26,
+   "end": 4.24,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "were",
+     "start": 3.26,
+     "key": false
+    },
+    {
+     "text": "looking",
+     "start": 3.64,
+     "key": false
+    },
+    {
+     "text": "for",
+     "start": 3.88,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 4.08,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 4.24,
+   "end": 5.42,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "way",
+     "start": 4.24,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 4.36,
+     "key": false
+    },
+    {
+     "text": "arrest",
+     "start": 4.56,
+     "key": true
+    },
+    {
+     "text": "Jesus",
+     "start": 4.94,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 5.42,
+   "end": 6.934,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "in",
+     "start": 5.42,
+     "key": false
+    },
+    {
+     "text": "secret.",
+     "start": 5.96,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 7.074,
+   "end": 8.02,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "In",
+     "start": 7.074,
+     "key": false
+    },
+    {
+     "text": "Bethany,",
+     "start": 7.22,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 8.02,
+   "end": 8.86,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "a",
+     "start": 8.02,
+     "key": false
+    },
+    {
+     "text": "woman",
+     "start": 8.12,
+     "key": false
+    },
+    {
+     "text": "came",
+     "start": 8.32,
+     "key": false
+    },
+    {
+     "text": "with",
+     "start": 8.62,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 8.86,
+   "end": 9.92,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "a",
+     "start": 8.86,
+     "key": false
+    },
+    {
+     "text": "jar",
+     "start": 8.96,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 9.3,
+     "key": false
+    },
+    {
+     "text": "very",
+     "start": 9.64,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 9.92,
+   "end": 11.78,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "expensive",
+     "start": 9.92,
+     "key": false
+    },
+    {
+     "text": "perfume.",
+     "start": 10.56,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 11.78,
+   "end": 12.8,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "She",
+     "start": 11.78,
+     "key": false
+    },
+    {
+     "text": "broke",
+     "start": 12.0,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 12.22,
+     "key": false
+    },
+    {
+     "text": "jar,",
+     "start": 12.46,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 12.8,
+   "end": 13.9,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 12.8,
+     "key": false
+    },
+    {
+     "text": "poured",
+     "start": 13.34,
+     "key": false
+    },
+    {
+     "text": "it",
+     "start": 13.64,
+     "key": false
+    },
+    {
+     "text": "on",
+     "start": 13.8,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 13.9,
+   "end": 14.789,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "his",
+     "start": 13.9,
+     "key": false
+    },
+    {
+     "text": "head.",
+     "start": 14.04,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 14.929,
+   "end": 16.54,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Leave",
+     "start": 14.929,
+     "key": false
+    },
+    {
+     "text": "her",
+     "start": 15.18,
+     "key": false
+    },
+    {
+     "text": "alone.",
+     "start": 15.44,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 16.54,
+   "end": 17.26,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "She",
+     "start": 16.54,
+     "key": false
+    },
+    {
+     "text": "has",
+     "start": 16.76,
+     "key": false
+    },
+    {
+     "text": "done",
+     "start": 16.9,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 17.1,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 17.26,
+   "end": 18.94,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "beautiful",
+     "start": 17.26,
+     "key": true
+    },
+    {
+     "text": "thing",
+     "start": 17.64,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 18.14,
+     "key": false
+    },
+    {
+     "text": "me.",
+     "start": 18.34,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 18.94,
+   "end": 20.22,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "She",
+     "start": 18.94,
+     "key": false
+    },
+    {
+     "text": "prepared",
+     "start": 19.14,
+     "key": false
+    },
+    {
+     "text": "my",
+     "start": 19.54,
+     "key": false
+    },
+    {
+     "text": "body",
+     "start": 19.82,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 20.22,
+   "end": 21.451,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "for",
+     "start": 20.22,
+     "key": false
+    },
+    {
+     "text": "burial.",
+     "start": 20.44,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 21.691,
+   "end": 23.28,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Then",
+     "start": 21.691,
+     "key": false
+    },
+    {
+     "text": "Judas",
+     "start": 21.88,
+     "key": true
+    },
+    {
+     "text": "Iscariot,",
+     "start": 22.22,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 23.28,
+   "end": 24.58,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "one",
+     "start": 23.28,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 23.52,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 23.64,
+     "key": false
+    },
+    {
+     "text": "twelve,",
+     "start": 23.74,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 24.58,
+   "end": 25.34,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "went",
+     "start": 24.58,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 24.76,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 24.92,
+     "key": false
+    },
+    {
+     "text": "chief",
+     "start": 25.02,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 25.34,
+   "end": 27.56,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "priests",
+     "start": 25.34,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 25.78,
+     "key": false
+    },
+    {
+     "text": "betray",
+     "start": 26.02,
+     "key": false
+    },
+    {
+     "text": "Jesus.",
+     "start": 26.36,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 27.56,
+   "end": 29.172,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "They",
+     "start": 27.56,
+     "key": false
+    },
+    {
+     "text": "promised",
+     "start": 27.72,
+     "key": false
+    },
+    {
+     "text": "him",
+     "start": 28.1,
+     "key": false
+    },
+    {
+     "text": "money.",
+     "start": 28.34,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 29.412,
+   "end": 30.38,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "On",
+     "start": 29.412,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 29.452,
+     "key": false
+    },
+    {
+     "text": "evening",
+     "start": 29.72,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 30.08,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 30.38,
+   "end": 31.54,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 30.38,
+     "key": false
+    },
+    {
+     "text": "Passover,",
+     "start": 30.5,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 31.54,
+   "end": 32.6,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Jesus",
+     "start": 31.54,
+     "key": false
+    },
+    {
+     "text": "sat",
+     "start": 31.86,
+     "key": false
+    },
+    {
+     "text": "at",
+     "start": 32.34,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 32.5,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 32.6,
+   "end": 34.317,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "table",
+     "start": 32.6,
+     "key": false
+    },
+    {
+     "text": "with",
+     "start": 33.0,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 33.26,
+     "key": false
+    },
+    {
+     "text": "twelve.",
+     "start": 33.36,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 34.36,
+   "end": 35.66,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Truly",
+     "start": 34.36,
+     "key": false
+    },
+    {
+     "text": "I",
+     "start": 34.68,
+     "key": false
+    },
+    {
+     "text": "tell",
+     "start": 34.94,
+     "key": false
+    },
+    {
+     "text": "you,",
+     "start": 35.2,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 35.66,
+   "end": 36.1,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "one",
+     "start": 35.66,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 35.76,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 35.84,
+     "key": false
+    },
+    {
+     "text": "will",
+     "start": 35.98,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 36.1,
+   "end": 37.42,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "betray",
+     "start": 36.1,
+     "key": true
+    },
+    {
+     "text": "me.",
+     "start": 36.54,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 37.42,
+   "end": 38.56,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "One",
+     "start": 37.42,
+     "key": false
+    },
+    {
+     "text": "who",
+     "start": 37.78,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 38.0,
+     "key": false
+    },
+    {
+     "text": "eating",
+     "start": 38.18,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 38.56,
+   "end": 39.507,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "with",
+     "start": 38.56,
+     "key": false
+    },
+    {
+     "text": "me.",
+     "start": 38.88,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 39.86,
+   "end": 40.94,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "He",
+     "start": 39.86,
+     "key": false
+    },
+    {
+     "text": "took",
+     "start": 39.96,
+     "key": false
+    },
+    {
+     "text": "bread,",
+     "start": 40.18,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 40.94,
+   "end": 41.9,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "gave",
+     "start": 40.94,
+     "key": false
+    },
+    {
+     "text": "thanks,",
+     "start": 41.1,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 41.9,
+   "end": 42.6,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "broke",
+     "start": 41.9,
+     "key": false
+    },
+    {
+     "text": "it,",
+     "start": 42.06,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 42.6,
+   "end": 43.966,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 42.6,
+     "key": false
+    },
+    {
+     "text": "gave",
+     "start": 42.7,
+     "key": false
+    },
+    {
+     "text": "it",
+     "start": 42.92,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 43.06,
+     "key": false
+    },
+    {
+     "text": "them.",
+     "start": 43.24,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 44.02,
+   "end": 44.68,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Take",
+     "start": 44.02,
+     "key": false
+    },
+    {
+     "text": "it.",
+     "start": 44.28,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 44.68,
+   "end": 46.289,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "This",
+     "start": 44.68,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 44.84,
+     "key": false
+    },
+    {
+     "text": "my",
+     "start": 45.08,
+     "key": false
+    },
+    {
+     "text": "body.",
+     "start": 45.3,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 46.629,
+   "end": 47.28,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Then",
+     "start": 46.629,
+     "key": false
+    },
+    {
+     "text": "he",
+     "start": 46.82,
+     "key": false
+    },
+    {
+     "text": "took",
+     "start": 46.92,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 47.1,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 47.28,
+   "end": 48.94,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "cup,",
+     "start": 47.28,
+     "key": true
+    },
+    {
+     "text": "gave",
+     "start": 47.94,
+     "key": false
+    },
+    {
+     "text": "thanks,",
+     "start": 48.14,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 48.94,
+   "end": 49.82,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 48.94,
+     "key": false
+    },
+    {
+     "text": "they",
+     "start": 49.14,
+     "key": false
+    },
+    {
+     "text": "all",
+     "start": 49.26,
+     "key": false
+    },
+    {
+     "text": "drank",
+     "start": 49.5,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 49.82,
+   "end": 50.776,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "from",
+     "start": 49.82,
+     "key": false
+    },
+    {
+     "text": "it.",
+     "start": 50.08,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 50.84,
+   "end": 52.02,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "This",
+     "start": 50.84,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 51.1,
+     "key": false
+    },
+    {
+     "text": "my",
+     "start": 51.34,
+     "key": false
+    },
+    {
+     "text": "blood",
+     "start": 51.62,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 52.02,
+   "end": 53.22,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "of",
+     "start": 52.02,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 52.24,
+     "key": false
+    },
+    {
+     "text": "covenant,",
+     "start": 52.36,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 53.22,
+   "end": 54.36,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "which",
+     "start": 53.22,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 53.54,
+     "key": false
+    },
+    {
+     "text": "poured",
+     "start": 53.72,
+     "key": false
+    },
+    {
+     "text": "out",
+     "start": 54.1,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 54.36,
+   "end": 55.334,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "for",
+     "start": 54.36,
+     "key": false
+    },
+    {
+     "text": "many.",
+     "start": 54.6,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 55.774,
+   "end": 56.38,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "They",
+     "start": 55.774,
+     "key": false
+    },
+    {
+     "text": "went",
+     "start": 55.814,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 56.1,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 56.28,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 56.38,
+   "end": 58.48,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "garden",
+     "start": 56.38,
+     "key": false
+    },
+    {
+     "text": "called",
+     "start": 56.76,
+     "key": false
+    },
+    {
+     "text": "Gethsemane.",
+     "start": 57.22,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 58.48,
+   "end": 60.852,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Jesus",
+     "start": 58.48,
+     "key": false
+    },
+    {
+     "text": "was",
+     "start": 58.84,
+     "key": false
+    },
+    {
+     "text": "deeply",
+     "start": 59.4,
+     "key": false
+    },
+    {
+     "text": "troubled.",
+     "start": 59.78,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 61.0,
+   "end": 62.18,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Abba,",
+     "start": 61.0,
+     "key": true
+    },
+    {
+     "text": "Father,",
+     "start": 61.6,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 62.18,
+   "end": 63.8,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "everything",
+     "start": 62.18,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 62.56,
+     "key": false
+    },
+    {
+     "text": "possible",
+     "start": 62.88,
+     "key": false
+    },
+    {
+     "text": "for",
+     "start": 63.46,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 63.8,
+   "end": 65.5,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "you.",
+     "start": 63.8,
+     "key": false
+    },
+    {
+     "text": "Take",
+     "start": 64.66,
+     "key": false
+    },
+    {
+     "text": "this",
+     "start": 64.9,
+     "key": false
+    },
+    {
+     "text": "cup",
+     "start": 65.2,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 65.5,
+   "end": 66.68,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "from",
+     "start": 65.5,
+     "key": false
+    },
+    {
+     "text": "me.",
+     "start": 65.78,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 66.68,
+   "end": 67.64,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Yet",
+     "start": 66.68,
+     "key": false
+    },
+    {
+     "text": "not",
+     "start": 66.88,
+     "key": false
+    },
+    {
+     "text": "what",
+     "start": 67.16,
+     "key": false
+    },
+    {
+     "text": "I",
+     "start": 67.42,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 67.64,
+   "end": 69.688,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "will,",
+     "start": 67.64,
+     "key": true
+    },
+    {
+     "text": "but",
+     "start": 68.22,
+     "key": false
+    },
+    {
+     "text": "what",
+     "start": 68.32,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 68.58,
+     "key": false
+    },
+    {
+     "text": "will.",
+     "start": 68.82,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 70.328,
+   "end": 71.46,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Three",
+     "start": 70.328,
+     "key": false
+    },
+    {
+     "text": "times",
+     "start": 70.52,
+     "key": false
+    },
+    {
+     "text": "he",
+     "start": 71.06,
+     "key": false
+    },
+    {
+     "text": "came",
+     "start": 71.26,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 71.46,
+   "end": 72.88,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "back,",
+     "start": 71.46,
+     "key": false
+    },
+    {
+     "text": "and",
+     "start": 71.8,
+     "key": false
+    },
+    {
+     "text": "found",
+     "start": 72.38,
+     "key": false
+    },
+    {
+     "text": "his",
+     "start": 72.66,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 72.88,
+   "end": 74.676,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "disciples",
+     "start": 72.88,
+     "key": false
+    },
+    {
+     "text": "sleeping.",
+     "start": 73.44,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 74.84,
+   "end": 75.9,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Enough!",
+     "start": 74.84,
+     "key": false
+    },
+    {
+     "text": "The",
+     "start": 75.14,
+     "key": false
+    },
+    {
+     "text": "hour",
+     "start": 75.4,
+     "key": true
+    },
+    {
+     "text": "has",
+     "start": 75.7,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 75.9,
+   "end": 77.0,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "come.",
+     "start": 75.9,
+     "key": false
+    },
+    {
+     "text": "Look,",
+     "start": 76.76,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 77.0,
+   "end": 78.475,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "my",
+     "start": 77.0,
+     "key": false
+    },
+    {
+     "text": "betrayer",
+     "start": 77.1,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 77.66,
+     "key": false
+    },
+    {
+     "text": "here!",
+     "start": 77.8,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 78.66,
+   "end": 79.6,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Judas",
+     "start": 78.66,
+     "key": false
+    },
+    {
+     "text": "came",
+     "start": 78.88,
+     "key": false
+    },
+    {
+     "text": "with",
+     "start": 79.28,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 79.46,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 79.6,
+   "end": 81.22,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "crowd",
+     "start": 79.6,
+     "key": false
+    },
+    {
+     "text": "carrying",
+     "start": 80.02,
+     "key": false
+    },
+    {
+     "text": "swords",
+     "start": 80.46,
+     "key": false
+    },
+    {
+     "text": "and",
+     "start": 80.92,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 81.22,
+   "end": 82.66,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "clubs.",
+     "start": 81.22,
+     "key": false
+    },
+    {
+     "text": "He",
+     "start": 81.98,
+     "key": false
+    },
+    {
+     "text": "went",
+     "start": 82.32,
+     "key": false
+    },
+    {
+     "text": "up",
+     "start": 82.48,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 82.66,
+   "end": 83.14,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "to",
+     "start": 82.66,
+     "key": false
+    },
+    {
+     "text": "Jesus,",
+     "start": 82.82,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 83.14,
+   "end": 84.822,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 83.14,
+     "key": false
+    },
+    {
+     "text": "kissed",
+     "start": 83.76,
+     "key": true
+    },
+    {
+     "text": "him.",
+     "start": 84.1,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 85.062,
+   "end": 86.84,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "They",
+     "start": 85.062,
+     "key": false
+    },
+    {
+     "text": "seized",
+     "start": 85.22,
+     "key": false
+    },
+    {
+     "text": "Jesus.",
+     "start": 85.7,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 86.84,
+   "end": 88.36,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "And",
+     "start": 86.84,
+     "key": false
+    },
+    {
+     "text": "everyone",
+     "start": 87.04,
+     "key": false
+    },
+    {
+     "text": "deserted",
+     "start": 87.46,
+     "key": false
+    },
+    {
+     "text": "him,",
+     "start": 87.88,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 88.36,
+   "end": 89.648,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 88.36,
+     "key": false
+    },
+    {
+     "text": "fled.",
+     "start": 88.7,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 89.988,
+   "end": 91.04,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Peter",
+     "start": 89.988,
+     "key": false
+    },
+    {
+     "text": "followed",
+     "start": 90.22,
+     "key": false
+    },
+    {
+     "text": "at",
+     "start": 90.64,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 90.92,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 91.04,
+   "end": 92.64,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "distance.",
+     "start": 91.04,
+     "key": false
+    },
+    {
+     "text": "By",
+     "start": 92.12,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 92.22,
+     "key": false
+    },
+    {
+     "text": "fire,",
+     "start": 92.36,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 92.64,
+   "end": 94.24,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "three",
+     "start": 92.64,
+     "key": true
+    },
+    {
+     "text": "times",
+     "start": 93.02,
+     "key": false
+    },
+    {
+     "text": "he",
+     "start": 93.5,
+     "key": false
+    },
+    {
+     "text": "said:",
+     "start": 93.62,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 94.24,
+   "end": 94.9,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "I",
+     "start": 94.24,
+     "key": false
+    },
+    {
+     "text": "do",
+     "start": 94.36,
+     "key": false
+    },
+    {
+     "text": "not",
+     "start": 94.5,
+     "key": false
+    },
+    {
+     "text": "know",
+     "start": 94.64,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 94.9,
+   "end": 95.88,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 94.9,
+     "key": false
+    },
+    {
+     "text": "man.",
+     "start": 95.04,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 95.88,
+   "end": 97.63,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Then",
+     "start": 95.88,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 96.06,
+     "key": false
+    },
+    {
+     "text": "rooster",
+     "start": 96.26,
+     "key": true
+    },
+    {
+     "text": "crowed.",
+     "start": 96.58,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 97.87,
+   "end": 99.22,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "And",
+     "start": 97.87,
+     "key": false
+    },
+    {
+     "text": "Peter",
+     "start": 98.04,
+     "key": false
+    },
+    {
+     "text": "broke",
+     "start": 98.38,
+     "key": false
+    },
+    {
+     "text": "down,",
+     "start": 98.74,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 99.22,
+   "end": 100.834,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 99.22,
+     "key": false
+    },
+    {
+     "text": "wept.",
+     "start": 99.84,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 102.78,
+   "end": 105.362,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Follow",
+     "start": 102.78,
+     "key": true
+    },
+    {
+     "text": "for",
+     "start": 103.46,
+     "key": false
+    },
+    {
+     "text": "part",
+     "start": 103.76,
+     "key": false
+    },
+    {
+     "text": "eighteen.",
+     "start": 104.079,
+     "key": false
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "start": 0.5,
+   "end": 6.684,
+   "text": "Two days before the Passover, the chief priests were looking for a way to arrest Jesus in secret.",
+   "tempter": false
+  },
+  {
+   "start": 7.084,
+   "end": 14.539,
+   "text": "In Bethany, a woman came with a jar of very expensive perfume. She broke the jar, and poured it on his head.",
+   "tempter": false
+  },
+  {
+   "start": 14.939,
+   "end": 21.201,
+   "text": "Leave her alone. She has done a beautiful thing to me. She prepared my body for burial.",
+   "tempter": false
+  },
+  {
+   "start": 21.701,
+   "end": 28.922,
+   "text": "Then Judas Iscariot, one of the twelve, went to the chief priests to betray Jesus. They promised him money.",
+   "tempter": false
+  },
+  {
+   "start": 29.422,
+   "end": 34.067,
+   "text": "On the evening of the Passover, Jesus sat at the table with the twelve.",
+   "tempter": false
+  },
+  {
+   "start": 34.367,
+   "end": 39.257,
+   "text": "Truly I tell you, one of you will betray me. One who is eating with me.",
+   "tempter": false
+  },
+  {
+   "start": 39.857,
+   "end": 43.716,
+   "text": "He took bread, gave thanks, broke it, and gave it to them.",
+   "tempter": false
+  },
+  {
+   "start": 44.016,
+   "end": 46.039,
+   "text": "Take it. This is my body.",
+   "tempter": false
+  },
+  {
+   "start": 46.639,
+   "end": 50.526,
+   "text": "Then he took the cup, gave thanks, and they all drank from it.",
+   "tempter": false
+  },
+  {
+   "start": 50.826,
+   "end": 55.084,
+   "text": "This is my blood of the covenant, which is poured out for many.",
+   "tempter": false
+  },
+  {
+   "start": 55.784,
+   "end": 60.602,
+   "text": "They went to a garden called Gethsemane. Jesus was deeply troubled.",
+   "tempter": false
+  },
+  {
+   "start": 61.002,
+   "end": 69.438,
+   "text": "Abba, Father, everything is possible for you. Take this cup from me. Yet not what I will, but what you will.",
+   "tempter": false
+  },
+  {
+   "start": 70.338,
+   "end": 74.426,
+   "text": "Three times he came back, and found his disciples sleeping.",
+   "tempter": false
+  },
+  {
+   "start": 74.826,
+   "end": 78.225,
+   "text": "Enough! The hour has come. Look, my betrayer is here!",
+   "tempter": false
+  },
+  {
+   "start": 78.625,
+   "end": 84.572,
+   "text": "Judas came with a crowd carrying swords and clubs. He went up to Jesus, and kissed him.",
+   "tempter": false
+  },
+  {
+   "start": 85.072,
+   "end": 89.398,
+   "text": "They seized Jesus. And everyone deserted him, and fled.",
+   "tempter": false
+  },
+  {
+   "start": 89.998,
+   "end": 97.38,
+   "text": "Peter followed at a distance. By a fire, three times he said: I do not know the man. Then the rooster crowed.",
+   "tempter": false
+  },
+  {
+   "start": 97.88,
+   "end": 100.584,
+   "text": "And Peter broke down, and wept.",
+   "tempter": false
+  },
+  {
+   "start": 101.484,
+   "end": 105.112,
+   "text": "Follow for part eighteen.",
+   "tempter": false
+  }
+ ]
+}

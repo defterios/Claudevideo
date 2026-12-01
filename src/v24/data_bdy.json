@@ -1,0 +1,4426 @@
+{
+ "duration": 120.254,
+ "scenes": [
+  {
+   "id": "plot",
+   "start": 0.0,
+   "segs": [
+    0.5
+   ],
+   "w": {
+    "": 0.66,
+    "onu": 1.344,
+    "sibayuh": 1.536,
+    "onu2": 1.94,
+    "ayuh": 2.06,
+    "paska": 2.22,
+    "kipara": 2.74,
+    "padri": 3.26,
+    "meh": 3.64,
+    "bipokat": 3.787,
+    "karik": 4.18,
+    "oran": 4.469,
+    "ngan": 4.753,
+    "eh": 4.819,
+    "rie": 4.86,
+    "noku": 5.08,
+    "nakap": 5.36,
+    "arrest": 5.36,
+    "jesus": 5.74
+   },
+   "end": 6.53,
+   "ws": [
+    [
+     "",
+     0.66
+    ],
+    [
+     "onu",
+     1.344
+    ],
+    [
+     "sibayuh",
+     1.536
+    ],
+    [
+     "onu",
+     1.94
+    ],
+    [
+     "ayuh",
+     2.06
+    ],
+    [
+     "paska",
+     2.22
+    ],
+    [
+     "kipara",
+     2.74
+    ],
+    [
+     "padri",
+     3.26
+    ],
+    [
+     "meh",
+     3.64
+    ],
+    [
+     "bipokat",
+     3.787
+    ],
+    [
+     "karik",
+     4.18
+    ],
+    [
+     "oran",
+     4.469
+    ],
+    [
+     "ngan",
+     4.753
+    ],
+    [
+     "eh",
+     4.819
+    ],
+    [
+     "rie",
+     4.86
+    ],
+    [
+     "noku",
+     5.08
+    ],
+    [
+     "nakap",
+     5.36
+    ],
+    [
+     "jesus",
+     5.74
+    ]
+   ]
+  },
+  {
+   "id": "perfume",
+   "start": 6.53,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "daang": 0.48,
+    "bethany": 0.87,
+    "ogi": 1.77,
+    "dayung": 1.97,
+    "neg": 2.27,
+    "toban": 2.41,
+    "ni": 2.71,
+    "jobur": 2.81,
+    "nyuo": 3.098,
+    "perfume": 3.098,
+    "onar": 3.27,
+    "de": 3.71,
+    "boye": 3.823,
+    "maar": 4.05,
+    "roga": 4.41,
+    "eh": 4.611,
+    "yeh": 5.0,
+    "meh": 5.51,
+    "motah": 5.63,
+    "tubung": 5.93,
+    "jobur2": 6.19,
+    "inuh": 7.93,
+    "ju": 7.97,
+    "meh2": 8.01,
+    "duyen": 8.05,
+    "nyuo2": 8.09,
+    "inuh2": 8.13,
+    "de2": 8.17,
+    "bak": 8.21,
+    "jesus": 8.33
+   },
+   "end": 15.78,
+   "ws": [
+    [
+     "daang",
+     0.48
+    ],
+    [
+     "bethany",
+     0.87
+    ],
+    [
+     "ogi",
+     1.77
+    ],
+    [
+     "dayung",
+     1.97
+    ],
+    [
+     "neg",
+     2.27
+    ],
+    [
+     "toban",
+     2.41
+    ],
+    [
+     "ni",
+     2.71
+    ],
+    [
+     "jobur",
+     2.81
+    ],
+    [
+     "nyuo",
+     3.098
+    ],
+    [
+     "onar",
+     3.27
+    ],
+    [
+     "de",
+     3.71
+    ],
+    [
+     "boye",
+     3.823
+    ],
+    [
+     "maar",
+     4.05
+    ],
+    [
+     "roga",
+     4.41
+    ],
+    [
+     "eh",
+     4.611
+    ],
+    [
+     "yeh",
+     5.0
+    ],
+    [
+     "meh",
+     5.51
+    ],
+    [
+     "motah",
+     5.63
+    ],
+    [
+     "tubung",
+     5.93
+    ],
+    [
+     "jobur",
+     6.19
+    ],
+    [
+     "inuh",
+     7.93
+    ],
+    [
+     "ju",
+     7.97
+    ],
+    [
+     "meh",
+     8.01
+    ],
+    [
+     "duyen",
+     8.05
+    ],
+    [
+     "nyuo",
+     8.09
+    ],
+    [
+     "inuh",
+     8.13
+    ],
+    [
+     "de",
+     8.17
+    ],
+    [
+     "bak",
+     8.21
+    ],
+    [
+     "jesus",
+     8.33
+    ]
+   ]
+  },
+  {
+   "id": "beautiful",
+   "start": 15.78,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "tanah": 0.48,
+    "negeh": 0.96,
+    "yeh": 1.619,
+    "tektek": 2.1,
+    "paguh": 2.36,
+    "beautiful": 2.36,
+    "koyuh": 2.611,
+    "de": 2.88,
+    "nai": 2.96,
+    "dayung": 3.12,
+    "itih": 3.4,
+    "duoh": 3.54,
+    "oku": 3.81,
+    "yeh2": 4.78,
+    "rie": 4.821,
+    "nyidia": 4.861,
+    "gonan": 5.105,
+    "ku": 5.38,
+    "suo": 5.484,
+    "onu": 5.71,
+    "nyaa": 5.92,
+    "rie2": 6.04,
+    "ngubur": 6.18,
+    "burial": 6.18,
+    "oku2": 6.612
+   },
+   "end": 23.082,
+   "ws": [
+    [
+     "tanah",
+     0.48
+    ],
+    [
+     "negeh",
+     0.96
+    ],
+    [
+     "yeh",
+     1.619
+    ],
+    [
+     "tektek",
+     2.1
+    ],
+    [
+     "paguh",
+     2.36
+    ],
+    [
+     "koyuh",
+     2.611
+    ],
+    [
+     "de",
+     2.88
+    ],
+    [
+     "nai",
+     2.96
+    ],
+    [
+     "dayung",
+     3.12
+    ],
+    [
+     "itih",
+     3.4
+    ],
+    [
+     "duoh",
+     3.54
+    ],
+    [
+     "oku",
+     3.81
+    ],
+    [
+     "yeh",
+     4.78
+    ],
+    [
+     "rie",
+     4.821
+    ],
+    [
+     "nyidia",
+     4.861
+    ],
+    [
+     "gonan",
+     5.105
+    ],
+    [
+     "ku",
+     5.38
+    ],
+    [
+     "suo",
+     5.484
+    ],
+    [
+     "onu",
+     5.71
+    ],
+    [
+     "nyaa",
+     5.92
+    ],
+    [
+     "rie",
+     6.04
+    ],
+    [
+     "ngubur",
+     6.18
+    ],
+    [
+     "oku",
+     6.612
+    ]
+   ]
+  },
+  {
+   "id": "judas",
+   "start": 23.082,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "mokuo": 0.398,
+    "inuh": 0.958,
+    "judas": 1.258,
+    "iscariot": 1.618,
+    "ni": 2.238,
+    "suo": 2.738,
+    "onak": 2.938,
+    "murid": 3.098,
+    "jesus": 3.338,
+    "de": 3.538,
+    "": 3.675,
+    "meh": 3.811,
+    "odi": 4.835,
+    "nudu": 5.055,
+    "bara": 5.318,
+    "kipara": 5.598,
+    "padri": 5.918,
+    "ngan": 6.365,
+    "eh": 6.447,
+    "rie": 6.498,
+    "jua": 6.738,
+    "jesus2": 6.978,
+    "nya": 7.623,
+    "munu": 8.238,
+    "janyi": 8.518,
+    "rie2": 8.818,
+    "bayar": 9.038,
+    "yeh": 9.304,
+    "ngan2": 9.478,
+    "duit": 9.758,
+    "money": 9.758
+   },
+   "end": 33.402,
+   "ws": [
+    [
+     "mokuo",
+     0.398
+    ],
+    [
+     "inuh",
+     0.958
+    ],
+    [
+     "judas",
+     1.258
+    ],
+    [
+     "iscariot",
+     1.618
+    ],
+    [
+     "ni",
+     2.238
+    ],
+    [
+     "suo",
+     2.738
+    ],
+    [
+     "onak",
+     2.938
+    ],
+    [
+     "murid",
+     3.098
+    ],
+    [
+     "jesus",
+     3.338
+    ],
+    [
+     "de",
+     3.538
+    ],
+    [
+     "",
+     3.675
+    ],
+    [
+     "meh",
+     3.811
+    ],
+    [
+     "odi",
+     4.835
+    ],
+    [
+     "nudu",
+     5.055
+    ],
+    [
+     "bara",
+     5.318
+    ],
+    [
+     "kipara",
+     5.598
+    ],
+    [
+     "padri",
+     5.918
+    ],
+    [
+     "ngan",
+     6.365
+    ],
+    [
+     "eh",
+     6.447
+    ],
+    [
+     "rie",
+     6.498
+    ],
+    [
+     "jua",
+     6.738
+    ],
+    [
+     "jesus",
+     6.978
+    ],
+    [
+     "nya",
+     7.623
+    ],
+    [
+     "munu",
+     8.238
+    ],
+    [
+     "janyi",
+     8.518
+    ],
+    [
+     "rie",
+     8.818
+    ],
+    [
+     "bayar",
+     9.038
+    ],
+    [
+     "yeh",
+     9.304
+    ],
+    [
+     "ngan",
+     9.478
+    ],
+    [
+     "duit",
+     9.758
+    ]
+   ]
+  },
+  {
+   "id": "supper",
+   "start": 33.402,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "daang": 0.48,
+    "singumi": 0.985,
+    "onu": 1.318,
+    "ayuh": 1.398,
+    "paska": 1.638,
+    "passover": 1.638,
+    "jesus": 2.098,
+    "meh": 2.358,
+    "guru": 2.598,
+    "de": 2.838,
+    "mija": 2.981,
+    "ayuo": 3.338,
+    "": 3.725,
+    "onak": 3.978,
+    "murid": 4.218,
+    "eh": 4.558
+   },
+   "end": 38.354,
+   "ws": [
+    [
+     "daang",
+     0.48
+    ],
+    [
+     "singumi",
+     0.985
+    ],
+    [
+     "onu",
+     1.318
+    ],
+    [
+     "ayuh",
+     1.398
+    ],
+    [
+     "paska",
+     1.638
+    ],
+    [
+     "jesus",
+     2.098
+    ],
+    [
+     "meh",
+     2.358
+    ],
+    [
+     "guru",
+     2.598
+    ],
+    [
+     "de",
+     2.838
+    ],
+    [
+     "mija",
+     2.981
+    ],
+    [
+     "ayuo",
+     3.338
+    ],
+    [
+     "",
+     3.725
+    ],
+    [
+     "onak",
+     3.978
+    ],
+    [
+     "murid",
+     4.218
+    ],
+    [
+     "eh",
+     4.558
+    ]
+   ]
+  },
+  {
+   "id": "betray",
+   "start": 38.354,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "oku": 0.48,
+    "rie": 0.886,
+    "tanen": 1.198,
+    "duoh": 1.366,
+    "ingan": 1.531,
+    "tektek": 1.806,
+    "eh": 2.426,
+    "dep": 2.466,
+    "eh2": 2.506,
+    "neh": 2.546,
+    "ni": 3.326,
+    "urang": 3.426,
+    "dep2": 3.686,
+    "ingan2": 3.844,
+    "de": 4.106,
+    "samah": 4.226,
+    "guru": 4.446,
+    "man": 4.686,
+    "duoh2": 4.876,
+    "oku2": 5.084,
+    "adin": 5.286,
+    "rie2": 6.066,
+    "jua": 6.206,
+    "betray": 6.206,
+    "oku3": 6.558
+   },
+   "end": 45.794,
+   "ws": [
+    [
+     "oku",
+     0.48
+    ],
+    [
+     "rie",
+     0.886
+    ],
+    [
+     "tanen",
+     1.198
+    ],
+    [
+     "duoh",
+     1.366
+    ],
+    [
+     "ingan",
+     1.531
+    ],
+    [
+     "tektek",
+     1.806
+    ],
+    [
+     "eh",
+     2.426
+    ],
+    [
+     "dep",
+     2.466
+    ],
+    [
+     "eh",
+     2.506
+    ],
+    [
+     "neh",
+     2.546
+    ],
+    [
+     "ni",
+     3.326
+    ],
+    [
+     "urang",
+     3.426
+    ],
+    [
+     "dep",
+     3.686
+    ],
+    [
+     "ingan",
+     3.844
+    ],
+    [
+     "de",
+     4.106
+    ],
+    [
+     "samah",
+     4.226
+    ],
+    [
+     "guru",
+     4.446
+    ],
+    [
+     "man",
+     4.686
+    ],
+    [
+     "duoh",
+     4.876
+    ],
+    [
+     "oku",
+     5.084
+    ],
+    [
+     "adin",
+     5.286
+    ],
+    [
+     "rie",
+     6.066
+    ],
+    [
+     "jua",
+     6.206
+    ],
+    [
+     "oku",
+     6.558
+    ]
+   ]
+  },
+  {
+   "id": "bread",
+   "start": 45.794,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "yeh": 0.356,
+    "meh": 0.986,
+    "mit": 1.066,
+    "ruti": 1.186,
+    "bread": 1.186,
+    "ngin": 1.886,
+    "trima": 1.946,
+    "kasih": 2.226,
+    "nyipiek": 3.046,
+    "eh": 3.41,
+    "ju": 3.54,
+    "meh2": 3.626,
+    "ngin2": 3.786,
+    "nudu": 4.095,
+    "onak": 4.326,
+    "murid": 4.486,
+    "eh2": 4.766
+   },
+   "end": 50.674,
+   "ws": [
+    [
+     "yeh",
+     0.356
+    ],
+    [
+     "meh",
+     0.986
+    ],
+    [
+     "mit",
+     1.066
+    ],
+    [
+     "ruti",
+     1.186
+    ],
+    [
+     "ngin",
+     1.886
+    ],
+    [
+     "trima",
+     1.946
+    ],
+    [
+     "kasih",
+     2.226
+    ],
+    [
+     "nyipiek",
+     3.046
+    ],
+    [
+     "eh",
+     3.41
+    ],
+    [
+     "ju",
+     3.54
+    ],
+    [
+     "meh",
+     3.626
+    ],
+    [
+     "ngin",
+     3.786
+    ],
+    [
+     "nudu",
+     4.095
+    ],
+    [
+     "onak",
+     4.326
+    ],
+    [
+     "murid",
+     4.486
+    ],
+    [
+     "eh",
+     4.766
+    ]
+   ]
+  },
+  {
+   "id": "body",
+   "start": 50.674,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "nah": 0.466,
+    "mit": 1.486,
+    "man": 1.736,
+    "itih": 2.466,
+    "gonan": 2.786,
+    "body": 2.786,
+    "oku": 3.191
+   },
+   "end": 54.734,
+   "ws": [
+    [
+     "nah",
+     0.466
+    ],
+    [
+     "mit",
+     1.486
+    ],
+    [
+     "man",
+     1.736
+    ],
+    [
+     "itih",
+     2.466
+    ],
+    [
+     "gonan",
+     2.786
+    ],
+    [
+     "oku",
+     3.191
+    ]
+   ]
+  },
+  {
+   "id": "cup",
+   "start": 54.734,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "mokuo": 0.48,
+    "inuh": 1.186,
+    "yeh": 1.254,
+    "meh": 1.306,
+    "mit": 1.434,
+    "makup": 1.626,
+    "cup": 1.626,
+    "ngin": 2.326,
+    "trima": 2.406,
+    "kasih": 2.666,
+    "ju": 3.486,
+    "suo": 3.63,
+    "dep": 3.67,
+    "eh": 3.798,
+    "meh2": 3.946,
+    "nuok": 4.159,
+    "suo2": 4.586,
+    "makup2": 4.766,
+    "inuh2": 5.086
+   },
+   "end": 60.344,
+   "ws": [
+    [
+     "mokuo",
+     0.48
+    ],
+    [
+     "inuh",
+     1.186
+    ],
+    [
+     "yeh",
+     1.254
+    ],
+    [
+     "meh",
+     1.306
+    ],
+    [
+     "mit",
+     1.434
+    ],
+    [
+     "makup",
+     1.626
+    ],
+    [
+     "ngin",
+     2.326
+    ],
+    [
+     "trima",
+     2.406
+    ],
+    [
+     "kasih",
+     2.666
+    ],
+    [
+     "ju",
+     3.486
+    ],
+    [
+     "suo",
+     3.63
+    ],
+    [
+     "dep",
+     3.67
+    ],
+    [
+     "eh",
+     3.798
+    ],
+    [
+     "meh",
+     3.946
+    ],
+    [
+     "nuok",
+     4.159
+    ],
+    [
+     "suo",
+     4.586
+    ],
+    [
+     "makup",
+     4.766
+    ],
+    [
+     "inuh",
+     5.086
+    ]
+   ]
+  },
+  {
+   "id": "blood",
+   "start": 60.344,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "itih": 0.316,
+    "doya": 0.576,
+    "blood": 0.576,
+    "ku": 0.883,
+    "doya2": 1.516,
+    "de": 1.756,
+    "soyang": 1.896,
+    "suo": 2.376,
+    "nyaa": 2.456,
+    "de2": 2.689,
+    "boge": 2.836
+   },
+   "end": 64.254,
+   "ws": [
+    [
+     "itih",
+     0.316
+    ],
+    [
+     "doya",
+     0.576
+    ],
+    [
+     "ku",
+     0.883
+    ],
+    [
+     "doya",
+     1.516
+    ],
+    [
+     "de",
+     1.756
+    ],
+    [
+     "soyang",
+     1.896
+    ],
+    [
+     "suo",
+     2.376
+    ],
+    [
+     "nyaa",
+     2.456
+    ],
+    [
+     "de",
+     2.689
+    ],
+    [
+     "boge",
+     2.836
+    ]
+   ]
+  },
+  {
+   "id": "garden",
+   "start": 64.254,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "bara": 0.48,
+    "de": 0.946,
+    "munu": 1.106,
+    "meh": 1.436,
+    "odi": 1.661,
+    "ke": 1.786,
+    "topat": 1.895,
+    "de2": 2.166,
+    "den": 2.326,
+    "gethsemane": 2.497,
+    "otin": 3.826,
+    "jesus": 4.226,
+    "sukupsukup": 4.486,
+    "nyam": 5.046,
+    "toru": 5.286,
+    "eh": 5.566
+   },
+   "end": 70.354,
+   "ws": [
+    [
+     "bara",
+     0.48
+    ],
+    [
+     "de",
+     0.946
+    ],
+    [
+     "munu",
+     1.106
+    ],
+    [
+     "meh",
+     1.436
+    ],
+    [
+     "odi",
+     1.661
+    ],
+    [
+     "ke",
+     1.786
+    ],
+    [
+     "topat",
+     1.895
+    ],
+    [
+     "de",
+     2.166
+    ],
+    [
+     "den",
+     2.326
+    ],
+    [
+     "gethsemane",
+     2.497
+    ],
+    [
+     "otin",
+     3.826
+    ],
+    [
+     "jesus",
+     4.226
+    ],
+    [
+     "sukupsukup",
+     4.486
+    ],
+    [
+     "nyam",
+     5.046
+    ],
+    [
+     "toru",
+     5.286
+    ],
+    [
+     "eh",
+     5.566
+    ]
+   ]
+  },
+  {
+   "id": "abba",
+   "start": 70.354,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "abba": 0.48,
+    "sama": 1.026,
+    "suo": 1.966,
+    "koyuh": 2.106,
+    "daped": 2.286,
+    "geh": 2.626,
+    "ingan": 2.706,
+    "nai": 3.046,
+    "eh": 3.602,
+    "turung": 4.046,
+    "negeh": 4.306,
+    "kadi": 4.426,
+    "makup": 4.786,
+    "pinyusah": 5.166,
+    "sengsara": 5.526,
+    "itih": 5.866,
+    "suo2": 6.206,
+    "oku": 6.451,
+    "pak": 6.706,
+    "eh2": 7.229,
+    "nai2": 7.658,
+    "negeh2": 7.826,
+    "wat": 8.077,
+    "de": 8.266,
+    "raan": 8.37,
+    "will": 8.37,
+    "ingan2": 8.589,
+    "ideh": 9.286,
+    "di": 9.436,
+    "de2": 9.506,
+    "raan2": 9.642,
+    "oku2": 9.971
+   },
+   "end": 81.394,
+   "ws": [
+    [
+     "abba",
+     0.48
+    ],
+    [
+     "sama",
+     1.026
+    ],
+    [
+     "suo",
+     1.966
+    ],
+    [
+     "koyuh",
+     2.106
+    ],
+    [
+     "daped",
+     2.286
+    ],
+    [
+     "geh",
+     2.626
+    ],
+    [
+     "ingan",
+     2.706
+    ],
+    [
+     "nai",
+     3.046
+    ],
+    [
+     "eh",
+     3.602
+    ],
+    [
+     "turung",
+     4.046
+    ],
+    [
+     "negeh",
+     4.306
+    ],
+    [
+     "kadi",
+     4.426
+    ],
+    [
+     "makup",
+     4.786
+    ],
+    [
+     "pinyusah",
+     5.166
+    ],
+    [
+     "sengsara",
+     5.526
+    ],
+    [
+     "itih",
+     5.866
+    ],
+    [
+     "suo",
+     6.206
+    ],
+    [
+     "oku",
+     6.451
+    ],
+    [
+     "pak",
+     6.706
+    ],
+    [
+     "eh",
+     7.229
+    ],
+    [
+     "nai",
+     7.658
+    ],
+    [
+     "negeh",
+     7.826
+    ],
+    [
+     "wat",
+     8.077
+    ],
+    [
+     "de",
+     8.266
+    ],
+    [
+     "raan",
+     8.37
+    ],
+    [
+     "ingan",
+     8.589
+    ],
+    [
+     "ideh",
+     9.286
+    ],
+    [
+     "di",
+     9.436
+    ],
+    [
+     "de",
+     9.506
+    ],
+    [
+     "raan",
+     9.642
+    ],
+    [
+     "oku",
+     9.971
+    ]
+   ]
+  },
+  {
+   "id": "sleeping",
+   "start": 81.394,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "": 0.48,
+    "sideh": 1.126,
+    "yeh": 1.357,
+    "pari": 1.506,
+    "ninga": 1.806,
+    "onak": 2.066,
+    "murid": 2.266,
+    "eh": 3.231,
+    "2": 3.271,
+    "sideh2": 3.346,
+    "geh": 3.557,
+    "yeh2": 3.705,
+    "daped": 3.846,
+    "nya": 4.086,
+    "munu": 4.266,
+    "gonget": 4.566,
+    "bees": 4.866,
+    "sleeping": 4.866
+   },
+   "end": 86.994,
+   "ws": [
+    [
+     "",
+     0.48
+    ],
+    [
+     "sideh",
+     1.126
+    ],
+    [
+     "yeh",
+     1.357
+    ],
+    [
+     "pari",
+     1.506
+    ],
+    [
+     "ninga",
+     1.806
+    ],
+    [
+     "onak",
+     2.066
+    ],
+    [
+     "murid",
+     2.266
+    ],
+    [
+     "eh",
+     3.231
+    ],
+    [
+     "",
+     3.271
+    ],
+    [
+     "sideh",
+     3.346
+    ],
+    [
+     "geh",
+     3.557
+    ],
+    [
+     "yeh",
+     3.705
+    ],
+    [
+     "daped",
+     3.846
+    ],
+    [
+     "nya",
+     4.086
+    ],
+    [
+     "munu",
+     4.266
+    ],
+    [
+     "gonget",
+     4.566
+    ],
+    [
+     "bees",
+     4.866
+    ]
+   ]
+  },
+  {
+   "id": "hour",
+   "start": 86.994,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "mokat": 0.446,
+    "tia": 0.926,
+    "ninga": 1.666,
+    "nya": 1.946,
+    "de": 2.086,
+    "rie": 2.206,
+    "jua": 2.386,
+    "oku": 2.604,
+    "meh": 2.766,
+    "neg": 2.91,
+    "hour": 2.91
+   },
+   "end": 90.424,
+   "ws": [
+    [
+     "mokat",
+     0.446
+    ],
+    [
+     "tia",
+     0.926
+    ],
+    [
+     "ninga",
+     1.666
+    ],
+    [
+     "nya",
+     1.946
+    ],
+    [
+     "de",
+     2.086
+    ],
+    [
+     "rie",
+     2.206
+    ],
+    [
+     "jua",
+     2.386
+    ],
+    [
+     "oku",
+     2.604
+    ],
+    [
+     "meh",
+     2.766
+    ],
+    [
+     "neg",
+     2.91
+    ]
+   ]
+  },
+  {
+   "id": "kiss",
+   "start": 90.424,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "judas": 0.48,
+    "neg": 1.244,
+    "duoh": 1.436,
+    "nyaa": 1.646,
+    "de": 1.923,
+    "toban": 2.056,
+    "podang": 2.316,
+    "toban2": 2.916,
+    "pupu": 3.016,
+    "yeh": 3.459,
+    "meh": 4.016,
+    "odi": 4.141,
+    "sinek": 4.316,
+    "jesus": 4.556,
+    "ju": 4.968,
+    "meh2": 5.416,
+    "rasu": 5.543,
+    "sium": 5.796,
+    "kissed": 5.796,
+    "eh": 6.224
+   },
+   "end": 97.164,
+   "ws": [
+    [
+     "judas",
+     0.48
+    ],
+    [
+     "neg",
+     1.244
+    ],
+    [
+     "duoh",
+     1.436
+    ],
+    [
+     "nyaa",
+     1.646
+    ],
+    [
+     "de",
+     1.923
+    ],
+    [
+     "toban",
+     2.056
+    ],
+    [
+     "podang",
+     2.316
+    ],
+    [
+     "toban",
+     2.916
+    ],
+    [
+     "pupu",
+     3.016
+    ],
+    [
+     "yeh",
+     3.459
+    ],
+    [
+     "meh",
+     4.016
+    ],
+    [
+     "odi",
+     4.141
+    ],
+    [
+     "sinek",
+     4.316
+    ],
+    [
+     "jesus",
+     4.556
+    ],
+    [
+     "ju",
+     4.968
+    ],
+    [
+     "meh",
+     5.416
+    ],
+    [
+     "rasu",
+     5.543
+    ],
+    [
+     "sium",
+     5.796
+    ],
+    [
+     "eh",
+     6.224
+    ]
+   ]
+  },
+  {
+   "id": "fled",
+   "start": 97.164,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "nya": 0.48,
+    "munu": 0.734,
+    "meh": 1.024,
+    "mit": 1.216,
+    "jesus": 1.396,
+    "onak": 2.096,
+    "murid": 2.256,
+    "eh": 2.47,
+    "meh2": 2.566,
+    "bikoduh": 2.636,
+    "fled": 2.636,
+    "buu": 3.109,
+    "togan": 3.276,
+    "yeh": 3.546
+   },
+   "end": 101.524,
+   "ws": [
+    [
+     "nya",
+     0.48
+    ],
+    [
+     "munu",
+     0.734
+    ],
+    [
+     "meh",
+     1.024
+    ],
+    [
+     "mit",
+     1.216
+    ],
+    [
+     "jesus",
+     1.396
+    ],
+    [
+     "onak",
+     2.096
+    ],
+    [
+     "murid",
+     2.256
+    ],
+    [
+     "eh",
+     2.47
+    ],
+    [
+     "meh",
+     2.566
+    ],
+    [
+     "bikoduh",
+     2.636
+    ],
+    [
+     "buu",
+     3.109
+    ],
+    [
+     "togan",
+     3.276
+    ],
+    [
+     "yeh",
+     3.546
+    ]
+   ]
+  },
+  {
+   "id": "deny",
+   "start": 101.524,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "peter": 0.48,
+    "nuna": 1.236,
+    "jesus": 1.496,
+    "suo": 2.016,
+    "juo": 2.237,
+    "takar": 2.476,
+    "sinek": 2.816,
+    "topat": 2.996,
+    "de": 3.296,
+    "ogi": 3.521,
+    "opui": 3.656,
+    "eh": 4.629,
+    "": 4.694,
+    "three": 4.694,
+    "sideh": 4.736,
+    "yeh": 4.985,
+    "nang": 5.156,
+    "doi": 5.796,
+    "ku": 6.06,
+    "piruh": 6.188,
+    "osi": 6.481,
+    "inuh": 6.72,
+    "jam": 7.516,
+    "inuh2": 7.726,
+    "geh": 7.976,
+    "babang": 8.156,
+    "rooster": 8.156,
+    "meh": 8.516,
+    "bitadu": 8.628,
+    "sowo": 9.076
+   },
+   "end": 111.464,
+   "ws": [
+    [
+     "peter",
+     0.48
+    ],
+    [
+     "nuna",
+     1.236
+    ],
+    [
+     "jesus",
+     1.496
+    ],
+    [
+     "suo",
+     2.016
+    ],
+    [
+     "juo",
+     2.237
+    ],
+    [
+     "takar",
+     2.476
+    ],
+    [
+     "sinek",
+     2.816
+    ],
+    [
+     "topat",
+     2.996
+    ],
+    [
+     "de",
+     3.296
+    ],
+    [
+     "ogi",
+     3.521
+    ],
+    [
+     "opui",
+     3.656
+    ],
+    [
+     "eh",
+     4.629
+    ],
+    [
+     "",
+     4.694
+    ],
+    [
+     "sideh",
+     4.736
+    ],
+    [
+     "yeh",
+     4.985
+    ],
+    [
+     "nang",
+     5.156
+    ],
+    [
+     "doi",
+     5.796
+    ],
+    [
+     "ku",
+     6.06
+    ],
+    [
+     "piruh",
+     6.188
+    ],
+    [
+     "osi",
+     6.481
+    ],
+    [
+     "inuh",
+     6.72
+    ],
+    [
+     "jam",
+     7.516
+    ],
+    [
+     "inuh",
+     7.726
+    ],
+    [
+     "geh",
+     7.976
+    ],
+    [
+     "babang",
+     8.156
+    ],
+    [
+     "meh",
+     8.516
+    ],
+    [
+     "bitadu",
+     8.628
+    ],
+    [
+     "sowo",
+     9.076
+    ]
+   ]
+  },
+  {
+   "id": "wept",
+   "start": 111.464,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "peter": 0.396,
+    "meh": 1.076,
+    "tongongtongong": 1.262,
+    "sien": 2.076,
+    "wept": 2.076
+   },
+   "end": 114.994,
+   "ws": [
+    [
+     "peter",
+     0.396
+    ],
+    [
+     "meh",
+     1.076
+    ],
+    [
+     "tongongtongong",
+     1.262
+    ],
+    [
+     "sien",
+     2.076
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "start": 114.994,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "nuna": 2.026,
+    "koih": 2.706,
+    "suo": 3.086,
+    "part": 3.278,
+    "": 3.638
+   },
+   "end": 120.254,
+   "ws": [
+    [
+     "nuna",
+     2.026
+    ],
+    [
+     "koih",
+     2.706
+    ],
+    [
+     "suo",
+     3.086
+    ],
+    [
+     "part",
+     3.278
+    ],
+    [
+     "",
+     3.638
+    ]
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.66,
+   "end": 2.06,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "2",
+     "start": 0.66,
+     "key": false
+    },
+    {
+     "text": "onu",
+     "start": 1.344,
+     "key": false
+    },
+    {
+     "text": "sibayuh",
+     "start": 1.536,
+     "key": false
+    },
+    {
+     "text": "Onu",
+     "start": 1.94,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 2.06,
+   "end": 2.74,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Ayuh",
+     "start": 2.06,
+     "key": false
+    },
+    {
+     "text": "Paska,",
+     "start": 2.22,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 2.74,
+   "end": 4.18,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "kipara",
+     "start": 2.74,
+     "key": false
+    },
+    {
+     "text": "padri",
+     "start": 3.26,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 3.64,
+     "key": false
+    },
+    {
+     "text": "bipokat",
+     "start": 3.787,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 4.18,
+   "end": 4.86,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "karik",
+     "start": 4.18,
+     "key": false
+    },
+    {
+     "text": "oran",
+     "start": 4.469,
+     "key": false
+    },
+    {
+     "text": "ngan",
+     "start": 4.753,
+     "key": false
+    },
+    {
+     "text": "eh",
+     "start": 4.819,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 4.86,
+   "end": 6.66,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "rie",
+     "start": 4.86,
+     "key": false
+    },
+    {
+     "text": "noku",
+     "start": 5.08,
+     "key": false
+    },
+    {
+     "text": "nakap",
+     "start": 5.36,
+     "key": true
+    },
+    {
+     "text": "Jesus.",
+     "start": 5.74,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 7.01,
+   "end": 8.3,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Daang",
+     "start": 7.01,
+     "key": false
+    },
+    {
+     "text": "Bethany,",
+     "start": 7.4,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 8.3,
+   "end": 9.24,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "ogi",
+     "start": 8.3,
+     "key": false
+    },
+    {
+     "text": "dayung",
+     "start": 8.5,
+     "key": false
+    },
+    {
+     "text": "neg",
+     "start": 8.8,
+     "key": false
+    },
+    {
+     "text": "toban",
+     "start": 8.94,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 9.24,
+   "end": 10.24,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "ni",
+     "start": 9.24,
+     "key": false
+    },
+    {
+     "text": "jobur",
+     "start": 9.34,
+     "key": false
+    },
+    {
+     "text": "nyuo",
+     "start": 9.628,
+     "key": true
+    },
+    {
+     "text": "onar",
+     "start": 9.8,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 10.24,
+   "end": 11.141,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "de",
+     "start": 10.24,
+     "key": false
+    },
+    {
+     "text": "boye",
+     "start": 10.353,
+     "key": false
+    },
+    {
+     "text": "maar",
+     "start": 10.58,
+     "key": false
+    },
+    {
+     "text": "roga",
+     "start": 10.94,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 11.141,
+   "end": 12.46,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "eh.",
+     "start": 11.141,
+     "key": false
+    },
+    {
+     "text": "Yeh",
+     "start": 11.53,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 12.04,
+     "key": false
+    },
+    {
+     "text": "motah",
+     "start": 12.16,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 12.46,
+   "end": 14.5,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "tubung",
+     "start": 12.46,
+     "key": false
+    },
+    {
+     "text": "jobur",
+     "start": 12.72,
+     "key": false
+    },
+    {
+     "text": "inuh,",
+     "start": 14.46,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 14.5,
+   "end": 14.66,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "ju",
+     "start": 14.5,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 14.54,
+     "key": false
+    },
+    {
+     "text": "duyen",
+     "start": 14.58,
+     "key": false
+    },
+    {
+     "text": "nyuo",
+     "start": 14.62,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 14.66,
+   "end": 15.91,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "inuh",
+     "start": 14.66,
+     "key": false
+    },
+    {
+     "text": "de",
+     "start": 14.7,
+     "key": false
+    },
+    {
+     "text": "bak",
+     "start": 14.74,
+     "key": false
+    },
+    {
+     "text": "Jesus.",
+     "start": 14.86,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 16.26,
+   "end": 17.88,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Tanah",
+     "start": 16.26,
+     "key": false
+    },
+    {
+     "text": "negeh",
+     "start": 16.74,
+     "key": false
+    },
+    {
+     "text": "yeh.",
+     "start": 17.399,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 17.88,
+   "end": 18.74,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Tek-tek",
+     "start": 17.88,
+     "key": false
+    },
+    {
+     "text": "paguh",
+     "start": 18.14,
+     "key": true
+    },
+    {
+     "text": "koyuh",
+     "start": 18.391,
+     "key": false
+    },
+    {
+     "text": "de",
+     "start": 18.66,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 18.74,
+   "end": 19.59,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "nai",
+     "start": 18.74,
+     "key": false
+    },
+    {
+     "text": "dayung",
+     "start": 18.9,
+     "key": false
+    },
+    {
+     "text": "itih",
+     "start": 19.18,
+     "key": false
+    },
+    {
+     "text": "duoh",
+     "start": 19.32,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 19.59,
+   "end": 20.885,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Oku.",
+     "start": 19.59,
+     "key": false
+    },
+    {
+     "text": "Yeh",
+     "start": 20.56,
+     "key": false
+    },
+    {
+     "text": "rie",
+     "start": 20.601,
+     "key": false
+    },
+    {
+     "text": "nyidia",
+     "start": 20.641,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 20.885,
+   "end": 21.7,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "gonan",
+     "start": 20.885,
+     "key": false
+    },
+    {
+     "text": "Ku",
+     "start": 21.16,
+     "key": false
+    },
+    {
+     "text": "suo",
+     "start": 21.264,
+     "key": false
+    },
+    {
+     "text": "onu",
+     "start": 21.49,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 21.7,
+   "end": 23.112,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "nyaa",
+     "start": 21.7,
+     "key": false
+    },
+    {
+     "text": "rie",
+     "start": 21.82,
+     "key": false
+    },
+    {
+     "text": "ngubur",
+     "start": 21.96,
+     "key": true
+    },
+    {
+     "text": "Oku.",
+     "start": 22.392,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 23.48,
+   "end": 24.34,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Mokuo",
+     "start": 23.48,
+     "key": false
+    },
+    {
+     "text": "inuh,",
+     "start": 24.04,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 24.34,
+   "end": 25.32,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Judas",
+     "start": 24.34,
+     "key": true
+    },
+    {
+     "text": "Iscariot,",
+     "start": 24.7,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 25.32,
+   "end": 26.42,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "ni",
+     "start": 25.32,
+     "key": false
+    },
+    {
+     "text": "suo",
+     "start": 25.82,
+     "key": false
+    },
+    {
+     "text": "onak",
+     "start": 26.02,
+     "key": false
+    },
+    {
+     "text": "murid",
+     "start": 26.18,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 26.42,
+   "end": 26.893,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Jesus",
+     "start": 26.42,
+     "key": false
+    },
+    {
+     "text": "de",
+     "start": 26.62,
+     "key": false
+    },
+    {
+     "text": "12,",
+     "start": 26.757,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 26.893,
+   "end": 28.68,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "meh",
+     "start": 26.893,
+     "key": false
+    },
+    {
+     "text": "odi",
+     "start": 27.917,
+     "key": false
+    },
+    {
+     "text": "nudu",
+     "start": 28.137,
+     "key": false
+    },
+    {
+     "text": "bara",
+     "start": 28.4,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 28.68,
+   "end": 29.58,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "kipara",
+     "start": 28.68,
+     "key": false
+    },
+    {
+     "text": "padri",
+     "start": 29.0,
+     "key": false
+    },
+    {
+     "text": "ngan",
+     "start": 29.447,
+     "key": false
+    },
+    {
+     "text": "eh",
+     "start": 29.529,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 29.58,
+   "end": 30.705,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "rie",
+     "start": 29.58,
+     "key": false
+    },
+    {
+     "text": "jua",
+     "start": 29.82,
+     "key": false
+    },
+    {
+     "text": "Jesus.",
+     "start": 30.06,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 30.705,
+   "end": 32.12,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Nya",
+     "start": 30.705,
+     "key": false
+    },
+    {
+     "text": "munu",
+     "start": 31.32,
+     "key": false
+    },
+    {
+     "text": "janyi",
+     "start": 31.6,
+     "key": false
+    },
+    {
+     "text": "rie",
+     "start": 31.9,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 32.12,
+   "end": 33.432,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "bayar",
+     "start": 32.12,
+     "key": false
+    },
+    {
+     "text": "yeh",
+     "start": 32.386,
+     "key": false
+    },
+    {
+     "text": "ngan",
+     "start": 32.56,
+     "key": false
+    },
+    {
+     "text": "duit.",
+     "start": 32.84,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 33.882,
+   "end": 35.04,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Daang",
+     "start": 33.882,
+     "key": false
+    },
+    {
+     "text": "singumi",
+     "start": 34.387,
+     "key": false
+    },
+    {
+     "text": "Onu",
+     "start": 34.72,
+     "key": false
+    },
+    {
+     "text": "Ayuh",
+     "start": 34.8,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 35.04,
+   "end": 36.24,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Paska,",
+     "start": 35.04,
+     "key": true
+    },
+    {
+     "text": "Jesus",
+     "start": 35.5,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 35.76,
+     "key": false
+    },
+    {
+     "text": "guru",
+     "start": 36.0,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 36.24,
+   "end": 37.38,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "de",
+     "start": 36.24,
+     "key": false
+    },
+    {
+     "text": "mija",
+     "start": 36.383,
+     "key": false
+    },
+    {
+     "text": "ayuo",
+     "start": 36.74,
+     "key": false
+    },
+    {
+     "text": "12",
+     "start": 37.127,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 37.38,
+   "end": 38.584,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "onak",
+     "start": 37.38,
+     "key": false
+    },
+    {
+     "text": "murid",
+     "start": 37.62,
+     "key": false
+    },
+    {
+     "text": "eh.",
+     "start": 37.96,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 38.834,
+   "end": 39.885,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Oku",
+     "start": 38.834,
+     "key": false
+    },
+    {
+     "text": "rie",
+     "start": 39.24,
+     "key": false
+    },
+    {
+     "text": "tanen",
+     "start": 39.552,
+     "key": false
+    },
+    {
+     "text": "duoh",
+     "start": 39.72,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 39.885,
+   "end": 40.86,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "ingan",
+     "start": 39.885,
+     "key": false
+    },
+    {
+     "text": "tek-tek",
+     "start": 40.16,
+     "key": false
+    },
+    {
+     "text": "eh",
+     "start": 40.78,
+     "key": false
+    },
+    {
+     "text": "dep",
+     "start": 40.82,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 40.86,
+   "end": 41.68,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "eh",
+     "start": 40.86,
+     "key": false
+    },
+    {
+     "text": "neh,",
+     "start": 40.9,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 41.68,
+   "end": 42.46,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "ni",
+     "start": 41.68,
+     "key": false
+    },
+    {
+     "text": "urang",
+     "start": 41.78,
+     "key": false
+    },
+    {
+     "text": "dep",
+     "start": 42.04,
+     "key": false
+    },
+    {
+     "text": "ingan",
+     "start": 42.198,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 42.46,
+   "end": 43.23,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "de",
+     "start": 42.46,
+     "key": false
+    },
+    {
+     "text": "samah",
+     "start": 42.58,
+     "key": false
+    },
+    {
+     "text": "guru",
+     "start": 42.8,
+     "key": false
+    },
+    {
+     "text": "man",
+     "start": 43.04,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 43.23,
+   "end": 44.42,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "duoh",
+     "start": 43.23,
+     "key": false
+    },
+    {
+     "text": "Oku",
+     "start": 43.438,
+     "key": false
+    },
+    {
+     "text": "adin,",
+     "start": 43.64,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 44.42,
+   "end": 45.724,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "rie",
+     "start": 44.42,
+     "key": false
+    },
+    {
+     "text": "jua",
+     "start": 44.56,
+     "key": true
+    },
+    {
+     "text": "Oku.",
+     "start": 44.912,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 46.15,
+   "end": 47.68,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Yeh",
+     "start": 46.15,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 46.78,
+     "key": false
+    },
+    {
+     "text": "mit",
+     "start": 46.86,
+     "key": false
+    },
+    {
+     "text": "ruti,",
+     "start": 46.98,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 47.68,
+   "end": 48.84,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "ngin",
+     "start": 47.68,
+     "key": false
+    },
+    {
+     "text": "trima",
+     "start": 47.74,
+     "key": false
+    },
+    {
+     "text": "kasih,",
+     "start": 48.02,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 48.84,
+   "end": 49.334,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "nyipiek",
+     "start": 48.84,
+     "key": false
+    },
+    {
+     "text": "eh,",
+     "start": 49.204,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 49.334,
+   "end": 50.12,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "ju",
+     "start": 49.334,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 49.42,
+     "key": false
+    },
+    {
+     "text": "ngin",
+     "start": 49.58,
+     "key": false
+    },
+    {
+     "text": "nudu",
+     "start": 49.889,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 50.12,
+   "end": 50.904,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "onak",
+     "start": 50.12,
+     "key": false
+    },
+    {
+     "text": "murid",
+     "start": 50.28,
+     "key": false
+    },
+    {
+     "text": "eh.",
+     "start": 50.56,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 51.14,
+   "end": 53.14,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Nah",
+     "start": 51.14,
+     "key": false
+    },
+    {
+     "text": "mit",
+     "start": 52.16,
+     "key": false
+    },
+    {
+     "text": "man.",
+     "start": 52.41,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 53.14,
+   "end": 54.664,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Itih",
+     "start": 53.14,
+     "key": false
+    },
+    {
+     "text": "gonan",
+     "start": 53.46,
+     "key": true
+    },
+    {
+     "text": "Oku.",
+     "start": 53.865,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 55.214,
+   "end": 56.168,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Mokuo",
+     "start": 55.214,
+     "key": false
+    },
+    {
+     "text": "inuh",
+     "start": 55.92,
+     "key": false
+    },
+    {
+     "text": "Yeh",
+     "start": 55.988,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 56.04,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 56.168,
+   "end": 57.06,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "mit",
+     "start": 56.168,
+     "key": false
+    },
+    {
+     "text": "makup,",
+     "start": 56.36,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 57.06,
+   "end": 58.22,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "ngin",
+     "start": 57.06,
+     "key": false
+    },
+    {
+     "text": "trima",
+     "start": 57.14,
+     "key": false
+    },
+    {
+     "text": "kasih,",
+     "start": 57.4,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 58.22,
+   "end": 58.68,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "ju",
+     "start": 58.22,
+     "key": false
+    },
+    {
+     "text": "suo",
+     "start": 58.364,
+     "key": false
+    },
+    {
+     "text": "dep",
+     "start": 58.404,
+     "key": false
+    },
+    {
+     "text": "eh",
+     "start": 58.532,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 58.68,
+   "end": 60.574,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "meh",
+     "start": 58.68,
+     "key": false
+    },
+    {
+     "text": "nuok",
+     "start": 58.893,
+     "key": false
+    },
+    {
+     "text": "suo",
+     "start": 59.32,
+     "key": false
+    },
+    {
+     "text": "makup",
+     "start": 59.5,
+     "key": true
+    },
+    {
+     "text": "inuh.",
+     "start": 59.82,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 60.66,
+   "end": 61.86,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Itih",
+     "start": 60.66,
+     "key": false
+    },
+    {
+     "text": "doya",
+     "start": 60.92,
+     "key": true
+    },
+    {
+     "text": "Ku,",
+     "start": 61.227,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 61.86,
+   "end": 62.8,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "doya",
+     "start": 61.86,
+     "key": true
+    },
+    {
+     "text": "de",
+     "start": 62.1,
+     "key": false
+    },
+    {
+     "text": "soyang",
+     "start": 62.24,
+     "key": false
+    },
+    {
+     "text": "suo",
+     "start": 62.72,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 62.8,
+   "end": 64.084,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "nyaa",
+     "start": 62.8,
+     "key": false
+    },
+    {
+     "text": "de",
+     "start": 63.033,
+     "key": false
+    },
+    {
+     "text": "boge.",
+     "start": 63.18,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 64.734,
+   "end": 65.915,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Bara",
+     "start": 64.734,
+     "key": false
+    },
+    {
+     "text": "de",
+     "start": 65.2,
+     "key": false
+    },
+    {
+     "text": "munu",
+     "start": 65.36,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 65.69,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 65.915,
+   "end": 66.58,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "odi",
+     "start": 65.915,
+     "key": false
+    },
+    {
+     "text": "ke",
+     "start": 66.04,
+     "key": false
+    },
+    {
+     "text": "topat",
+     "start": 66.149,
+     "key": false
+    },
+    {
+     "text": "de",
+     "start": 66.42,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 66.58,
+   "end": 68.08,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "den",
+     "start": 66.58,
+     "key": false
+    },
+    {
+     "text": "Gethsemane.",
+     "start": 66.751,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 68.08,
+   "end": 69.54,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Otin",
+     "start": 68.08,
+     "key": false
+    },
+    {
+     "text": "Jesus",
+     "start": 68.48,
+     "key": false
+    },
+    {
+     "text": "sukup-sukup",
+     "start": 68.74,
+     "key": false
+    },
+    {
+     "text": "nyam",
+     "start": 69.3,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 69.54,
+   "end": 70.484,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "toru",
+     "start": 69.54,
+     "key": false
+    },
+    {
+     "text": "eh.",
+     "start": 69.82,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 70.834,
+   "end": 72.32,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Abba,",
+     "start": 70.834,
+     "key": true
+    },
+    {
+     "text": "Sama,",
+     "start": 71.38,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 72.32,
+   "end": 73.06,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "suo",
+     "start": 72.32,
+     "key": false
+    },
+    {
+     "text": "koyuh",
+     "start": 72.46,
+     "key": false
+    },
+    {
+     "text": "daped",
+     "start": 72.64,
+     "key": false
+    },
+    {
+     "text": "geh",
+     "start": 72.98,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 73.06,
+   "end": 74.4,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Ingan",
+     "start": 73.06,
+     "key": false
+    },
+    {
+     "text": "nai",
+     "start": 73.4,
+     "key": false
+    },
+    {
+     "text": "eh.",
+     "start": 73.956,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 74.4,
+   "end": 75.52,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Turung",
+     "start": 74.4,
+     "key": false
+    },
+    {
+     "text": "negeh",
+     "start": 74.66,
+     "key": false
+    },
+    {
+     "text": "kadi",
+     "start": 74.78,
+     "key": false
+    },
+    {
+     "text": "makup",
+     "start": 75.14,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 75.52,
+   "end": 76.805,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "pinyusah",
+     "start": 75.52,
+     "key": false
+    },
+    {
+     "text": "sengsara",
+     "start": 75.88,
+     "key": false
+    },
+    {
+     "text": "itih",
+     "start": 76.22,
+     "key": false
+    },
+    {
+     "text": "suo",
+     "start": 76.56,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 76.805,
+   "end": 78.18,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Oku.",
+     "start": 76.805,
+     "key": false
+    },
+    {
+     "text": "Pak",
+     "start": 77.06,
+     "key": false
+    },
+    {
+     "text": "eh",
+     "start": 77.583,
+     "key": false
+    },
+    {
+     "text": "nai",
+     "start": 78.012,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 78.18,
+   "end": 78.943,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "negeh",
+     "start": 78.18,
+     "key": false
+    },
+    {
+     "text": "wat",
+     "start": 78.431,
+     "key": false
+    },
+    {
+     "text": "de",
+     "start": 78.62,
+     "key": false
+    },
+    {
+     "text": "raan",
+     "start": 78.724,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 78.943,
+   "end": 79.996,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Ingan,",
+     "start": 78.943,
+     "key": false
+    },
+    {
+     "text": "ideh",
+     "start": 79.64,
+     "key": false
+    },
+    {
+     "text": "di",
+     "start": 79.79,
+     "key": false
+    },
+    {
+     "text": "de",
+     "start": 79.86,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 79.996,
+   "end": 81.024,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "raan",
+     "start": 79.996,
+     "key": true
+    },
+    {
+     "text": "Oku.",
+     "start": 80.325,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 81.874,
+   "end": 83.2,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "3",
+     "start": 81.874,
+     "key": false
+    },
+    {
+     "text": "sideh",
+     "start": 82.52,
+     "key": false
+    },
+    {
+     "text": "Yeh",
+     "start": 82.751,
+     "key": false
+    },
+    {
+     "text": "pari",
+     "start": 82.9,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 83.2,
+   "end": 84.665,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "ninga",
+     "start": 83.2,
+     "key": false
+    },
+    {
+     "text": "onak",
+     "start": 83.46,
+     "key": false
+    },
+    {
+     "text": "murid",
+     "start": 83.66,
+     "key": false
+    },
+    {
+     "text": "eh,",
+     "start": 84.625,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 84.665,
+   "end": 85.24,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "3",
+     "start": 84.665,
+     "key": false
+    },
+    {
+     "text": "sideh",
+     "start": 84.74,
+     "key": false
+    },
+    {
+     "text": "geh",
+     "start": 84.951,
+     "key": false
+    },
+    {
+     "text": "Yeh",
+     "start": 85.099,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 85.24,
+   "end": 87.124,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "daped",
+     "start": 85.24,
+     "key": false
+    },
+    {
+     "text": "nya",
+     "start": 85.48,
+     "key": false
+    },
+    {
+     "text": "munu",
+     "start": 85.66,
+     "key": false
+    },
+    {
+     "text": "gonget",
+     "start": 85.96,
+     "key": false
+    },
+    {
+     "text": "bees.",
+     "start": 86.26,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 87.44,
+   "end": 88.66,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Mokat",
+     "start": 87.44,
+     "key": false
+    },
+    {
+     "text": "tia!",
+     "start": 87.92,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 88.66,
+   "end": 89.38,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Ninga,",
+     "start": 88.66,
+     "key": false
+    },
+    {
+     "text": "nya",
+     "start": 88.94,
+     "key": false
+    },
+    {
+     "text": "de",
+     "start": 89.08,
+     "key": false
+    },
+    {
+     "text": "rie",
+     "start": 89.2,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 89.38,
+   "end": 90.554,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "jua",
+     "start": 89.38,
+     "key": false
+    },
+    {
+     "text": "Oku",
+     "start": 89.598,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 89.76,
+     "key": false
+    },
+    {
+     "text": "neg!",
+     "start": 89.904,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 90.904,
+   "end": 92.347,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Judas",
+     "start": 90.904,
+     "key": false
+    },
+    {
+     "text": "neg",
+     "start": 91.668,
+     "key": false
+    },
+    {
+     "text": "duoh",
+     "start": 91.86,
+     "key": false
+    },
+    {
+     "text": "nyaa",
+     "start": 92.07,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 92.347,
+   "end": 93.44,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "de",
+     "start": 92.347,
+     "key": false
+    },
+    {
+     "text": "toban",
+     "start": 92.48,
+     "key": false
+    },
+    {
+     "text": "podang",
+     "start": 92.74,
+     "key": false
+    },
+    {
+     "text": "toban",
+     "start": 93.34,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 93.44,
+   "end": 94.74,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "pupu.",
+     "start": 93.44,
+     "key": false
+    },
+    {
+     "text": "Yeh",
+     "start": 93.883,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 94.44,
+     "key": false
+    },
+    {
+     "text": "odi",
+     "start": 94.565,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 94.74,
+   "end": 95.392,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "sinek",
+     "start": 94.74,
+     "key": false
+    },
+    {
+     "text": "Jesus,",
+     "start": 94.98,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 95.392,
+   "end": 97.194,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "ju",
+     "start": 95.392,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 95.84,
+     "key": false
+    },
+    {
+     "text": "rasu",
+     "start": 95.967,
+     "key": false
+    },
+    {
+     "text": "sium",
+     "start": 96.22,
+     "key": true
+    },
+    {
+     "text": "Eh.",
+     "start": 96.648,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 97.644,
+   "end": 98.56,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Nya",
+     "start": 97.644,
+     "key": false
+    },
+    {
+     "text": "munu",
+     "start": 97.898,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 98.188,
+     "key": false
+    },
+    {
+     "text": "mit",
+     "start": 98.38,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 98.56,
+   "end": 99.73,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Jesus.",
+     "start": 98.56,
+     "key": false
+    },
+    {
+     "text": "Onak",
+     "start": 99.26,
+     "key": false
+    },
+    {
+     "text": "murid",
+     "start": 99.42,
+     "key": false
+    },
+    {
+     "text": "eh",
+     "start": 99.634,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 99.73,
+   "end": 101.454,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "meh",
+     "start": 99.73,
+     "key": false
+    },
+    {
+     "text": "bikoduh",
+     "start": 99.8,
+     "key": true
+    },
+    {
+     "text": "buu",
+     "start": 100.273,
+     "key": false
+    },
+    {
+     "text": "togan",
+     "start": 100.44,
+     "key": false
+    },
+    {
+     "text": "Yeh.",
+     "start": 100.71,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 102.004,
+   "end": 103.761,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Peter",
+     "start": 102.004,
+     "key": false
+    },
+    {
+     "text": "nuna",
+     "start": 102.76,
+     "key": false
+    },
+    {
+     "text": "Jesus",
+     "start": 103.02,
+     "key": false
+    },
+    {
+     "text": "suo",
+     "start": 103.54,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 103.761,
+   "end": 104.82,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "juo.",
+     "start": 103.761,
+     "key": false
+    },
+    {
+     "text": "Takar",
+     "start": 104.0,
+     "key": false
+    },
+    {
+     "text": "sinek",
+     "start": 104.34,
+     "key": false
+    },
+    {
+     "text": "topat",
+     "start": 104.52,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 104.82,
+   "end": 106.218,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "de",
+     "start": 104.82,
+     "key": false
+    },
+    {
+     "text": "ogi",
+     "start": 105.045,
+     "key": false
+    },
+    {
+     "text": "opui",
+     "start": 105.18,
+     "key": false
+    },
+    {
+     "text": "eh,",
+     "start": 106.153,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 106.218,
+   "end": 107.32,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "3",
+     "start": 106.218,
+     "key": true
+    },
+    {
+     "text": "sideh",
+     "start": 106.26,
+     "key": false
+    },
+    {
+     "text": "yeh",
+     "start": 106.509,
+     "key": false
+    },
+    {
+     "text": "nang:",
+     "start": 106.68,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 107.32,
+   "end": 108.244,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Doi",
+     "start": 107.32,
+     "key": false
+    },
+    {
+     "text": "ku",
+     "start": 107.584,
+     "key": false
+    },
+    {
+     "text": "piruh",
+     "start": 107.712,
+     "key": false
+    },
+    {
+     "text": "osi",
+     "start": 108.005,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 108.244,
+   "end": 109.68,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "inuh.",
+     "start": 108.244,
+     "key": false
+    },
+    {
+     "text": "Jam",
+     "start": 109.04,
+     "key": false
+    },
+    {
+     "text": "inuh",
+     "start": 109.25,
+     "key": false
+    },
+    {
+     "text": "geh",
+     "start": 109.5,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 109.68,
+   "end": 111.494,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "babang",
+     "start": 109.68,
+     "key": true
+    },
+    {
+     "text": "meh",
+     "start": 110.04,
+     "key": false
+    },
+    {
+     "text": "bitadu",
+     "start": 110.152,
+     "key": false
+    },
+    {
+     "text": "sowo.",
+     "start": 110.6,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 111.86,
+   "end": 114.624,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Peter",
+     "start": 111.86,
+     "key": false
+    },
+    {
+     "text": "meh",
+     "start": 112.54,
+     "key": false
+    },
+    {
+     "text": "tongong-tongong",
+     "start": 112.726,
+     "key": false
+    },
+    {
+     "text": "sien.",
+     "start": 113.54,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 117.02,
+   "end": 119.504,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Nuna",
+     "start": 117.02,
+     "key": true
+    },
+    {
+     "text": "koih",
+     "start": 117.7,
+     "key": false
+    },
+    {
+     "text": "suo",
+     "start": 118.08,
+     "key": false
+    },
+    {
+     "text": "part",
+     "start": 118.272,
+     "key": false
+    },
+    {
+     "text": "18.",
+     "start": 118.632,
+     "key": false
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "start": 0.5,
+   "end": 6.41,
+   "text": "2 onu sibayuh Onu Ayuh Paska, kipara padri meh bipokat karik oran ngan eh rie noku nakap Jesus.",
+   "tempter": false
+  },
+  {
+   "start": 6.81,
+   "end": 15.66,
+   "text": "Daang Bethany, ogi dayung neg toban ni jobur nyuo onar de boye maar roga eh. Yeh meh motah tubung jobur inuh, ju meh duyen nyuo inuh de bak Jesus.",
+   "tempter": false
+  },
+  {
+   "start": 16.06,
+   "end": 22.862,
+   "text": "Tanah negeh yeh. Tek-tek paguh koyuh de nai dayung itih duoh Oku. Yeh rie nyidia gonan Ku suo onu nyaa rie ngubur Oku.",
+   "tempter": false
+  },
+  {
+   "start": 23.362,
+   "end": 33.182,
+   "text": "Mokuo inuh, Judas Iscariot, ni suo onak murid Jesus de 12, meh odi nudu bara kipara padri ngan eh rie jua Jesus. Nya munu janyi rie bayar yeh ngan duit.",
+   "tempter": false
+  },
+  {
+   "start": 33.682,
+   "end": 38.334,
+   "text": "Daang singumi Onu Ayuh Paska, Jesus meh guru de mija ayuo 12 onak murid eh.",
+   "tempter": false
+  },
+  {
+   "start": 38.634,
+   "end": 45.474,
+   "text": "Oku rie tanen duoh ingan tek-tek eh dep eh neh, ni urang dep ingan de samah guru man duoh Oku adin, rie jua Oku.",
+   "tempter": false
+  },
+  {
+   "start": 46.074,
+   "end": 50.654,
+   "text": "Yeh meh mit ruti, ngin trima kasih, nyipiek eh, ju meh ngin nudu onak murid eh.",
+   "tempter": false
+  },
+  {
+   "start": 50.954,
+   "end": 54.414,
+   "text": "Nah mit man. Itih gonan Oku.",
+   "tempter": false
+  },
+  {
+   "start": 55.014,
+   "end": 60.324,
+   "text": "Mokuo inuh Yeh meh mit makup, ngin trima kasih, ju suo dep eh meh nuok suo makup inuh.",
+   "tempter": false
+  },
+  {
+   "start": 60.624,
+   "end": 63.834,
+   "text": "Itih doya Ku, doya de soyang suo nyaa de boge.",
+   "tempter": false
+  },
+  {
+   "start": 64.534,
+   "end": 70.234,
+   "text": "Bara de munu meh odi ke topat de den Gethsemane. Otin Jesus sukup-sukup nyam toru eh.",
+   "tempter": false
+  },
+  {
+   "start": 70.634,
+   "end": 80.774,
+   "text": "Abba, Sama, suo koyuh daped geh Ingan nai eh. Turung negeh kadi makup pinyusah sengsara itih suo Oku. Pak eh nai negeh wat de raan Ingan, ideh di de raan Oku.",
+   "tempter": false
+  },
+  {
+   "start": 81.674,
+   "end": 86.874,
+   "text": "3 sideh Yeh pari ninga onak murid eh, 3 sideh geh Yeh daped nya munu gonget bees.",
+   "tempter": false
+  },
+  {
+   "start": 87.274,
+   "end": 90.304,
+   "text": "Mokat tia! Ninga, nya de rie jua Oku meh neg!",
+   "tempter": false
+  },
+  {
+   "start": 90.704,
+   "end": 96.944,
+   "text": "Judas neg duoh nyaa de toban podang toban pupu. Yeh meh odi sinek Jesus, ju meh rasu sium Eh.",
+   "tempter": false
+  },
+  {
+   "start": 97.444,
+   "end": 101.204,
+   "text": "Nya munu meh mit Jesus. Onak murid eh meh bikoduh buu togan Yeh.",
+   "tempter": false
+  },
+  {
+   "start": 101.804,
+   "end": 111.244,
+   "text": "Peter nuna Jesus suo juo. Takar sinek topat de ogi opui eh, 3 sideh yeh nang: Doi ku piruh osi inuh. Jam inuh geh babang meh bitadu sowo.",
+   "tempter": false
+  },
+  {
+   "start": 111.744,
+   "end": 114.374,
+   "text": "Peter meh tongong-tongong sien.",
+   "tempter": false
+  },
+  {
+   "start": 115.274,
+   "end": 119.254,
+   "text": "Nuna koih suo part 18.",
+   "tempter": false
+  }
+ ]
+}

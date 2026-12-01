@@ -53,6 +53,10 @@ import {XmasTall, XMAS_DUR, XMAS_DUR_BDY} from './v102/Xmas';
 import {XmasCover} from './v102/Cover';
 import {VerseTall, VERSE_DUR} from './v103/Verse';
 import {XmasPastel, XMASP_DUR, XMASP_DUR_BDY} from './v102/Pastel';
+import {NotMyWillTall, NMW_DUR, NMW_DUR_BDY} from './v24/NotMyWill';
+import {SonOfGodTall, SOG_DUR, SOG_DUR_BDY} from './v25/SonOfGod';
+import {Ep17Cover} from './v24/Cover';
+import {Ep18Cover} from './v25/Cover';
 import {MuayLong, MuayTall, MuayShort, MUAY_LONG_DUR, MUAY_SHORT_DUR} from './v7/Muay';
 
 export const RemotionRoot: React.FC = () => (
@@ -190,6 +194,16 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="VerseTall" component={VerseTall} durationInFrames={Math.ceil(VERSE_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'en' as const}} />
     <Composition id="XmasPastel" component={XmasPastel} durationInFrames={Math.ceil(XMASP_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'en' as const}} />
     <Composition id="XmasPastelBdy" component={XmasPastel} durationInFrames={Math.ceil(XMASP_DUR_BDY * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'bdy' as const}} />
+    {/* Jesus series, Episode 17: Not My Will (Mark 14), TikTok only */}
+    <Composition id="NotMyWillTall" component={NotMyWillTall} durationInFrames={Math.ceil(NMW_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{bed: 0.95}} />
+    <Composition id="NotMyWillTallBdy" component={NotMyWillTall} durationInFrames={Math.ceil(NMW_DUR_BDY * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{bed: 0.95, lang: 'bdy' as const}} />
+    {/* Jesus series, Episode 18: Son of God (Mark 15), TikTok only */}
+    <Composition id="SonOfGodTall" component={SonOfGodTall} durationInFrames={Math.ceil(SOG_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{bed: 0.95}} />
+    <Composition id="SonOfGodTallBdy" component={SonOfGodTall} durationInFrames={Math.ceil(SOG_DUR_BDY * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{bed: 0.95, lang: 'bdy' as const}} />
+    <Composition id="Ep17CoverEn" component={Ep17Cover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'en' as const}} />
+    <Composition id="Ep17CoverBdy" component={Ep17Cover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'bdy' as const}} />
+    <Composition id="Ep18CoverEn" component={Ep18Cover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'en' as const}} />
+    <Composition id="Ep18CoverBdy" component={Ep18Cover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'bdy' as const}} />
     <Composition id="MuayStyle" component={MuayStyle} durationInFrames={3} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="Test3D" component={Test3D} durationInFrames={30} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="RigTest" component={RigTest} durationInFrames={30} fps={FPS} width={1920} height={1080} />
