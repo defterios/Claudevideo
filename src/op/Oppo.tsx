@@ -133,6 +133,21 @@ const Watch3D: React.FC<{children: React.ReactNode}> = ({children}) => (
   </ThreeCanvas>
 );
 
+/* real OPPO Watch 5 product image (black strap), UI mapped on its screen, moved with CSS 3D */
+const RealWatch: React.FC<{screen: string; screen2?: string; mix?: number; cx: number; cy: number; w: number; ry?: number; rx?: number; rz?: number; lt: number; glow?: number}> = ({screen, screen2, mix = 0, cx, cy, w, ry = 0, rx = 0, rz = 0, lt, glow = 0}) => {
+  const float = Math.sin(lt * 1.6) * 10;
+  const img = (n: string, o: number) => <Img src={staticFile(`op/img/rw_${n}.png`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', opacity: o}} />;
+  return (
+    <div style={{position: 'absolute', left: cx - w / 2, top: cy - w / 2 + float, width: w, height: w, perspective: 1600}}>
+      {glow > 0 ? <div style={{position: 'absolute', left: '12%', top: '18%', width: '48%', height: '50%', borderRadius: '30%', background: 'rgba(255,140,40,0.55)', filter: 'blur(60px)', opacity: glow}} /> : null}
+      <div style={{position: 'absolute', inset: 0, transform: `rotateY(${ry}deg) rotateX(${rx}deg) rotateZ(${rz}deg)`, transformStyle: 'preserve-3d', filter: 'drop-shadow(0 40px 50px rgba(0,0,0,0.55))'}}>
+        {img(screen, 1)}
+        {screen2 ? img(screen2, mix) : null}
+      </div>
+    </div>
+  );
+};
+
 /* ───────────── motion-graphic scenes ───────────── */
 const UltraBurnCard: React.FC<{lt: number}> = ({lt}) => {
   const pulse = 1 + Math.max(0, Math.sin(lt * 7)) * 0.05;
@@ -177,9 +192,7 @@ const ZoneScene: React.FC<{lt: number; d: number}> = ({lt, d}) => {
   return (
     <AbsoluteFill>
       <DarkBG lt={lt} />
-      <Watch3D>
-        <Watch screen="op/img/scr_below.png" screen2="op/img/scr_fatmax.png" mix={mix} rot={[0.15 - lt * 0.02, -0.55 + eio(lt, 0, 1.4) * 0.5, 0.05]} pos={[0, 0.38, 0]} scale={1.0} glow={mix} />
-      </Watch3D>
+      <RealWatch screen="below" screen2="fatmax" mix={mix} lt={lt} cx={600} cy={700} w={900} ry={-28 + eio(lt, 0, 1.4) * 22} rx={4} glow={mix} />
       <Title lt={lt} kicker="Your personal" big="Fat-Burn Zone" hi="Zone" y={110} size={96} />
       <div style={{position: 'absolute', top: 1150, left: 140, width: 800, height: 26, borderRadius: 13, background: 'linear-gradient(90deg,#3d6bff,#2fd47a 35%,#ffb02e 50%,#ff6a1f 70%,#ff2f4b)', opacity: eout(lt, 0.3, 0.6)}} />
       <div style={{position: 'absolute', top: 1116, left: 140 + 800 * 0.42, width: 800 * 0.16, height: 94, borderRadius: 18, border: '4px solid #fff', boxShadow: '0 0 30px rgba(255,160,60,0.9)', opacity: eout(lt, 0.5, 0.8)}} />
@@ -221,9 +234,7 @@ const FatGrams: React.FC<{lt: number}> = ({lt}) => {
   return (
     <AbsoluteFill>
       <DarkBG lt={lt} />
-      <Watch3D>
-        <Watch screen="op/img/scr_fat.png" rot={[0.1, -1.2 + eio(lt, 0, 1.2) * 1.45, -0.05]} pos={[-0.5, 0.75, 0]} scale={0.95} />
-      </Watch3D>
+      <RealWatch screen="fat" lt={lt} cx={330} cy={540} w={700} ry={40 - eio(lt, 0, 1.2) * 34} rz={-3} />
       <Img src={staticFile('op/img/app_fat.png')} style={{position: 'absolute', left: 610, top: 260, width: 390, borderRadius: 34, boxShadow: '0 30px 80px rgba(0,0,0,0.6)', transform: `translateX(${(1 - app) * 500}px) rotate(${(1 - app) * 8 + 3}deg)`}} />
       <div style={{position: 'absolute', top: 900, left: 0, width: 1080, textAlign: 'center', fontFamily: FONT, color: '#fff'}}>
         <div style={{fontSize: 210, fontWeight: 900, letterSpacing: -6, lineHeight: 1, color: ORANGE, textShadow: '0 0 50px rgba(255,138,31,0.5)'}}>{g.toFixed(1)}<span style={{fontSize: 110}}>g</span></div>
@@ -236,9 +247,7 @@ const FatGrams: React.FC<{lt: number}> = ({lt}) => {
 const AITrainer: React.FC<{lt: number}> = ({lt}) => (
   <AbsoluteFill>
     <DarkBG lt={lt} tint="rgba(120,140,255,0.3)" />
-    <Watch3D>
-      <Watch screen="op/img/scr_ai.png" rot={[0.12, 0.6 - eio(lt, 0, 1.2) * 0.75, 0.04]} pos={[0, 0.3, 0]} scale={1.0} />
-    </Watch3D>
+    <RealWatch screen="ai" lt={lt} cx={600} cy={720} w={900} ry={24 - eio(lt, 0, 1.2) * 28} rx={3} />
     <Title lt={lt} kicker="AI Personal Trainer" big="Push or rest?" hi="rest" y={110} size={96} />
     <div style={{position: 'absolute', top: 1150, left: 0, width: 1080, display: 'flex', justifyContent: 'center', gap: 30, fontFamily: FONT}}>
       {['💪 PUSH', '😴 REST'].map((s, i) => {
@@ -291,9 +300,7 @@ const Battery: React.FC<{lt: number}> = ({lt}) => {
 const Compat: React.FC<{lt: number}> = ({lt}) => (
   <AbsoluteFill>
     <DarkBG lt={lt} tint="rgba(140,200,255,0.22)" />
-    <Watch3D>
-      <Watch screen="op/img/scr_ub.png" rot={[0.1, Math.sin(lt * 1.2) * 0.35, 0]} pos={[0, 0.3, 0]} scale={1.0} />
-    </Watch3D>
+    <RealWatch screen="ub" lt={lt} cx={600} cy={760} w={860} ry={Math.sin(lt * 1.2) * 14} />
     {[['Android 10+', '#3ddc84', -1, 0.45], ['iOS 16+', '#ffffff', 1, 0.7]].map(([txt, c, side, at0]) => {
       const p = sp(lt, at0 as number, 12);
       return (
@@ -312,21 +319,14 @@ const SlimOverlay: React.FC<{t: number}> = ({t}) => {
   const lt = t - w.a;
   const inP = eout(lt, 0, 0.45), outP = eio(t, w.b, w.b + 0.4);
   const turn = eio(lt, 0.5, 1.4);
-  const PX = 597, SC = 0.95, X = -0.05, Y = (960 - 560) / PX;
-  const thick = (9.2 / 37.27) * SC * PX, cx = 540 + X * PX;
   const lineP = eout(lt, 1.3, 1.7);
   return (
     <AbsoluteFill style={{opacity: 1 - outP}}>
       <AbsoluteFill style={{background: 'radial-gradient(ellipse 70% 30% at 50% 15%, rgba(8,6,4,0.55) 0%, rgba(8,6,4,0) 100%)', opacity: inP}} />
-      <AbsoluteFill style={{transform: `translateY(${(1 - inP) * -260}px) scale(${0.8 + 0.2 * inP})`, transformOrigin: `${cx}px 560px`}}>
-        <ThreeCanvas width={1080} height={1920} camera={{fov: 30, position: [0, 0, 6]}} gl={{antialias: true, preserveDrawingBuffer: true, alpha: true}}>
-          <Studio />
-          <Watch noStrap screen="op/img/scr_fatmax.png" rot={[0.04, -0.35 - turn * (Math.PI / 2 - 0.37) + Math.sin(lt * 1.3) * 0.03, 0]} pos={[X, Y, 0]} scale={SC} />
-        </ThreeCanvas>
+      <AbsoluteFill style={{transform: `translateY(${(1 - inP) * 380}px)`}}>
+        <RealWatch screen="fatmax" lt={lt} cx={470} cy={610} w={720} ry={-38 + turn * 20} rz={-6} />
       </AbsoluteFill>
-      <div style={{position: 'absolute', top: 205, left: cx - thick / 2, width: thick, height: 4, background: ORANGE, transform: `scaleX(${lineP})`, opacity: lineP}} />
-      {[-1, 1].map((k) => <div key={k} style={{position: 'absolute', top: 189, left: cx + (k * thick) / 2 - 2, width: 4, height: 36, background: ORANGE, opacity: lineP}} />)}
-      <div style={{position: 'absolute', top: 300, left: 640, fontFamily: FONT, textAlign: 'left'}}>
+      <div style={{position: 'absolute', top: 250, left: 650, fontFamily: FONT, textAlign: 'left'}}>
         <div style={{fontSize: 34, fontWeight: 700, letterSpacing: 6, color: ORANGE, opacity: eout(lt, 1.2, 1.5)}}>ULTRA-SLIM</div>
         <div style={{display: 'flex', alignItems: 'baseline', gap: 10}}>
           <KWords text="9.2" lt={lt} at0={1.3} size={150} />
