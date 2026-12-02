@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Easing, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Easing, Loop, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
 import data from './data.json';
 import introWords from './intro_words.json';
 
@@ -101,14 +101,21 @@ const Tag: React.FC<{lt: number; at0: number; ok: boolean; text: string; style?:
   );
 };
 
-/** side-by-side comparison: left = wrong, right = right (or two variants) */
-const Split: React.FC<{L: {k: string; src: number; ox?: number; rate?: number}; R: {k: string; src: number; ox?: number; rate?: number}; lt: number; lText: string; rText: string; lOk?: boolean; rOk?: boolean}> = ({L, R, lt, lText, rText, lOk = false, rOk = true}) => {
+/** side-by-side comparison; each panel plays in real time (looped if the clip is shorter than the shot) */
+type Pan = {k: string; src: number; len: number; ox?: number};
+const Panel: React.FC<{c: Pan}> = ({c}) => (
+  <Loop durationInFrames={Math.max(1, Math.round(c.len * FPS))}>
+    <OffthreadVideo src={staticFile(`sq/${c.k}.mp4`)} startFrom={Math.round(c.src * FPS)} muted style={{position: 'absolute', left: -272, top: 0, width: 1080, height: 1920, objectFit: 'cover', objectPosition: `${c.ox ?? 50}% 50%`}} />
+  </Loop>
+);
+const Split: React.FC<{L: Pan; R: Pan; lText: string; rText: string; lOk?: boolean; rOk?: boolean; children?: (lt: number) => React.ReactNode}> = ({L, R, lText, rText, lOk = false, rOk = true, children}) => {
+  const lt = useCurrentFrame() / FPS;
   const wipe = eio(lt, 0, 0.45);
   return (
     <AbsoluteFill style={{background: '#0b0b0d'}}>
       {[{c: L, x: 0, ok: lOk, txt: lText, d: 0.25}, {c: R, x: 545, ok: rOk, txt: rText, d: 0.45}].map(({c, x, ok, txt, d}, i) => (
         <div key={i} style={{position: 'absolute', top: 0, left: x, width: 535, height: 1920, overflow: 'hidden', clipPath: `inset(${(1 - wipe) * (i ? 100 : 0)}% 0 ${(1 - wipe) * (i ? 0 : 100)}% 0)`}}>
-          <OffthreadVideo src={staticFile(`sq/${c.k}.mp4`)} startFrom={Math.round(c.src * FPS)} playbackRate={c.rate ?? 1} muted style={{position: 'absolute', left: -272, top: 0, width: 1080, height: 1920, objectFit: 'cover', objectPosition: `${c.ox ?? 50}% 50%`}} />
+          <Panel c={c} />
           <div style={{position: 'absolute', inset: 0, boxShadow: `inset 0 0 0 6px ${ok ? LIME : RED}`, opacity: 0.85}} />
           <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 26%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.55) 100%)'}} />
           <div style={{position: 'absolute', top: 330, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
@@ -118,6 +125,7 @@ const Split: React.FC<{L: {k: string; src: number; ox?: number; rate?: number}; 
         </div>
       ))}
       <div style={{position: 'absolute', top: 0, bottom: 0, left: 535, width: 10, background: '#fff', transform: `scaleY(${wipe})`}} />
+      {children ? children(lt) : null}
     </AbsoluteFill>
   );
 };
@@ -206,7 +214,7 @@ export const Squat: React.FC<{music: number}> = ({music}) => {
       <Chapter n="01" title="SETUP" from={INTRO + 0.05} />
 
       {/* 02 BRACE */}
-      <Block a={T.before} b={T.hold} flash><Clip k="4eb0c166" src={0.2} rate={0.82} zoom={1.1} /><Shade bottom={false} /></Block>
+      <Block a={T.before} b={T.hold} flash><Clip k="4eb0c166" src={0.2} rate={0.8} zoom={1.1} /><Shade bottom={false} /></Block>
       <Over a={at('breath') - 0.2} b={T.hold}>{(lt) => {
         const inh = eio(lt, 0, 1.4);
         const punch = at('punch') - (at('breath') - 0.2);
@@ -233,8 +241,7 @@ export const Squat: React.FC<{music: number}> = ({music}) => {
       <Chapter n="02" title="BRACE" from={T.before + 0.05} />
 
       {/* 03 THE SQUAT */}
-      <Block a={T.bend} b={T.chest} flash><Split lt={0} L={{k: '46185be7', src: 1.3}} R={{k: 'cf7f8a4a', src: 9.0, ox: 55}} lText="HIPS ONLY" rText="HIPS + KNEES TOGETHER" /></Block>
-      <Over a={T.bend} b={T.chest}>{(lt) => <Split lt={lt} L={{k: '46185be7', src: 1.3 + lt}} R={{k: 'cf7f8a4a', src: 9.0 + lt, ox: 55}} lText="HIPS ONLY" rText="HIPS + KNEES TOGETHER" />}</Over>
+      <Block a={T.bend} b={T.chest} flash><Split L={{k: '46185be7', src: 1.0, len: 6.2}} R={{k: 'cf7f8a4a', src: 7.3, len: 5.7, ox: 55}} lText="HIPS ONLY" rText="HIPS + KNEES TOGETHER" /></Block>
       <Block a={T.chest} b={T.knees}><Clip k="4eb0c166" src={2.2} zoom={1.12} /><Shade bottom={false} /></Block>
       <Over a={T.chest + 0.1} b={T.knees}>{(lt) => <Tag lt={lt} at0={0.1} ok text="CHEST PROUD" style={{top: 300, left: 60}} />}</Over>
       <Block a={T.knees} b={T.then}><Clip k="59776fbc" src={0.6} /><Shade bottom={false} /></Block>
@@ -259,20 +266,21 @@ export const Squat: React.FC<{music: number}> = ({music}) => {
 
       {/* 04 STANCE */}
       <Block a={T.stance} b={T.standard} flash><Clip k="41e7a0b5" src={0.2} /><Shade bottom={false} /></Block>
-      <Over a={T.standard} b={T.now}>{(lt) => (
-        <>
-          <Split lt={lt} L={{k: '41e7a0b5', src: 2.0 + (lt % 1.5)}} R={{k: '41e7a0b5', src: 4.3 + (lt % 3.4)}} lText="SHOULDER-WIDTH" rText="WIDE STANCE" lOk rOk />
-          <div style={{position: 'absolute', top: 1180, left: 0, width: 535, textAlign: 'center', fontFamily: DISP, fontSize: 46, color: LIME, opacity: eout(lt, 0.8, 1.1)}}>QUADS + GLUTES</div>
-          <div style={{position: 'absolute', top: 1180, left: 545, width: 535, textAlign: 'center', fontFamily: DISP, fontSize: 46, color: LIME, opacity: eout(lt, at('wider') - T.standard, at('wider') - T.standard + 0.3)}}>GLUTES + INNER THIGHS</div>
-        </>
-      )}</Over>
+      <Block a={T.standard} b={T.now}>
+        <Split L={{k: '41e7a0b5', src: 1.9, len: 1.7}} R={{k: '41e7a0b5', src: 4.2, len: 3.7}} lText="SHOULDER-WIDTH" rText="WIDE STANCE" lOk rOk>{(lt) => (
+          <>
+            <div style={{position: 'absolute', top: 1180, left: 0, width: 535, textAlign: 'center', fontFamily: DISP, fontSize: 46, color: LIME, opacity: eout(lt, 0.8, 1.1)}}>QUADS + GLUTES</div>
+            <div style={{position: 'absolute', top: 1180, left: 545, width: 535, textAlign: 'center', fontFamily: DISP, fontSize: 46, color: LIME, opacity: eout(lt, at('wider') - T.standard, at('wider') - T.standard + 0.3)}}>GLUTES + INNER THIGHS</div>
+          </>
+        )}</Split>
+      </Block>
       <Chapter n="04" title="STANCE" from={T.stance + 0.05} />
 
       {/* 05 BIG 3 MISTAKES */}
       <Block a={T.now} b={T.cave} flash><Clip k="d9315db0" src={0.8} /><AbsoluteFill style={{background: 'rgba(60,0,0,0.35)'}} /></Block>
-      <Over a={T.cave} b={T.heels}>{(lt) => <Split lt={lt} L={{k: '2d05882f', src: 0.2 + lt}} R={{k: '59776fbc', src: 4.6 + lt}} lText="KNEES CAVE IN" rText="KNEES OUT" />}</Over>
-      <Over a={T.heels} b={T.dropping}>{(lt) => <Split lt={lt} L={{k: '89efc56d', src: 2.6 + lt}} R={{k: '59776fbc', src: 2.0 + lt}} lText="HEELS LIFT" rText="FEET PLANTED" />}</Over>
-      <Over a={T.dropping} b={T.recap}>{(lt) => <Split lt={lt} L={{k: 'd9315db0', src: 1.5 + lt}} R={{k: 'cf7f8a4a', src: 7.3 + lt}} lText="CHEST DROPS" rText="CHEST PROUD" />}</Over>
+      <Block a={T.cave} b={T.heels}><Split L={{k: '2d05882f', src: 0.0, len: 4.4}} R={{k: '59776fbc', src: 4.4, len: 4.0}} lText="KNEES CAVE IN" rText="KNEES OUT" /></Block>
+      <Block a={T.heels} b={T.dropping}><Split L={{k: '89efc56d', src: 2.2, len: 3.6}} R={{k: '59776fbc', src: 0.6, len: 3.8}} lText="HEELS LIFT" rText="FEET PLANTED" /></Block>
+      <Block a={T.dropping} b={T.recap}><Split L={{k: 'd9315db0', src: 1.0, len: 3.4}} R={{k: 'cf7f8a4a', src: 7.3, len: 5.7}} lText="CHEST DROPS" rText="CHEST PROUD" /></Block>
       <Chapter n="05" title="BIG 3 MISTAKES" from={T.now + 0.05} dur={1.8} />
 
       {/* RECAP */}
