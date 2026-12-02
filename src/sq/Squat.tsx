@@ -43,13 +43,13 @@ const at = (w: string, n = 0) => {
 const LUMA: Record<string, number> = {'94397535': 74, '50dad61d': 99, '1468e698': 89, '7bb04432': 115, '20e8fc9c': 116, '44beb7f3': 125, '51cb0222': 116, '7c76539d': 130, '4eb0c166': 96, cf7f8a4a: 107, '59776fbc': 84, d9315db0: 98, '89efc56d': 109, '46185be7': 121, '2d05882f': 115, '41e7a0b5': 116};
 const gradeFilter = (k: string) => {
   const e = Math.min(1.22, Math.max(0.86, Math.pow(100 / (LUMA[k] ?? 100), 0.6)));
-  return `brightness(${e.toFixed(3)}) contrast(1.16) saturate(1.25)`;
+  return `brightness(${e.toFixed(3)}) contrast(1.03) saturate(1.12)`;
 };
 /** teal shadows / warm skin split-tone, applied over footage only */
 const Grade: React.FC = () => (
   <>
-    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(10,70,85,0.55) 0%, rgba(10,60,80,0.45) 100%)', mixBlendMode: 'soft-light'}} />
-    <AbsoluteFill style={{background: 'radial-gradient(ellipse 70% 55% at 50% 42%, rgba(255,150,80,0.35) 0%, rgba(255,150,80,0) 70%)', mixBlendMode: 'soft-light'}} />
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(10,70,85,0.28) 0%, rgba(10,60,80,0.22) 100%)', mixBlendMode: 'soft-light'}} />
+    <AbsoluteFill style={{background: 'radial-gradient(ellipse 70% 55% at 50% 42%, rgba(255,150,80,0.22) 0%, rgba(255,150,80,0) 70%)', mixBlendMode: 'soft-light'}} />
   </>
 );
 /** film grain + vignette over everything */
@@ -57,7 +57,7 @@ const FilmLook: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{pointerEvents: 'none'}}>
-      <AbsoluteFill style={{background: 'radial-gradient(ellipse 85% 75% at 50% 48%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%)'}} />
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse 85% 75% at 50% 48%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.32) 100%)'}} />
       <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, opacity: 0.09, mixBlendMode: 'overlay'}}>
         <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={f % 97} stitchTiles="stitch" /><feColorMatrix type="saturate" values="0" /></filter>
         <rect width="100%" height="100%" filter="url(#grain)" />
