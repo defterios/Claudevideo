@@ -276,7 +276,7 @@ export const Squat: React.FC<{music: number}> = ({music}) => {
       <Chapter n="05" title="BIG 3 MISTAKES" from={T.now + 0.05} dur={1.8} />
 
       {/* RECAP */}
-      <Block a={T.recap} b={T.end + END} flash><Clip k="cf7f8a4a" src={10.2} rate={0.7} /><AbsoluteFill style={{background: 'rgba(0,0,0,0.35)'}} /></Block>
+      <Block a={T.recap} b={T.end + END} flash><Clip k="cf7f8a4a" src={7.3} rate={0.75} /><AbsoluteFill style={{background: 'rgba(0,0,0,0.35)'}} /></Block>
       <Over a={T.recap} b={T.end + 0.3}>{(lt) => (
         <div style={{position: 'absolute', top: 320, left: 80, right: 160, display: 'flex', flexDirection: 'column', gap: 26, opacity: 1 - eio(lt, T.end - T.recap, T.end - T.recap + 0.3)}}>
           {[['FEET PLANTED', 'feet'], ['KNEES TRACKING OUT', 'tracking'], ['CORE LOCKED IN', 'core']].map(([s, w], i) => {
