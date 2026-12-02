@@ -38,12 +38,40 @@ const at = (w: string, n = 0) => {
   return INTRO + ((hits[n] ?? hits[0])?.s ?? 0);
 };
 
+/* ── cinematic grade ── */
+const LUMA: Record<string, number> = {'94397535': 74, '50dad61d': 99, '1468e698': 89, '7bb04432': 115, '20e8fc9c': 116, '44beb7f3': 125, '51cb0222': 116, '7c76539d': 130, '4eb0c166': 96, cf7f8a4a: 107, '59776fbc': 84, d9315db0: 98, '89efc56d': 109, '46185be7': 121, '2d05882f': 115, '41e7a0b5': 116};
+const gradeFilter = (k: string) => {
+  const e = Math.min(1.22, Math.max(0.86, Math.pow(100 / (LUMA[k] ?? 100), 0.6)));
+  return `brightness(${e.toFixed(3)}) contrast(1.16) saturate(1.25)`;
+};
+/** teal shadows / warm skin split-tone, applied over footage only */
+const Grade: React.FC = () => (
+  <>
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(10,70,85,0.55) 0%, rgba(10,60,80,0.45) 100%)', mixBlendMode: 'soft-light'}} />
+    <AbsoluteFill style={{background: 'radial-gradient(ellipse 70% 55% at 50% 42%, rgba(255,150,80,0.35) 0%, rgba(255,150,80,0) 70%)', mixBlendMode: 'soft-light'}} />
+  </>
+);
+/** film grain + vignette over everything */
+const FilmLook: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none'}}>
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse 85% 75% at 50% 48%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%)'}} />
+      <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, opacity: 0.09, mixBlendMode: 'overlay'}}>
+        <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={f % 97} stitchTiles="stitch" /><feColorMatrix type="saturate" values="0" /></filter>
+        <rect width="100%" height="100%" filter="url(#grain)" />
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
 /* ── media ── */
 const Clip: React.FC<{k: string; src: number; rate?: number; zoom?: number; ox?: number; oy?: number}> = ({k, src, rate = 1, zoom = 1.06, ox = 50, oy = 50}) => {
   const lt = useCurrentFrame() / FPS;
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
-      <OffthreadVideo src={staticFile(`sq/${k}.mp4`)} startFrom={Math.round(src * FPS)} playbackRate={rate} muted style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${ox}% ${oy}%`, transform: `scale(${zoom + lt * 0.015})`, transformOrigin: `${ox}% ${oy}%`}} />
+      <OffthreadVideo src={staticFile(`sq/${k}.mp4`)} startFrom={Math.round(src * FPS)} playbackRate={rate} muted style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${ox}% ${oy}%`, transform: `scale(${zoom + lt * 0.015})`, transformOrigin: `${ox}% ${oy}%`, filter: gradeFilter(k)}} />
+      <Grade />
     </AbsoluteFill>
   );
 };
@@ -112,7 +140,8 @@ const Tag: React.FC<{lt: number; at0: number; ok: boolean; text: string; style?:
 type Pan = {k: string; src: number; len: number; ox?: number};
 const Panel: React.FC<{c: Pan}> = ({c}) => (
   <Loop durationInFrames={Math.max(1, Math.round(c.len * FPS))}>
-    <OffthreadVideo src={staticFile(`sq/${c.k}.mp4`)} startFrom={Math.round(c.src * FPS)} muted style={{position: 'absolute', left: -272, top: 0, width: 1080, height: 1920, objectFit: 'cover', objectPosition: `${c.ox ?? 50}% 50%`}} />
+    <OffthreadVideo src={staticFile(`sq/${c.k}.mp4`)} startFrom={Math.round(c.src * FPS)} muted style={{position: 'absolute', left: -272, top: 0, width: 1080, height: 1920, objectFit: 'cover', objectPosition: `${c.ox ?? 50}% 50%`, filter: gradeFilter(c.k)}} />
+    <Grade />
   </Loop>
 );
 const Split: React.FC<{L: Pan; R: Pan; lText: string; rText: string; lOk?: boolean; rOk?: boolean; children?: (lt: number) => React.ReactNode}> = ({L, R, lText, rText, lOk = false, rOk = true, children}) => {
@@ -312,6 +341,7 @@ export const Squat: React.FC<{music: number}> = ({music}) => {
         </AbsoluteFill>
       )}</Over>
 
+      <FilmLook />
       <Subtitles />
 
       {/* AUDIO */}
