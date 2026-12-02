@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Defterios Mondaley Trainer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#13223f; --navy-2:#1d3260; --red:#d7263d; --orange:#f28c28;
+    --sand:#f3ede4; --ink:#1b1f2a; --muted:#5b6475; --line:#d9d2c6; --paper:#ffffff;
+  }
+  @page{ size:1600px 900px; margin:0 }
+  *{ box-sizing:border-box; margin:0; padding:0 }
+  body{ background:#888; font-family:Inter, sans-serif; color:var(--ink); -webkit-print-color-adjust:exact; print-color-adjust:exact }
+  .page{ width:1600px; height:900px; background:var(--paper); position:relative; overflow:hidden;
+         margin:0 auto 24px; display:grid; grid-template-columns:96px 1fr; page-break-after:always }
+  @media print{ body{background:none} .page{margin:0} }
+
+  /* side band */
+  .band{ background:var(--navy); position:relative; display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:40px 0 34px }
+  .band::after{ content:""; position:absolute; right:0; top:0; bottom:0; width:6px; background:linear-gradient(var(--red),var(--orange)) }
+  .band .vert{ writing-mode:vertical-rl; transform:rotate(180deg); font-family:Oswald; letter-spacing:.32em; font-size:15px; color:#c9d1e6; text-transform:uppercase }
+  .band .num{ font-family:Oswald; font-size:30px; color:#fff; font-weight:600 }
+  .band .num small{ display:block; font-size:11px; letter-spacing:.2em; color:#8c97b4; text-align:center; font-weight:400 }
+
+  .main{ padding:42px 56px 36px 52px; display:flex; flex-direction:column; min-width:0 }
+
+  /* header */
+  .head{ display:flex; align-items:flex-end; justify-content:space-between; border-bottom:2px solid var(--navy); padding-bottom:14px; margin-bottom:24px }
+  .head h1{ font-family:Oswald; font-weight:600; font-size:52px; line-height:1; letter-spacing:.04em; color:var(--navy); text-transform:uppercase }
+  .head h1 span{ color:var(--red) }
+  .head .sub{ font-size:16px; color:var(--muted); margin-top:8px; font-weight:500; letter-spacing:.02em }
+  .badges{ display:flex; gap:10px }
+  .badge{ border:1.5px solid var(--navy); border-radius:999px; padding:7px 16px; font-size:13px; font-weight:600; color:var(--navy); letter-spacing:.03em; white-space:nowrap }
+  .badge.solid{ background:var(--navy); color:#fff }
+  .head.small h1{ font-size:38px }
+
+  h2{ font-family:Oswald; font-weight:600; font-size:20px; letter-spacing:.14em; text-transform:uppercase; color:var(--navy);
+      display:flex; align-items:center; gap:12px; margin-bottom:12px }
+  h2::before{ content:""; width:26px; height:4px; background:var(--red); border-radius:2px }
+  h2.big{ font-size:30px; margin-bottom:22px }
+
+  p{ font-size:15.5px; line-height:1.6; color:#2b3140 }
+  p + p{ margin-top:9px }
+  ul.list{ list-style:none }
+  ul.list li{ position:relative; padding-left:20px; font-size:15px; line-height:1.45; margin-bottom:8px }
+  ul.list li::before{ content:""; position:absolute; left:2px; top:8px; width:8px; height:8px; background:var(--orange); transform:rotate(45deg) }
+  ul.list li b{ color:var(--navy) }
+  ul.list li .meta{ color:var(--muted); font-size:13.5px }
+
+  /* page 1 */
+  .p1{ display:grid; grid-template-columns:1fr 400px; gap:46px; flex:1; min-height:0 }
+  .p1 .left{ display:flex; flex-direction:column; gap:22px; min-width:0 }
+  .cols{ display:grid; grid-template-columns:1.15fr 1fr; gap:36px }
+  .photo-wrap{ position:relative; height:100% }
+  .arch{ position:absolute; inset:0 0 132px 0; border-radius:200px 200px 16px 16px; background:linear-gradient(180deg,#f6f2ec 0%, var(--sand) 100%); overflow:hidden; border:2px solid var(--navy) }
+  .arch::before{ content:""; position:absolute; left:-60px; bottom:-60px; width:260px; height:260px; border-radius:50%; background:var(--red); opacity:.12 }
+  .arch img{ position:absolute; left:50%; bottom:0; transform:translateX(-50%); height:96%; mix-blend-mode:multiply }
+  .stats{ position:absolute; left:0; right:0; bottom:0; display:grid; grid-template-columns:1fr 1fr; gap:10px }
+  .stat{ background:var(--navy); color:#fff; border-radius:12px; padding:12px 16px }
+  .stat:nth-child(2){ background:var(--red) }
+  .stat:nth-child(3){ background:var(--orange) }
+  .stat:nth-child(4){ background:var(--navy-2) }
+  .stat b{ font-family:Oswald; font-size:30px; font-weight:600; line-height:1; display:block }
+  .stat span{ font-size:12.5px; line-height:1.3; display:block; margin-top:4px; opacity:.92 }
+  .spec{ display:flex; gap:10px; flex-wrap:wrap }
+  .chip{ background:var(--sand); border-left:4px solid var(--red); padding:9px 14px; font-weight:600; font-size:14.5px; color:var(--navy); border-radius:4px }
+
+  /* certificates */
+  .certs{ flex:1; display:flex; gap:44px; align-items:center; justify-content:center; min-height:0 }
+  .cert{ display:flex; flex-direction:column; align-items:center; gap:16px; height:100% ; justify-content:center }
+  .cert .frame{ background:#fff; padding:10px; border:1px solid var(--line); box-shadow:0 10px 28px rgba(19,34,63,.16); border-radius:4px }
+  .cert img{ display:block }
+  .cert .cap{ text-align:center; max-width:420px }
+  .cert .cap b{ display:block; font-family:Oswald; font-weight:500; letter-spacing:.06em; font-size:17px; color:var(--navy); text-transform:uppercase }
+  .cert .cap span{ font-size:13.5px; color:var(--muted) }
+  .portrait img{ height:560px; width:auto }
+  .landscape img{ width:640px; height:auto }
+
+  /* page 4 */
+  .p4{ display:grid; grid-template-columns:1.05fr 1fr; gap:48px; flex:1; min-height:0 }
+  .year{ font-family:Oswald; font-size:88px; line-height:.85; color:var(--navy); font-weight:700; letter-spacing:.02em }
+  .year small{ display:block; font-size:16px; letter-spacing:.24em; color:var(--red); font-weight:500; margin-top:8px }
+  .group{ margin-top:22px }
+  .group h3{ font-size:12.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); font-weight:700; margin-bottom:8px; border-bottom:1px solid var(--line); padding-bottom:6px }
+  ol.clients{ list-style:none; counter-reset:c }
+  ol.clients li{ counter-increment:c; display:flex; gap:14px; align-items:baseline; font-size:17px; font-weight:500; padding:7px 0; color:var(--ink) }
+  ol.clients li::before{ content:counter(c, decimal-leading-zero); font-family:Oswald; color:var(--red); font-size:15px; font-weight:600; width:22px }
+  .groups ol.clients{ counter-reset:none }
+  .progs{ display:grid; gap:16px; align-content:start }
+  .prog{ background:var(--sand); border-radius:14px; padding:20px 24px; display:grid; grid-template-columns:54px 1fr; gap:18px; align-items:start }
+  .prog .ic{ width:54px; height:54px; border-radius:12px; background:var(--navy); display:grid; place-items:center }
+  .prog:nth-of-type(2) .ic{ background:var(--red) } .prog:nth-of-type(3) .ic{ background:var(--orange) }
+  .prog h4{ font-family:Oswald; font-size:21px; font-weight:600; letter-spacing:.04em; color:var(--navy); text-transform:uppercase; margin-bottom:4px }
+  .prog p{ font-size:14.5px; line-height:1.5 }
+  .approach{ background:var(--navy); color:#fff; border-radius:14px; padding:20px 24px }
+  .approach h4{ font-family:Oswald; font-size:17px; letter-spacing:.14em; text-transform:uppercase; color:var(--orange); margin-bottom:10px; font-weight:500 }
+  .approach .steps{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px }
+  .approach .steps div{ font-size:13.5px; line-height:1.4; color:#dfe4f2 }
+  .approach .steps b{ display:block; color:#fff; font-size:15px; margin-bottom:2px }
+
+  /* gallery */
+  .gallery{ flex:1; display:grid; gap:14px; min-height:0 }
+  .g1{ grid-template-columns:1.6fr 1fr 1fr; grid-template-rows:minmax(0,1fr) minmax(0,1fr) }
+  .g1 .a{ grid-row:1 / 3 }
+  .g2{ grid-template-columns:1.45fr 1fr; grid-template-rows:minmax(0,1fr) minmax(0,1fr) }
+  .g2 .a{ grid-row:1 / 3 }
+  .g3{ grid-template-columns:1fr 1fr 1fr 1fr; grid-template-rows:minmax(0,1fr) minmax(0,1fr) }
+  .g3 .a{ grid-column:1 / 3; grid-row:1 / 3 }
+  .ph{ margin:0; position:relative; border-radius:10px; overflow:hidden; background:#ddd; min-height:0 }
+  .ph img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block }
+  .ph figcaption{ position:absolute; left:0; right:0; bottom:0; padding:28px 16px 12px; color:#fff; font-size:14px; font-weight:600;
+                  background:linear-gradient(transparent, rgba(10,18,36,.82)); line-height:1.3 }
+  .ph figcaption small{ display:block; font-weight:400; font-size:12px; opacity:.85; margin-top:2px }
+  .lead{ display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:16px }
+  .lead p{ max-width:760px; font-size:15px; color:var(--muted); text-align:right }
+  .foot{ margin-top:14px; font-size:12px; color:var(--muted); display:flex; justify-content:space-between; letter-spacing:.04em }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 : PROFILE ============ -->
+<section class="page">
+  <aside class="band"><div class="vert">Trainer Portfolio 2026</div><div class="num">01<small>PROFILE</small></div></aside>
+  <div class="main">
+    <header class="head">
+      <div>
+        <h1>Defterios <span>Mondaley</span></h1>
+        <div class="sub">HRD Corp Accredited Trainer &nbsp;·&nbsp; Trainer ID 39942 &nbsp;·&nbsp; Sports Scientist &nbsp;·&nbsp; Age 31</div>
+      </div>
+      <div class="badges"><div class="badge solid">HRD Corp Accredited</div><div class="badge">TTT Certified</div><div class="badge">S&amp;C Specialist</div></div>
+    </header>
+
+    <div class="p1">
+      <div class="left">
+        <div>
+          <h2>About Me</h2>
+          <p>Defterios Mondaley is an HRD Corp Accredited Trainer and sports scientist who turns physical activity into practical, memorable learning. A graduate of Universiti Teknologi MARA with a Bachelor of Sports Science (Hons.), Second Class Upper, Defterios brings over 8 years of experience as a Licensed Personal Trainer at Level Up Fitness and 2 years leading the trainer team as Head of Trainers for Teambuilding at Putra Sentosa Retreat Camp.</p>
+          <p>Defterios designs and delivers teambuilding programmes, health &amp; fitness workshops and leadership camps for government agencies, local authorities, colleges, international and primary schools, and corporate organisations across Sarawak. Every programme blends structured activities with clear safety briefings and guided debriefs, so participants leave with stronger teamwork, communication and wellbeing habits they can carry back to work and school.</p>
+        </div>
+
+        <div class="cols">
+          <div>
+            <h2>Academic &amp; Professional Qualification</h2>
+            <ul class="list">
+              <li><b>Bachelor of Sports Science (Hons.), Second Class (Upper)</b><br><span class="meta">Universiti Teknologi MARA (2018)</span></li>
+              <li><b>HRD Corp Accredited Trainer</b><br><span class="meta">Trainer ID 39942 · valid 23 May 2025 – 23 May 2028</span></li>
+              <li><b>HRD Corp Train-the-Trainer (TTT)</b><br><span class="meta">GEM Consultancy Sdn Bhd, Kuching (Nov 2024)</span></li>
+              <li><b>FITM Certified Strength &amp; Conditioning Specialist (Level 2)</b><br><span class="meta">Fitness Edutraining Asia (2022)</span></li>
+              <li><b>FITM Certified Personal Trainer</b><br><span class="meta">Certified Fitness Practitioner – Fitness Instructor, Fitness Edutraining Asia (2023)</span></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Working Experience</h2>
+            <ul class="list">
+              <li><b>Head of Trainers – Teambuilding</b><br><span class="meta">Putra Sentosa Retreat Camp · 2 years</span></li>
+              <li><b>Licensed Personal Trainer</b><br><span class="meta">Level Up Fitness · 8 years</span></li>
+            </ul>
+            <h2 style="margin-top:22px">Specialist Areas</h2>
+            <div class="spec">
+              <div class="chip">Teambuilding</div>
+              <div class="chip">Health &amp; Fitness Workshop</div>
+              <div class="chip">Leadership Camp</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="photo-wrap">
+        <div class="arch"><img src="img/profile.jpg" alt="Defterios Mondaley"></div>
+        <div class="stats">
+          <div class="stat"><b>8+</b><span>Years as Licensed Personal Trainer</span></div>
+          <div class="stat"><b>2</b><span>Years as Head of Trainers, Teambuilding</span></div>
+          <div class="stat"><b>9</b><span>Client organisations in 2026</span></div>
+          <div class="stat"><b>3</b><span>Specialist programme areas</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 2 : CERTIFICATES ============ -->
+<section class="page">
+  <aside class="band"><div class="vert">Trainer Portfolio 2026</div><div class="num">02<small>CERTS</small></div></aside>
+  <div class="main">
+    <header class="head small">
+      <div><h1>Defterios <span>Mondaley</span></h1><div class="sub">HRD Corp Accredited Trainer · Trainer ID 39942</div></div>
+      <div class="badges"><div class="badge solid">Certificates</div></div>
+    </header>
+    <h2>Academic &amp; HRD Corp Certification</h2>
+    <div class="certs">
+      <div class="cert portrait"><div class="frame"><img src="img/cert-degree.jpg" alt=""></div>
+        <div class="cap"><b>Bachelor of Sports Science (Hons.)</b><span>Universiti Teknologi MARA · 2018</span></div></div>
+      <div class="cert portrait"><div class="frame"><img src="img/cert-hrd-acc.jpg" alt=""></div>
+        <div class="cap"><b>HRD Corp Accredited Trainer</b><span>Valid 23 May 2025 – 23 May 2028</span></div></div>
+      <div class="cert portrait"><div class="frame"><img src="img/cert-ttt.jpg" alt=""></div>
+        <div class="cap"><b>HRD Corp Train-the-Trainer</b><span>GEM Consultancy Sdn Bhd · 22 Nov 2024</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 3 : CERTIFICATES ============ -->
+<section class="page">
+  <aside class="band"><div class="vert">Trainer Portfolio 2026</div><div class="num">03<small>CERTS</small></div></aside>
+  <div class="main">
+    <header class="head small">
+      <div><h1>Defterios <span>Mondaley</span></h1><div class="sub">HRD Corp Accredited Trainer · Trainer ID 39942</div></div>
+      <div class="badges"><div class="badge solid">Certificates</div></div>
+    </header>
+    <h2>Fitness &amp; Conditioning Certification</h2>
+    <div class="certs">
+      <div class="cert landscape"><div class="frame"><img src="img/cert-sc.jpg" alt=""></div>
+        <div class="cap"><b>FITM Certified Strength &amp; Conditioning Specialist (Level 2)</b><span>Fitness Edutraining Asia · FITM Malaysia · Nov 2022</span></div></div>
+      <div class="cert landscape"><div class="frame"><img src="img/cert-fi.jpg" alt=""></div>
+        <div class="cap"><b>FITM Certified Personal Trainer</b><span>Certified Fitness Practitioner Module 1 – Fitness Instructor · FITM Borneo · Mar 2023</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 4 : TRAINING EXPERIENCE ============ -->
+<section class="page">
+  <aside class="band"><div class="vert">Trainer Portfolio 2026</div><div class="num">04<small>CLIENTS</small></div></aside>
+  <div class="main">
+    <header class="head small">
+      <div><h1>Defterios <span>Mondaley</span></h1><div class="sub">HRD Corp Accredited Trainer · Trainer ID 39942</div></div>
+      <div class="badges"><div class="badge solid">Training Experience</div></div>
+    </header>
+    <div class="p4">
+      <div>
+        <h2>Previous Clients</h2>
+        <div class="year">2026<small>Programmes delivered for</small></div>
+        <div class="groups" style="counter-reset:c">
+          <div class="group"><h3>Government &amp; Public Sector</h3>
+            <ol class="clients">
+              <li>Jabatan Mufti Sarawak</li>
+              <li>Majlis Daerah Lundu</li>
+              <li>Persatuan Guru-Guru Besar Daerah Bau</li>
+            </ol></div>
+          <div class="group"><h3>Education</h3>
+            <ol class="clients">
+              <li>ADTEC JTM Kota Samarahan</li>
+              <li>i-CATS University College</li>
+              <li>FAME International College</li>
+              <li>Yayasan Sarawak International School (Kuching)</li>
+              <li>Sekolah Rendah Empila, Samarahan</li>
+            </ol></div>
+          <div class="group"><h3>Corporate</h3>
+            <ol class="clients">
+              <li>Sarawak Energy Sdn. Bhd.</li>
+            </ol></div>
+        </div>
+      </div>
+
+      <div class="progs">
+        <h2>Specialist Programmes</h2>
+        <div class="prog"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 14.5c.6-.3 1.3-.5 2-.5 2.5 0 4 1.8 4 4.5"/></svg></div>
+          <div><h4>Teambuilding</h4><p>Land and water-based group challenges that build trust, communication, problem-solving and collaboration, closed with a facilitated debrief linking each activity to the workplace.</p></div></div>
+        <div class="prog"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg></div>
+          <div><h4>Health &amp; Fitness Workshop</h4><p>Practical, science-based sessions on exercise, movement, strength &amp; conditioning and healthy lifestyle habits, adapted safely for every age and fitness level.</p></div></div>
+        <div class="prog"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg></div>
+          <div><h4>Leadership Camp</h4><p>Residential and day camps for students, educators and staff that develop initiative, decision-making and team leadership through guided outdoor and indoor challenges.</p></div></div>
+        <div class="approach">
+          <h4>Training Approach</h4>
+          <div class="steps">
+            <div><b>1 · Brief</b>Clear objectives and safety briefing</div>
+            <div><b>2 · Engage</b>Hands-on activities, inclusive for all</div>
+            <div><b>3 · Reflect</b>Guided debrief and discussion</div>
+            <div><b>4 · Apply</b>Link lessons back to work and school</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 5 : GALLERY TEAMBUILDING ============ -->
+<section class="page">
+  <aside class="band"><div class="vert">Trainer Portfolio 2026</div><div class="num">05<small>GALLERY</small></div></aside>
+  <div class="main">
+    <header class="head small">
+      <div><h1>Defterios <span>Mondaley</span></h1><div class="sub">HRD Corp Accredited Trainer · Trainer ID 39942</div></div>
+      <div class="badges"><div class="badge solid">Programme Gallery</div></div>
+    </header>
+    <div class="lead"><h2 style="margin:0">Teambuilding in Action</h2><p>Water and land-based challenges at Putra Sentosa Retreat Camp</p></div>
+    <div class="gallery g1">
+      <figure class="ph a"><img src="img/g04-pool-relay.jpg" alt=""><figcaption>Facilitating a water relay challenge<small>Water-based teambuilding</small></figcaption></figure>
+      <figure class="ph"><img src="img/g01-pool-group.jpg" alt=""><figcaption>Team celebration after the pool challenge</figcaption></figure>
+      <figure class="ph"><img src="img/g05-pool-brief.jpg" alt="" style="object-position:center 60%"><figcaption>Poolside coaching and supervision</figcaption></figure>
+      <figure class="ph"><img src="img/g03-blindfold-balls.jpg" alt="" style="object-position:center 70%"><figcaption>Blindfold trust &amp; communication game</figcaption></figure>
+      <figure class="ph"><img src="img/g13-giant-ball.jpg" alt=""><figcaption>Giant ball volley<small>Nov 2026</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 6 : GALLERY CAMPS ============ -->
+<section class="page">
+  <aside class="band"><div class="vert">Trainer Portfolio 2026</div><div class="num">06<small>GALLERY</small></div></aside>
+  <div class="main">
+    <header class="head small">
+      <div><h1>Defterios <span>Mondaley</span></h1><div class="sub">HRD Corp Accredited Trainer · Trainer ID 39942</div></div>
+      <div class="badges"><div class="badge solid">Programme Gallery</div></div>
+    </header>
+    <div class="lead"><h2 style="margin:0">Camps &amp; Corporate Programmes</h2><p>Leadership camps for schools and teambuilding days for organisations</p></div>
+    <div class="gallery g3">
+      <figure class="ph a"><img src="img/g06-safety-briefing.jpg" alt=""><figcaption>Kem Putra safety briefing for student leaders<small>Leadership camp · Aug 2026</small></figcaption></figure>
+      <figure class="ph"><img src="img/g08-sk-empila.jpg" alt=""><figcaption>SK Kampung Empila<small>Student camp · Oct 2026</small></figcaption></figure>
+      <figure class="ph"><img src="img/g07-blindfold-line.jpg" alt=""><figcaption>Corporate Team Building 2026<small>Blindfold line challenge</small></figcaption></figure>
+      <figure class="ph"><img src="img/g10-outdoor-brief.jpg" alt=""><figcaption>Activity briefing</figcaption></figure>
+      <figure class="ph"><img src="img/g12-group-photo.jpg" alt=""><figcaption>Group photo<small>Nov 2026</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 7 : GALLERY WORKSHOPS ============ -->
+<section class="page">
+  <aside class="band"><div class="vert">Trainer Portfolio 2026</div><div class="num">07<small>GALLERY</small></div></aside>
+  <div class="main">
+    <header class="head small">
+      <div><h1>Defterios <span>Mondaley</span></h1><div class="sub">HRD Corp Accredited Trainer · Trainer ID 39942</div></div>
+      <div class="badges"><div class="badge solid">Programme Gallery</div></div>
+    </header>
+    <div class="lead"><h2 style="margin:0">Activities &amp; Fitness Sessions</h2><p>Warm-ups, movement sessions and active learning games</p></div>
+    <div class="gallery g2">
+      <figure class="ph a"><img src="img/g02-hall-warmup.jpg" alt=""><figcaption>Group warm-up and movement session<small>Health &amp; fitness</small></figcaption></figure>
+      <figure class="ph"><img src="img/g11-mats.jpg" alt=""><figcaption>Mat challenge game</figcaption></figure>
+      <figure class="ph"><img src="img/g09-cones.jpg" alt=""><figcaption>Catch &amp; relay station<small>Team Building 2026</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
