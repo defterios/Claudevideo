@@ -20,6 +20,7 @@ import {OppoTT, OPPO_DUR} from './op/Oppo';
 import {OppoCover} from './op/Cover';
 import {GtaChoice, GTA_DUR} from './g6/Gta';
 import {BibleLong, BibleTall, BIBLE1_DUR} from './b1/Bible';
+import {PassionLong, PassionTall, PASSION_DUR} from './b2/Passion';
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -63,6 +64,9 @@ export const RemotionRoot: React.FC = () => (
     {/* Bible series Ep1: The Wilderness (Bidayuh, creator voice) */}
     <Composition id="BibleLong" component={BibleLong} durationInFrames={Math.ceil(BIBLE1_DUR * FPS)} fps={FPS} width={1920} height={1080} defaultProps={{music: 0.36}} />
     <Composition id="BibleTall" component={BibleTall} durationInFrames={Math.ceil(BIBLE1_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.36}} />
+    {/* Bible series Ep2: The Cross (multi-voice dialog) */}
+    <Composition id="PassionTall" component={PassionTall} durationInFrames={Math.ceil(PASSION_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.3}} />
+    <Composition id="PassionLong" component={PassionLong} durationInFrames={Math.ceil(PASSION_DUR * FPS)} fps={FPS} width={1920} height={1080} defaultProps={{music: 0.3}} />
     <Composition id="MuayStyle" component={MuayStyle} durationInFrames={3} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="Test3D" component={Test3D} durationInFrames={30} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="RigTest" component={RigTest} durationInFrames={30} fps={FPS} width={1920} height={1080} />

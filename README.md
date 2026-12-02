@@ -59,3 +59,20 @@ Single selfie take → pauses cut, studio voice, eye-anchored punch-ins (MediaPi
 cream cut-aways (terminal, training log, stair chart, STOP cards, workout.log, last-week vs this-week), squared
 Chakra Petch numbers/captions with rust keyword boxes, Sonniss SFX (plate clank, typing, ticks, thuds, paper).
 Build: `PLAN=plan_v5 OUT=src/v5/data.json MEDIA=public/v5 python3 scripts/build_v2.py <transcripts dir>`.
+
+---
+# Bible series Ep2 — The Cross (the Passion)
+Compositions `PassionTall` (TikTok 9:16) and `PassionLong` (YouTube 16:9), `src/b2/`. Same 3D world and characters as Ep1.
+Ten scenes: Gethsemane → arrest (Judas' kiss) → Pilate / "Crucify him!" → flogging → crown of thorns → carrying the cross (Simon)
+→ Golgotha ("Father, forgive them", the thief, paradise) → darkness, "It is finished", earthquake, temple curtain → Isaiah 53:5 / centurion → title.
+Dialogue is spoken by separate voices (narrator, Jesus, Judas, Pilate, crowd, soldier, criminal, centurion). The script and the voice for each part are in `scripts/bible/ep2.py`.
+The violence is stylised (whip swings shown as red flashes, a few lash marks, no gore).
+
+1. Voice: `python3 scripts/bible/build_ep2.py <kokoro dir> public/b2 src/b2/data.json`.
+   The Kokoro-82M ONNX files are `kokoro-v1.0.onnx` → `model.onnx` and `voices-v1.0.bin` → `voices.bin`, from the kokoro-onnx GitHub releases.
+   The crowd is 7 voices layered. Jesus on the cross is weaker and further away, with more reverb on "It is finished".
+2. Preview stills: `node scripts/bible/stills.mjs PassionTall <dir> 12 34.5 70 …` (seconds).
+3. `npx remotion render PassionTall out/passion_tall_raw.mp4 --gl=swangle` then `scripts/master.sh out/passion_tall_raw.mp4 out/passion_tall.mp4`.
+   (Headless WebGL in the cloud container needs `--gl=swangle`.)
+
+Music: "Ancient Rite" by Kevin MacLeod (incompetech.com), CC BY 4.0. **Credit it in the post caption.** SFX: Sonniss GDC bundle.

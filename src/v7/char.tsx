@@ -2,7 +2,7 @@ import React, {useMemo} from 'react';
 import * as THREE from 'three';
 
 /** Cute big-head 3D character (reference style). Units: ~1 = 1 m. Feet at y=0. */
-export type Look = {skin: string; shirt: string; shorts: string; hair?: string; headband?: string; beard?: boolean; cap?: string; robe?: string; sash?: string; longHair?: boolean; glow?: number};
+export type Look = {skin: string; shirt: string; shorts: string; hair?: string; headband?: string; beard?: boolean; cap?: string; robe?: string; sash?: string; longHair?: boolean; glow?: number; crown?: boolean; marks?: number; helmet?: string};
 export type Expr = 'happy' | 'neutral' | 'scared' | 'tired' | 'shock' | 'determined' | 'pain' | 'yell';
 export type Limbs = {armL: number; armR: number; elbowL?: number; elbowR?: number; legL?: number; legR?: number; lean?: number; headTilt?: number; headTurn?: number; bob?: number; armOutL?: number; armOutR?: number};
 
@@ -71,6 +71,12 @@ export const Character: React.FC<{look: Look; expr?: Expr; limbs: Limbs; t: numb
           <capsuleGeometry args={[0.24, 0.32, 8, 20]} />
           <meshStandardMaterial color={look.robe ?? look.shirt} roughness={0.8} emissive={look.robe ?? '#000'} emissiveIntensity={look.glow ?? 0} />
         </mesh>
+        {look.marks ? Array.from({length: Math.round(look.marks * 9)}).map((_, i) => (
+          <mesh key={i} position={[0, 0.82 + (i % 5) * 0.08, 0]} rotation={[Math.PI / 2 + (i % 2 ? 0.45 : -0.4), 0, (i * 2.3) % (Math.PI * 2)]}>
+            <torusGeometry args={[0.247, 0.013, 6, 20, Math.PI * 0.55]} />
+            <meshStandardMaterial color="#7d1414" roughness={0.5} />
+          </mesh>
+        )) : null}
         {/* arms */}
         <group position={[-0.3, 1.18, 0]}>
           <Limb len={0.56} r={0.065} mat={mats.skin} rot={limbs.armL} rotZ={limbs.armOutL ?? -0.15} elbow={limbs.elbowL ?? 0} hand={handMat} handR={handR} />
@@ -105,6 +111,21 @@ export const Character: React.FC<{look: Look; expr?: Expr; limbs: Limbs; t: numb
             <group position={[0, 0.2, 0]}>
               <mesh material={mats.cap}><sphereGeometry args={[0.43, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.45]} /></mesh>
               <mesh position={[0, 0.02, 0.38]} rotation={[0.25, 0, 0]} material={mats.cap}><boxGeometry args={[0.4, 0.03, 0.25]} /></mesh>
+            </group>
+          ) : null}
+          {look.helmet ? (
+            <group position={[0, 0.12, 0]}>
+              <mesh><sphereGeometry args={[0.45, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.5]} /><meshStandardMaterial color={look.helmet} metalness={0.6} roughness={0.35} /></mesh>
+              <mesh position={[0, 0.48, 0]} scale={[0.18, 0.35, 1.05]}><sphereGeometry args={[0.42, 20, 12, 0, Math.PI * 2, 0, Math.PI * 0.5]} /><meshStandardMaterial color="#b0201c" roughness={0.9} /></mesh>
+              {[-1, 1].map((s) => <mesh key={s} position={[s * 0.38, -0.18, 0.12]} scale={[0.05, 0.3, 0.2]}><sphereGeometry args={[1, 12, 8]} /><meshStandardMaterial color={look.helmet} metalness={0.6} roughness={0.35} /></mesh>)}
+            </group>
+          ) : null}
+          {look.crown ? (
+            <group position={[0, 0.2, -0.02]} rotation={[-0.12, 0, 0]}>
+              {[0, 1].map((k) => <mesh key={k} rotation={[Math.PI / 2, 0, k * 0.9]}><torusGeometry args={[0.43, 0.028, 6, 36]} /><meshStandardMaterial color="#5a4128" roughness={1} /></mesh>)}
+              {Array.from({length: 22}).map((_, i) => { const a = (i / 22) * Math.PI * 2; return (
+                <mesh key={i} position={[Math.cos(a) * 0.44, (i % 3) * 0.02 - 0.02, Math.sin(a) * 0.44]} rotation={[Math.sin(a) * 1.2, 0, -Math.cos(a) * 1.2 + (i % 2 ? 0.5 : -0.5)]}><coneGeometry args={[0.012, 0.11, 5]} /><meshStandardMaterial color="#3e2c1a" roughness={1} /></mesh>); })}
+              {[-0.2, 0.05, 0.24].map((x, i) => <mesh key={i} position={[x, -0.1 - i * 0.05, 0.38]} scale={[0.6, 1.6, 0.4]}><sphereGeometry args={[0.025, 8, 8]} /><meshStandardMaterial color="#7d1010" roughness={0.4} /></mesh>)}
             </group>
           ) : null}
           {/* eyes */}
