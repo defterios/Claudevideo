@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, Easing, Loop, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
 import data from './data.json';
 import introWords from './intro_words.json';
+import SUBS from './subs.json';
 
 if (typeof document !== 'undefined') {
   const h = delayRender('sq fonts');
@@ -166,28 +167,33 @@ const Split: React.FC<{L: Pan; R: Pan; lText: string; rText: string; lOk?: boole
   );
 };
 
-/* ── word-by-word subtitles ── */
-type SubPage = {s: number; e: number; words: {w: string; s: number}[]};
-const introPages = (): SubPage[] => {
-  const W = introWords as {w: string; s: number; e: number}[];
-  const groups = [[0, 6], [6, 14], [14, 17], [17, 19]];
-  return groups.map(([a, b], i) => ({s: W[a].s, e: i + 1 < groups.length ? W[groups[i + 1][0]].s : INTRO, words: W.slice(a, b).map((x) => ({w: x.w, s: x.s}))}));
+/* ── film-style bilingual subtitles: English on top, Bahasa Melayu below ── */
+type Cue = {s: number; e: number; en: string; ms: string};
+const buildCues = (words: {w: string; s: number; e: number}[], spec: (string | number)[][], off: number, endCap: number): Cue[] => {
+  const out: Cue[] = [];
+  let i = 0;
+  for (const [n, ms] of spec as [number, string][]) {
+    const ws = words.slice(i, i + n); i += n;
+    if (!ws.length) continue;
+    out.push({s: ws[0].s + off - 0.05, e: ws[ws.length - 1].e + off + 0.6, en: ws.map((x) => x.w).join(' '), ms});
+  }
+  out.forEach((c, k) => { c.e = Math.min(c.e, out[k + 1] ? out[k + 1].s : endCap); });
+  return out;
 };
-const PAGES: SubPage[] = [...introPages(), ...D.pages.map((p) => ({s: p.s + INTRO, e: p.e + INTRO, words: p.words.map((w) => ({w: w.w, s: w.s + INTRO}))}))];
-const KEY = /^(stronger|safer|squat|60|setup|mid-chest|traps|neck|squeeze|blades|2-3|steps|breath|belly|core|punch|hold|exhale|hips|knees|chest|toes|mid-foot|drive|stance|quads|glutes|wider|inner|thighs|mistakes|cave|heels|forward|planted|tracking|locked)$/i;
+const CUES: Cue[] = [
+  ...buildCues(introWords as {w: string; s: number; e: number}[], SUBS.intro, 0, INTRO),
+  ...buildCues(D.words, SUBS.vo, INTRO, INTRO + D.voiceDur + 0.3),
+];
+const subStyle: React.CSSProperties = {fontFamily: FONT, color: '#fff', textAlign: 'center', lineHeight: 1.25, WebkitTextStroke: '5px rgba(0,0,0,0.9)', paintOrder: 'stroke fill', textShadow: '0 2px 6px rgba(0,0,0,0.9), 0 0 2px #000'};
 const Subtitles: React.FC = () => {
   const t = useCurrentFrame() / FPS;
-  const p = PAGES.find((x) => t >= x.s - 0.05 && t < x.e);
-  if (!p) return null;
-  const pp = sp(t, p.s - 0.05, 18);
+  const c = CUES.find((x) => t >= x.s && t < x.e);
+  if (!c) return null;
+  const o = Math.min(eout(t, c.s, c.s + 0.12), 1 - eio(t, c.e - 0.1, c.e));
   return (
-    <div style={{position: 'absolute', top: 1340, left: 60, right: 140, display: 'flex', justifyContent: 'center', flexWrap: 'wrap', columnGap: 16, rowGap: 4, transform: `scale(${0.92 + 0.08 * pp})`}}>
-      {p.words.map((w, i) => {
-        const nx = p.words[i + 1]?.s ?? p.e;
-        const active = t >= w.s - 0.03 && t < nx;
-        const key = KEY.test(w.w.replace(/[.,?!]/g, ''));
-        return <span key={i} style={{...DRUK, fontSize: 54, textTransform: 'uppercase', color: active ? LIME : key ? '#fff' : 'rgba(255,255,255,0.92)', opacity: t >= w.s - 0.03 ? 1 : 0.5, WebkitTextStroke: '9px rgba(0,0,0,0.85)', paintOrder: 'stroke fill', textShadow: '0 6px 18px rgba(0,0,0,0.5)', transform: active ? 'translateY(-5px) scale(1.06)' : undefined, display: 'inline-block'}}>{w.w}</span>;
-      })}
+    <div style={{position: 'absolute', top: 1405, left: 70, right: 150, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, opacity: o}}>
+      <div style={{...subStyle, fontSize: 44, fontWeight: 600}}>{c.en}</div>
+      <div style={{...subStyle, fontSize: 38, fontWeight: 500}}>{c.ms}</div>
     </div>
   );
 };
@@ -208,7 +214,7 @@ export const Squat: React.FC<{music: number}> = ({music}) => {
     standard: at('standard') - 0.3, now: at('now') - 0.1, cave: at('letting') - 0.15, heels: at('letting', 1) - 0.15, dropping: at('dropping') - 0.15, recap: at('keep', 2) - 0.1, end: INTRO + D.voiceDur,
   };
   const shake = Math.max(0, 1 - Math.abs(t - at('punch') - 0.05) * 6) * Math.sin(t * 90) * 14;
-  const duck = (() => { let v = 0; for (const p of PAGES) if (t >= p.s - 0.4 && t <= p.e + 0.4) v = 1; return v; })();
+  const duck = (() => { let v = 0; for (const p of CUES) if (t >= p.s - 0.4 && t <= p.e + 0.4) v = 1; return v; })();
   return (
     <AbsoluteFill style={{background: '#000', transform: `translateX(${shake}px)`}}>
       {/* INTRO */}
