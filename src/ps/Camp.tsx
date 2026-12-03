@@ -196,7 +196,7 @@ const EndCard: React.FC = () => {
         Team building · Leadership camps<br />School & corporate retreats
       </div>
       <div style={{position: 'absolute', top: 920, left: 0, right: 0, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 70}}>
-        {['hrdcorp', 'putra'].map((f, i) => <Img key={f} src={staticFile(`ps/img/${f}.png`)} style={{height: 210, transform: `scale(${sp(lt, 2.4 + i * 0.25, 11)})`}} />)}
+        {['hrdcorp'].map((f, i) => <Img key={f} src={staticFile(`ps/img/${f}.png`)} style={{height: 210, transform: `scale(${sp(lt, 2.4 + i * 0.25, 11)})`}} />)}
       </div>
       <div style={{position: 'absolute', top: 1140, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
         <div style={{...HEAD, fontSize: 44, color: '#fff', padding: '22px 44px', borderRadius: 60, background: `linear-gradient(90deg, ${GREEN}, #0e7f63)`, boxShadow: '0 16px 40px rgba(18,160,90,0.4)', transform: `scale(${sp(lt, 3.1, 10) * (1 + 0.03 * Math.sin(lt * 6))})`}}>BOOK YOUR CAMP NOW</div>
@@ -230,7 +230,7 @@ export const CampPromo: React.FC<{music: number}> = ({music}) => {
     {t: B(PH0) - 1.6, s: 'riser', v: 0.25},
     ...PHOTOS.map((_, i) => ({t: B(PH0 + i * PH_LEN), s: 'shutter', v: 0.4})),
     {t: B(END0) - 0.1, s: 'whoosh_slide', v: 0.35},
-    {t: B(END0) + 2.4, s: 'ping', v: 0.3}, {t: B(END0) + 2.65, s: 'ping', v: 0.28},
+    {t: B(END0) + 2.4, s: 'ping', v: 0.3},
     {t: B(END0) + 3.1, s: 'snap_glassy', v: 0.3},
     ...[0, 1, 2, 3].map((i) => ({t: B(END0) + 3.5 + i * 0.18, s: 'click', v: 0.22})),
   ];
