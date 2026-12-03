@@ -388,4 +388,4 @@ const Title: React.FC<PB> = ({t, ln, wide}) => (
 );
 
 export const BIBLE_SCENES: Record<string, React.FC<PB>> = {carpenter: Carpenter, river: River, desert: Desert, whisper: Whisper, bread: Bread, jump: Jump, bow: Bow, angels: Angels, kingdom: Kingdom, title: Title};
-export {Sky, Lights, Ground, Dune, Rock, Sun, Glow, Beam, Cloud, Kicker, JESUS, VILL, walk, std, STAND};
+export {Sky, Lights, Ground, Dune, Rock, Sun, Glow, Beam, Cloud, Kicker, JESUS, VILL, walk, std, STAND, Dove, Tempter};

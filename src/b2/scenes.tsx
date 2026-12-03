@@ -438,3 +438,5 @@ const Title: React.FC<PB> = ({t, ln, wide}) => (
 );
 
 export const PASSION_SCENES: Record<string, React.FC<PB>> = {garden: Garden, arrest: Arrest, trial: Trial, scourge: Scourge, thorns: Thorns, road: Road, cross: CrossSc, dark: Dark, why: Why, title: Title};
+
+export {Cross, Hill, Torch, Olive};

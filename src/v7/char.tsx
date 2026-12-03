@@ -2,7 +2,7 @@ import React, {useMemo} from 'react';
 import * as THREE from 'three';
 
 /** Cute big-head 3D character (reference style). Units: ~1 = 1 m. Feet at y=0. */
-export type Look = {skin: string; shirt: string; shorts: string; hair?: string; headband?: string; beard?: boolean; cap?: string; robe?: string; sash?: string; longHair?: boolean; glow?: number; crown?: boolean; marks?: number; helmet?: string};
+export type Look = {skin: string; shirt: string; shorts: string; hair?: string; headband?: string; beard?: boolean; cap?: string; robe?: string; sash?: string; longHair?: boolean; glow?: number; crown?: boolean; marks?: number; helmet?: string; veil?: string};
 export type Expr = 'happy' | 'neutral' | 'scared' | 'tired' | 'shock' | 'determined' | 'pain' | 'yell';
 export type Limbs = {armL: number; armR: number; elbowL?: number; elbowR?: number; legL?: number; legR?: number; lean?: number; headTilt?: number; headTurn?: number; bob?: number; armOutL?: number; armOutR?: number};
 
@@ -112,6 +112,12 @@ export const Character: React.FC<{look: Look; expr?: Expr; limbs: Limbs; t: numb
               <mesh material={mats.cap}><sphereGeometry args={[0.43, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.45]} /></mesh>
               <mesh position={[0, 0.02, 0.38]} rotation={[0.25, 0, 0]} material={mats.cap}><boxGeometry args={[0.4, 0.03, 0.25]} /></mesh>
             </group>
+          ) : null}
+          {look.veil ? (
+            <mesh position={[0, 0.0, -0.03]} scale={[1.14, 1.2, 1.12]}>
+              <sphereGeometry args={[0.43, 32, 24, Math.PI * 0.8, Math.PI * 1.4, 0, Math.PI * 0.86]} />
+              <meshStandardMaterial color={look.veil} roughness={0.9} side={2} />
+            </mesh>
           ) : null}
           {look.helmet ? (
             <group position={[0, 0.12, 0]}>
