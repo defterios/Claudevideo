@@ -28,10 +28,10 @@ const SHOTS: Shot[] = [
   {a: 0, b: 12, layout: 'full', c: [{k: 'c1ea9b25', src: 3}]},
   {a: 12, b: 20, layout: 'stack', c: [{k: '1d70c6dd', src: 0.2}, {k: 'bbebbe2c', src: 0}], title: true},
   sh(0, 'stack', [['3a3cf674', 6], ['ba52eed6', 3]], 'TEAMWORK', 'OUTDOOR CHALLENGES'),
-  sh(1, 'full', [['ccee6c36', 4]], 'COURAGE'),
-  sh(2, 'side', [['c1ea9b25', 14], ['867ec0d7', 12]], 'STRATEGY'),
+  sh(1, 'full', [['eb94ee74', 0.3]], 'COURAGE'),
+  sh(2, 'full', [['867ec0d7', 12]], 'STRATEGY'),
   sh(3, 'stack', [['750b4c0f', 6], ['3b8905d5', 1]], 'STRENGTH'),
-  sh(4, 'stack', [['4197d85b', 0.5], ['db08368c', 2]], 'ENERGY'),
+  sh(4, 'stack', [['b9d4469f', 0.5], ['db08368c', 2]], 'SUPPORT'),
   sh(5, 'side', [['dbd5cce4', 12], ['13c01eb5', 3]], 'FOCUS'),
   sh(6, 'stack', [['62cefff2', 0.2], ['62cefff2', 6.5]], 'TRUST', 'WATER GAMES'),
   sh(7, 'stack', [['32655631', 22], ['c78f206f', 6]], 'FUN', 'TRADITIONAL GAMES'),
@@ -41,7 +41,7 @@ const SHOTS: Shot[] = [
   sh(11, 'side', [['0d7f081f', 4], ['4f0f80a5', 1]], 'COMMUNICATION', 'INDOOR ACTIVITIES', 1.1),
   sh(12, 'stack', [['cbb11463', 0.3], ['b8876bdd', 0.5]], 'CREATIVITY'),
   sh(13, 'stack', [['196a14ef', 1], ['4da8952c', 4]], 'TOGETHER', 'DINNER & EVENTS'),
-  sh(14, 'full', [['0786f58c', 10]], 'SPIRIT', undefined, 1.35),
+  sh(14, 'side', [['494eddbb', 2], ['0786f58c', 10]], 'SPIRIT', 'NIGHT ACTIVITIES', 1.25),
 ];
 const PHOTOS: [string, string][] = [
   ['g1', 'SARAWAK VOLUNTEERS'], ['g2', 'ADTEC JTM KOTA SAMARAHAN'], ['g3', 'SK EMPILA'], ['g4', 'SMK LINGGA'], ['g5', 'YSIS KUCHING'],
