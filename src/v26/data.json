@@ -1,0 +1,3547 @@
+{
+ "duration": 104.16,
+ "scenes": [
+  {
+   "id": "spices",
+   "start": 0.0,
+   "segs": [
+    0.5
+   ],
+   "w": {
+    "when": 0.49,
+    "the": 0.58,
+    "sabbath": 0.72,
+    "was": 1.0,
+    "over": 1.3,
+    "mary": 2.2,
+    "magdalene": 2.42,
+    "mary2": 3.68,
+    "the2": 4.0,
+    "mother": 4.2,
+    "of": 4.36,
+    "james": 4.56,
+    "and": 5.54,
+    "salome": 5.66,
+    "bought": 6.08,
+    "spices": 6.34,
+    "to": 6.84,
+    "anoint": 7.24,
+    "the3": 7.6,
+    "body": 7.84,
+    "of2": 8.1,
+    "jesus": 8.32
+   },
+   "end": 9.134,
+   "ws": [
+    [
+     "when",
+     0.49
+    ],
+    [
+     "the",
+     0.58
+    ],
+    [
+     "sabbath",
+     0.72
+    ],
+    [
+     "was",
+     1.0
+    ],
+    [
+     "over",
+     1.3
+    ],
+    [
+     "mary",
+     2.2
+    ],
+    [
+     "magdalene",
+     2.42
+    ],
+    [
+     "mary",
+     3.68
+    ],
+    [
+     "the",
+     4.0
+    ],
+    [
+     "mother",
+     4.2
+    ],
+    [
+     "of",
+     4.36
+    ],
+    [
+     "james",
+     4.56
+    ],
+    [
+     "and",
+     5.54
+    ],
+    [
+     "salome",
+     5.66
+    ],
+    [
+     "bought",
+     6.08
+    ],
+    [
+     "spices",
+     6.34
+    ],
+    [
+     "to",
+     6.84
+    ],
+    [
+     "anoint",
+     7.24
+    ],
+    [
+     "the",
+     7.6
+    ],
+    [
+     "body",
+     7.84
+    ],
+    [
+     "of",
+     8.1
+    ],
+    [
+     "jesus",
+     8.32
+    ]
+   ]
+  },
+  {
+   "id": "sunrise",
+   "start": 9.134,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "very": 0.27,
+    "early": 0.526,
+    "on": 1.006,
+    "the": 1.306,
+    "first": 1.446,
+    "day": 1.726,
+    "of": 2.026,
+    "the2": 2.146,
+    "week": 2.246,
+    "just": 3.026,
+    "after": 3.246,
+    "sunrise": 3.606,
+    "they": 4.726,
+    "went": 4.866,
+    "to": 5.066,
+    "the3": 5.266,
+    "tomb": 5.386
+   },
+   "end": 15.191,
+   "ws": [
+    [
+     "very",
+     0.27
+    ],
+    [
+     "early",
+     0.526
+    ],
+    [
+     "on",
+     1.006
+    ],
+    [
+     "the",
+     1.306
+    ],
+    [
+     "first",
+     1.446
+    ],
+    [
+     "day",
+     1.726
+    ],
+    [
+     "of",
+     2.026
+    ],
+    [
+     "the",
+     2.146
+    ],
+    [
+     "week",
+     2.246
+    ],
+    [
+     "just",
+     3.026
+    ],
+    [
+     "after",
+     3.246
+    ],
+    [
+     "sunrise",
+     3.606
+    ],
+    [
+     "they",
+     4.726
+    ],
+    [
+     "went",
+     4.866
+    ],
+    [
+     "to",
+     5.066
+    ],
+    [
+     "the",
+     5.266
+    ],
+    [
+     "tomb",
+     5.386
+    ]
+   ]
+  },
+  {
+   "id": "who",
+   "start": 15.191,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "who": 0.27,
+    "will": 0.409,
+    "roll": 0.569,
+    "the": 0.849,
+    "stone": 1.149,
+    "away": 1.449,
+    "from": 1.909,
+    "the2": 2.729,
+    "entrance": 2.869,
+    "of": 3.229,
+    "the3": 3.509,
+    "tomb": 3.629
+   },
+   "end": 19.596,
+   "ws": [
+    [
+     "who",
+     0.27
+    ],
+    [
+     "will",
+     0.409
+    ],
+    [
+     "roll",
+     0.569
+    ],
+    [
+     "the",
+     0.849
+    ],
+    [
+     "stone",
+     1.149
+    ],
+    [
+     "away",
+     1.449
+    ],
+    [
+     "from",
+     1.909
+    ],
+    [
+     "the",
+     2.729
+    ],
+    [
+     "entrance",
+     2.869
+    ],
+    [
+     "of",
+     3.229
+    ],
+    [
+     "the",
+     3.509
+    ],
+    [
+     "tomb",
+     3.629
+    ]
+   ]
+  },
+  {
+   "id": "rolled",
+   "start": 19.596,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "but": 0.27,
+    "when": 0.384,
+    "they": 0.524,
+    "looked": 0.704,
+    "up": 0.924,
+    "they2": 1.644,
+    "saw": 1.764,
+    "that": 2.084,
+    "the": 2.304,
+    "stone": 2.464,
+    "which": 3.244,
+    "was": 3.464,
+    "very": 3.684,
+    "large": 3.964,
+    "had": 4.944,
+    "been": 5.124,
+    "rolled": 5.344,
+    "away": 5.644
+   },
+   "end": 26.797,
+   "ws": [
+    [
+     "but",
+     0.27
+    ],
+    [
+     "when",
+     0.384
+    ],
+    [
+     "they",
+     0.524
+    ],
+    [
+     "looked",
+     0.704
+    ],
+    [
+     "up",
+     0.924
+    ],
+    [
+     "they",
+     1.644
+    ],
+    [
+     "saw",
+     1.764
+    ],
+    [
+     "that",
+     2.084
+    ],
+    [
+     "the",
+     2.304
+    ],
+    [
+     "stone",
+     2.464
+    ],
+    [
+     "which",
+     3.244
+    ],
+    [
+     "was",
+     3.464
+    ],
+    [
+     "very",
+     3.684
+    ],
+    [
+     "large",
+     3.964
+    ],
+    [
+     "had",
+     4.944
+    ],
+    [
+     "been",
+     5.124
+    ],
+    [
+     "rolled",
+     5.344
+    ],
+    [
+     "away",
+     5.644
+    ]
+   ]
+  },
+  {
+   "id": "white",
+   "start": 26.797,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "entering": 0.27,
+    "the": 0.643,
+    "tomb": 0.783,
+    "they": 1.583,
+    "saw": 1.683,
+    "a": 1.943,
+    "young": 2.143,
+    "man": 2.343,
+    "dressed": 2.643,
+    "in": 2.963,
+    "a2": 3.323,
+    "white": 3.443,
+    "robe": 3.703,
+    "sitting": 4.483,
+    "on": 4.743,
+    "the2": 5.003,
+    "right": 5.103,
+    "side": 5.323,
+    "and": 6.363,
+    "they2": 6.603,
+    "were": 6.723,
+    "alarmed": 6.903
+   },
+   "end": 34.592,
+   "ws": [
+    [
+     "entering",
+     0.27
+    ],
+    [
+     "the",
+     0.643
+    ],
+    [
+     "tomb",
+     0.783
+    ],
+    [
+     "they",
+     1.583
+    ],
+    [
+     "saw",
+     1.683
+    ],
+    [
+     "a",
+     1.943
+    ],
+    [
+     "young",
+     2.143
+    ],
+    [
+     "man",
+     2.343
+    ],
+    [
+     "dressed",
+     2.643
+    ],
+    [
+     "in",
+     2.963
+    ],
+    [
+     "a",
+     3.323
+    ],
+    [
+     "white",
+     3.443
+    ],
+    [
+     "robe",
+     3.703
+    ],
+    [
+     "sitting",
+     4.483
+    ],
+    [
+     "on",
+     4.743
+    ],
+    [
+     "the",
+     5.003
+    ],
+    [
+     "right",
+     5.103
+    ],
+    [
+     "side",
+     5.323
+    ],
+    [
+     "and",
+     6.363
+    ],
+    [
+     "they",
+     6.603
+    ],
+    [
+     "were",
+     6.723
+    ],
+    [
+     "alarmed",
+     6.903
+    ]
+   ]
+  },
+  {
+   "id": "risen",
+   "start": 34.592,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "do": 0.288,
+    "not": 0.348,
+    "be": 0.528,
+    "alarmed": 0.708,
+    "you": 1.488,
+    "are": 1.568,
+    "looking": 1.648,
+    "for": 1.868,
+    "jesus": 2.088,
+    "of": 2.428,
+    "nazareth": 2.688,
+    "who": 3.168,
+    "was": 3.408,
+    "crucified": 3.548,
+    "he": 4.648,
+    "has": 4.788,
+    "risen": 4.908,
+    "he2": 5.488,
+    "is": 5.528,
+    "not2": 5.648,
+    "here": 5.848
+   },
+   "end": 41.533,
+   "ws": [
+    [
+     "do",
+     0.288
+    ],
+    [
+     "not",
+     0.348
+    ],
+    [
+     "be",
+     0.528
+    ],
+    [
+     "alarmed",
+     0.708
+    ],
+    [
+     "you",
+     1.488
+    ],
+    [
+     "are",
+     1.568
+    ],
+    [
+     "looking",
+     1.648
+    ],
+    [
+     "for",
+     1.868
+    ],
+    [
+     "jesus",
+     2.088
+    ],
+    [
+     "of",
+     2.428
+    ],
+    [
+     "nazareth",
+     2.688
+    ],
+    [
+     "who",
+     3.168
+    ],
+    [
+     "was",
+     3.408
+    ],
+    [
+     "crucified",
+     3.548
+    ],
+    [
+     "he",
+     4.648
+    ],
+    [
+     "has",
+     4.788
+    ],
+    [
+     "risen",
+     4.908
+    ],
+    [
+     "he",
+     5.488
+    ],
+    [
+     "is",
+     5.528
+    ],
+    [
+     "not",
+     5.648
+    ],
+    [
+     "here",
+     5.848
+    ]
+   ]
+  },
+  {
+   "id": "go",
+   "start": 41.533,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "see": 0.287,
+    "the": 0.487,
+    "place": 0.627,
+    "where": 0.887,
+    "they": 1.127,
+    "laid": 1.327,
+    "him": 1.567,
+    "but": 2.227,
+    "go": 2.347,
+    "tell": 2.627,
+    "his": 2.927,
+    "disciples": 3.147,
+    "and": 3.687,
+    "peter": 4.047,
+    "he": 4.767,
+    "is": 4.907,
+    "going": 5.007,
+    "ahead": 5.207,
+    "of": 5.527,
+    "you": 5.647,
+    "into": 5.747,
+    "galilee": 5.947,
+    "there": 6.687,
+    "you2": 6.787,
+    "will": 6.927,
+    "see2": 7.087,
+    "him2": 7.327
+   },
+   "end": 49.53,
+   "ws": [
+    [
+     "see",
+     0.287
+    ],
+    [
+     "the",
+     0.487
+    ],
+    [
+     "place",
+     0.627
+    ],
+    [
+     "where",
+     0.887
+    ],
+    [
+     "they",
+     1.127
+    ],
+    [
+     "laid",
+     1.327
+    ],
+    [
+     "him",
+     1.567
+    ],
+    [
+     "but",
+     2.227
+    ],
+    [
+     "go",
+     2.347
+    ],
+    [
+     "tell",
+     2.627
+    ],
+    [
+     "his",
+     2.927
+    ],
+    [
+     "disciples",
+     3.147
+    ],
+    [
+     "and",
+     3.687
+    ],
+    [
+     "peter",
+     4.047
+    ],
+    [
+     "he",
+     4.767
+    ],
+    [
+     "is",
+     4.907
+    ],
+    [
+     "going",
+     5.007
+    ],
+    [
+     "ahead",
+     5.207
+    ],
+    [
+     "of",
+     5.527
+    ],
+    [
+     "you",
+     5.647
+    ],
+    [
+     "into",
+     5.747
+    ],
+    [
+     "galilee",
+     5.947
+    ],
+    [
+     "there",
+     6.687
+    ],
+    [
+     "you",
+     6.787
+    ],
+    [
+     "will",
+     6.927
+    ],
+    [
+     "see",
+     7.087
+    ],
+    [
+     "him",
+     7.327
+    ]
+   ]
+  },
+  {
+   "id": "fled",
+   "start": 49.53,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "trembling": 0.27,
+    "and": 0.71,
+    "amazed": 1.01,
+    "the": 2.05,
+    "women": 2.09,
+    "ran": 2.37,
+    "from": 2.75,
+    "the2": 3.01,
+    "tomb": 3.17
+   },
+   "end": 53.559,
+   "ws": [
+    [
+     "trembling",
+     0.27
+    ],
+    [
+     "and",
+     0.71
+    ],
+    [
+     "amazed",
+     1.01
+    ],
+    [
+     "the",
+     2.05
+    ],
+    [
+     "women",
+     2.09
+    ],
+    [
+     "ran",
+     2.37
+    ],
+    [
+     "from",
+     2.75
+    ],
+    [
+     "the",
+     3.01
+    ],
+    [
+     "tomb",
+     3.17
+    ]
+   ]
+  },
+  {
+   "id": "mary",
+   "start": 53.559,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "jesus": 0.27,
+    "appeared": 0.601,
+    "first": 1.001,
+    "to": 1.561,
+    "mary": 1.921,
+    "magdalene": 2.221,
+    "she": 3.601,
+    "went": 3.821,
+    "and": 4.041,
+    "told": 4.601,
+    "those": 4.821,
+    "who": 5.161,
+    "were": 5.381,
+    "mourning": 5.501,
+    "and2": 5.861,
+    "weeping": 6.161,
+    "but": 6.941,
+    "they": 7.221,
+    "did": 7.381,
+    "not": 7.601,
+    "believe": 7.781,
+    "her": 8.141
+   },
+   "end": 62.335,
+   "ws": [
+    [
+     "jesus",
+     0.27
+    ],
+    [
+     "appeared",
+     0.601
+    ],
+    [
+     "first",
+     1.001
+    ],
+    [
+     "to",
+     1.561
+    ],
+    [
+     "mary",
+     1.921
+    ],
+    [
+     "magdalene",
+     2.221
+    ],
+    [
+     "she",
+     3.601
+    ],
+    [
+     "went",
+     3.821
+    ],
+    [
+     "and",
+     4.041
+    ],
+    [
+     "told",
+     4.601
+    ],
+    [
+     "those",
+     4.821
+    ],
+    [
+     "who",
+     5.161
+    ],
+    [
+     "were",
+     5.381
+    ],
+    [
+     "mourning",
+     5.501
+    ],
+    [
+     "and",
+     5.861
+    ],
+    [
+     "weeping",
+     6.161
+    ],
+    [
+     "but",
+     6.941
+    ],
+    [
+     "they",
+     7.221
+    ],
+    [
+     "did",
+     7.381
+    ],
+    [
+     "not",
+     7.601
+    ],
+    [
+     "believe",
+     7.781
+    ],
+    [
+     "her",
+     8.141
+    ]
+   ]
+  },
+  {
+   "id": "eleven",
+   "start": 62.335,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "later": 0.27,
+    "jesus": 0.605,
+    "appeared": 1.205,
+    "to": 1.805,
+    "the": 2.065,
+    "eleven": 2.185,
+    "as": 2.505,
+    "they": 3.205,
+    "were": 3.405,
+    "eating": 3.585
+   },
+   "end": 66.734,
+   "ws": [
+    [
+     "later",
+     0.27
+    ],
+    [
+     "jesus",
+     0.605
+    ],
+    [
+     "appeared",
+     1.205
+    ],
+    [
+     "to",
+     1.805
+    ],
+    [
+     "the",
+     2.065
+    ],
+    [
+     "eleven",
+     2.185
+    ],
+    [
+     "as",
+     2.505
+    ],
+    [
+     "they",
+     3.205
+    ],
+    [
+     "were",
+     3.405
+    ],
+    [
+     "eating",
+     3.585
+    ]
+   ]
+  },
+  {
+   "id": "world",
+   "start": 66.734,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "go": 0.27,
+    "into": 0.506,
+    "all": 0.706,
+    "the": 1.086,
+    "world": 1.266,
+    "and": 1.686,
+    "preach": 2.346,
+    "the2": 2.606,
+    "good": 2.866,
+    "news": 3.106,
+    "to": 3.466,
+    "all2": 3.746,
+    "creation": 4.046
+   },
+   "end": 71.843,
+   "ws": [
+    [
+     "go",
+     0.27
+    ],
+    [
+     "into",
+     0.506
+    ],
+    [
+     "all",
+     0.706
+    ],
+    [
+     "the",
+     1.086
+    ],
+    [
+     "world",
+     1.266
+    ],
+    [
+     "and",
+     1.686
+    ],
+    [
+     "preach",
+     2.346
+    ],
+    [
+     "the",
+     2.606
+    ],
+    [
+     "good",
+     2.866
+    ],
+    [
+     "news",
+     3.106
+    ],
+    [
+     "to",
+     3.466
+    ],
+    [
+     "all",
+     3.746
+    ],
+    [
+     "creation",
+     4.046
+    ]
+   ]
+  },
+  {
+   "id": "saved",
+   "start": 71.843,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "whoever": 0.27,
+    "believes": 0.477,
+    "and": 1.097,
+    "is": 1.557,
+    "baptized": 1.697,
+    "will": 2.137,
+    "be": 2.717,
+    "saved": 2.877
+   },
+   "end": 75.779,
+   "ws": [
+    [
+     "whoever",
+     0.27
+    ],
+    [
+     "believes",
+     0.477
+    ],
+    [
+     "and",
+     1.097
+    ],
+    [
+     "is",
+     1.557
+    ],
+    [
+     "baptized",
+     1.697
+    ],
+    [
+     "will",
+     2.137
+    ],
+    [
+     "be",
+     2.717
+    ],
+    [
+     "saved",
+     2.877
+    ]
+   ]
+  },
+  {
+   "id": "heaven",
+   "start": 75.779,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "then": 0.27,
+    "the": 0.461,
+    "lord": 0.821,
+    "jesus": 1.141,
+    "was": 1.641,
+    "taken": 2.041,
+    "up": 2.381,
+    "into": 2.661,
+    "heaven": 2.861,
+    "and": 3.181,
+    "he": 3.921,
+    "sat": 4.021,
+    "at": 4.341,
+    "the2": 4.941,
+    "right": 5.061,
+    "hand": 5.361,
+    "of": 5.701,
+    "god": 5.901
+   },
+   "end": 82.659,
+   "ws": [
+    [
+     "then",
+     0.27
+    ],
+    [
+     "the",
+     0.461
+    ],
+    [
+     "lord",
+     0.821
+    ],
+    [
+     "jesus",
+     1.141
+    ],
+    [
+     "was",
+     1.641
+    ],
+    [
+     "taken",
+     2.041
+    ],
+    [
+     "up",
+     2.381
+    ],
+    [
+     "into",
+     2.661
+    ],
+    [
+     "heaven",
+     2.861
+    ],
+    [
+     "and",
+     3.181
+    ],
+    [
+     "he",
+     3.921
+    ],
+    [
+     "sat",
+     4.021
+    ],
+    [
+     "at",
+     4.341
+    ],
+    [
+     "the",
+     4.941
+    ],
+    [
+     "right",
+     5.061
+    ],
+    [
+     "hand",
+     5.361
+    ],
+    [
+     "of",
+     5.701
+    ],
+    [
+     "god",
+     5.901
+    ]
+   ]
+  },
+  {
+   "id": "preached",
+   "start": 82.659,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "and": 0.27,
+    "the": 0.401,
+    "disciples": 0.501,
+    "went": 0.941,
+    "out": 1.321,
+    "and2": 1.601,
+    "preached": 1.921,
+    "everywhere": 2.241,
+    "and3": 2.801,
+    "the2": 3.541,
+    "lord": 3.681,
+    "worked": 3.941,
+    "with": 4.421,
+    "them": 4.701
+   },
+   "end": 88.137,
+   "ws": [
+    [
+     "and",
+     0.27
+    ],
+    [
+     "the",
+     0.401
+    ],
+    [
+     "disciples",
+     0.501
+    ],
+    [
+     "went",
+     0.941
+    ],
+    [
+     "out",
+     1.321
+    ],
+    [
+     "and",
+     1.601
+    ],
+    [
+     "preached",
+     1.921
+    ],
+    [
+     "everywhere",
+     2.241
+    ],
+    [
+     "and",
+     2.801
+    ],
+    [
+     "the",
+     3.541
+    ],
+    [
+     "lord",
+     3.681
+    ],
+    [
+     "worked",
+     3.941
+    ],
+    [
+     "with",
+     4.421
+    ],
+    [
+     "them",
+     4.701
+    ]
+   ]
+  },
+  {
+   "id": "story",
+   "start": 88.137,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "from": 0.27,
+    "the": 0.443,
+    "wilderness": 0.583,
+    "to": 0.943,
+    "the2": 1.363,
+    "empty": 1.483,
+    "tomb": 1.803,
+    "this": 2.703,
+    "is": 2.843,
+    "the3": 3.083,
+    "story": 3.223,
+    "of": 3.703,
+    "jesus": 3.923,
+    "the4": 5.063,
+    "son": 5.143,
+    "of2": 5.423,
+    "god": 5.583
+   },
+   "end": 94.722,
+   "ws": [
+    [
+     "from",
+     0.27
+    ],
+    [
+     "the",
+     0.443
+    ],
+    [
+     "wilderness",
+     0.583
+    ],
+    [
+     "to",
+     0.943
+    ],
+    [
+     "the",
+     1.363
+    ],
+    [
+     "empty",
+     1.483
+    ],
+    [
+     "tomb",
+     1.803
+    ],
+    [
+     "this",
+     2.703
+    ],
+    [
+     "is",
+     2.843
+    ],
+    [
+     "the",
+     3.083
+    ],
+    [
+     "story",
+     3.223
+    ],
+    [
+     "of",
+     3.703
+    ],
+    [
+     "jesus",
+     3.923
+    ],
+    [
+     "the",
+     5.063
+    ],
+    [
+     "son",
+     5.143
+    ],
+    [
+     "of",
+     5.423
+    ],
+    [
+     "god",
+     5.583
+    ]
+   ]
+  },
+  {
+   "id": "you",
+   "start": 94.722,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "and": 0.27,
+    "now": 0.438,
+    "the": 0.798,
+    "story": 1.238,
+    "continues": 1.618,
+    "with": 2.298,
+    "you": 2.658
+   },
+   "end": 98.624,
+   "ws": [
+    [
+     "and",
+     0.27
+    ],
+    [
+     "now",
+     0.438
+    ],
+    [
+     "the",
+     0.798
+    ],
+    [
+     "story",
+     1.238
+    ],
+    [
+     "continues",
+     1.618
+    ],
+    [
+     "with",
+     2.298
+    ],
+    [
+     "you",
+     2.658
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "start": 98.624,
+   "segs": [
+    0.28
+   ],
+   "w": {
+    "thank": 1.596,
+    "you": 2.156,
+    "for": 2.416,
+    "following": 2.536,
+    "god": 3.496,
+    "bless": 3.636,
+    "you2": 3.916
+   },
+   "end": 104.16,
+   "ws": [
+    [
+     "thank",
+     1.596
+    ],
+    [
+     "you",
+     2.156
+    ],
+    [
+     "for",
+     2.416
+    ],
+    [
+     "following",
+     2.536
+    ],
+    [
+     "god",
+     3.496
+    ],
+    [
+     "bless",
+     3.636
+    ],
+    [
+     "you",
+     3.916
+    ]
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.49,
+   "end": 1.3,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "When",
+     "start": 0.49,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 0.58,
+     "key": false
+    },
+    {
+     "text": "Sabbath",
+     "start": 0.72,
+     "key": false
+    },
+    {
+     "text": "was",
+     "start": 1.0,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 1.3,
+   "end": 3.68,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "over,",
+     "start": 1.3,
+     "key": false
+    },
+    {
+     "text": "Mary",
+     "start": 2.2,
+     "key": false
+    },
+    {
+     "text": "Magdalene,",
+     "start": 2.42,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 3.68,
+   "end": 4.56,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Mary",
+     "start": 3.68,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 4.0,
+     "key": false
+    },
+    {
+     "text": "mother",
+     "start": 4.2,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 4.36,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 4.56,
+   "end": 6.34,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "James,",
+     "start": 4.56,
+     "key": false
+    },
+    {
+     "text": "and",
+     "start": 5.54,
+     "key": false
+    },
+    {
+     "text": "Salome",
+     "start": 5.66,
+     "key": false
+    },
+    {
+     "text": "bought",
+     "start": 6.08,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 6.34,
+   "end": 7.84,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "spices",
+     "start": 6.34,
+     "key": true
+    },
+    {
+     "text": "to",
+     "start": 6.84,
+     "key": false
+    },
+    {
+     "text": "anoint",
+     "start": 7.24,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 7.6,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 7.84,
+   "end": 9.364,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "body",
+     "start": 7.84,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 8.1,
+     "key": false
+    },
+    {
+     "text": "Jesus.",
+     "start": 8.32,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 9.404,
+   "end": 10.58,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Very",
+     "start": 9.404,
+     "key": false
+    },
+    {
+     "text": "early",
+     "start": 9.66,
+     "key": false
+    },
+    {
+     "text": "on",
+     "start": 10.14,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 10.44,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 10.58,
+   "end": 11.38,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "first",
+     "start": 10.58,
+     "key": false
+    },
+    {
+     "text": "day",
+     "start": 10.86,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 11.16,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 11.28,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 11.38,
+   "end": 13.86,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "week,",
+     "start": 11.38,
+     "key": false
+    },
+    {
+     "text": "just",
+     "start": 12.16,
+     "key": false
+    },
+    {
+     "text": "after",
+     "start": 12.38,
+     "key": false
+    },
+    {
+     "text": "sunrise,",
+     "start": 12.74,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 13.86,
+   "end": 15.421,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "they",
+     "start": 13.86,
+     "key": false
+    },
+    {
+     "text": "went",
+     "start": 14.0,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 14.2,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 14.4,
+     "key": false
+    },
+    {
+     "text": "tomb.",
+     "start": 14.52,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 15.461,
+   "end": 16.34,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Who",
+     "start": 15.461,
+     "key": false
+    },
+    {
+     "text": "will",
+     "start": 15.6,
+     "key": false
+    },
+    {
+     "text": "roll",
+     "start": 15.76,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 16.04,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 16.34,
+   "end": 18.06,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "stone",
+     "start": 16.34,
+     "key": true
+    },
+    {
+     "text": "away",
+     "start": 16.64,
+     "key": false
+    },
+    {
+     "text": "from",
+     "start": 17.1,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 17.92,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 18.06,
+   "end": 19.626,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "entrance",
+     "start": 18.06,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 18.42,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 18.7,
+     "key": false
+    },
+    {
+     "text": "tomb?",
+     "start": 18.82,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 19.866,
+   "end": 20.52,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "But",
+     "start": 19.866,
+     "key": false
+    },
+    {
+     "text": "when",
+     "start": 19.98,
+     "key": false
+    },
+    {
+     "text": "they",
+     "start": 20.12,
+     "key": false
+    },
+    {
+     "text": "looked",
+     "start": 20.3,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 20.52,
+   "end": 21.9,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "up,",
+     "start": 20.52,
+     "key": false
+    },
+    {
+     "text": "they",
+     "start": 21.24,
+     "key": false
+    },
+    {
+     "text": "saw",
+     "start": 21.36,
+     "key": false
+    },
+    {
+     "text": "that",
+     "start": 21.68,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 21.9,
+   "end": 22.84,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 21.9,
+     "key": false
+    },
+    {
+     "text": "stone,",
+     "start": 22.06,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 22.84,
+   "end": 24.54,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "which",
+     "start": 22.84,
+     "key": false
+    },
+    {
+     "text": "was",
+     "start": 23.06,
+     "key": false
+    },
+    {
+     "text": "very",
+     "start": 23.28,
+     "key": false
+    },
+    {
+     "text": "large,",
+     "start": 23.56,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 24.54,
+   "end": 26.327,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "had",
+     "start": 24.54,
+     "key": false
+    },
+    {
+     "text": "been",
+     "start": 24.72,
+     "key": false
+    },
+    {
+     "text": "rolled",
+     "start": 24.94,
+     "key": true
+    },
+    {
+     "text": "away.",
+     "start": 25.24,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 27.067,
+   "end": 28.38,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Entering",
+     "start": 27.067,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 27.44,
+     "key": false
+    },
+    {
+     "text": "tomb,",
+     "start": 27.58,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 28.38,
+   "end": 29.14,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "they",
+     "start": 28.38,
+     "key": false
+    },
+    {
+     "text": "saw",
+     "start": 28.48,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 28.74,
+     "key": false
+    },
+    {
+     "text": "young",
+     "start": 28.94,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 29.14,
+   "end": 30.24,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "man",
+     "start": 29.14,
+     "key": false
+    },
+    {
+     "text": "dressed",
+     "start": 29.44,
+     "key": false
+    },
+    {
+     "text": "in",
+     "start": 29.76,
+     "key": false
+    },
+    {
+     "text": "a",
+     "start": 30.12,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 30.24,
+   "end": 31.28,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "white",
+     "start": 30.24,
+     "key": true
+    },
+    {
+     "text": "robe,",
+     "start": 30.5,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 31.28,
+   "end": 32.12,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "sitting",
+     "start": 31.28,
+     "key": false
+    },
+    {
+     "text": "on",
+     "start": 31.54,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 31.8,
+     "key": false
+    },
+    {
+     "text": "right",
+     "start": 31.9,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 32.12,
+   "end": 34.722,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "side.",
+     "start": 32.12,
+     "key": false
+    },
+    {
+     "text": "And",
+     "start": 33.16,
+     "key": false
+    },
+    {
+     "text": "they",
+     "start": 33.4,
+     "key": false
+    },
+    {
+     "text": "were",
+     "start": 33.52,
+     "key": false
+    },
+    {
+     "text": "alarmed.",
+     "start": 33.7,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 34.88,
+   "end": 36.08,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Do",
+     "start": 34.88,
+     "key": false
+    },
+    {
+     "text": "not",
+     "start": 34.94,
+     "key": false
+    },
+    {
+     "text": "be",
+     "start": 35.12,
+     "key": false
+    },
+    {
+     "text": "alarmed.",
+     "start": 35.3,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 36.08,
+   "end": 36.68,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "You",
+     "start": 36.08,
+     "key": false
+    },
+    {
+     "text": "are",
+     "start": 36.16,
+     "key": false
+    },
+    {
+     "text": "looking",
+     "start": 36.24,
+     "key": false
+    },
+    {
+     "text": "for",
+     "start": 36.46,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 36.68,
+   "end": 37.76,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Jesus",
+     "start": 36.68,
+     "key": false
+    },
+    {
+     "text": "of",
+     "start": 37.02,
+     "key": false
+    },
+    {
+     "text": "Nazareth,",
+     "start": 37.28,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 37.76,
+   "end": 39.24,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "who",
+     "start": 37.76,
+     "key": false
+    },
+    {
+     "text": "was",
+     "start": 38.0,
+     "key": false
+    },
+    {
+     "text": "crucified.",
+     "start": 38.14,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 39.24,
+   "end": 40.08,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "He",
+     "start": 39.24,
+     "key": false
+    },
+    {
+     "text": "has",
+     "start": 39.38,
+     "key": false
+    },
+    {
+     "text": "risen!",
+     "start": 39.5,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 40.08,
+   "end": 41.263,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "He",
+     "start": 40.08,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 40.12,
+     "key": false
+    },
+    {
+     "text": "not",
+     "start": 40.24,
+     "key": false
+    },
+    {
+     "text": "here.",
+     "start": 40.44,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 41.82,
+   "end": 42.66,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "See",
+     "start": 41.82,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 42.02,
+     "key": false
+    },
+    {
+     "text": "place",
+     "start": 42.16,
+     "key": false
+    },
+    {
+     "text": "where",
+     "start": 42.42,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 42.66,
+   "end": 43.76,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "they",
+     "start": 42.66,
+     "key": false
+    },
+    {
+     "text": "laid",
+     "start": 42.86,
+     "key": false
+    },
+    {
+     "text": "him.",
+     "start": 43.1,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 43.76,
+   "end": 44.16,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "But",
+     "start": 43.76,
+     "key": false
+    },
+    {
+     "text": "go,",
+     "start": 43.88,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 44.16,
+   "end": 45.22,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "tell",
+     "start": 44.16,
+     "key": false
+    },
+    {
+     "text": "his",
+     "start": 44.46,
+     "key": false
+    },
+    {
+     "text": "disciples,",
+     "start": 44.68,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 45.22,
+   "end": 46.3,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 45.22,
+     "key": false
+    },
+    {
+     "text": "Peter:",
+     "start": 45.58,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 46.3,
+   "end": 47.06,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "He",
+     "start": 46.3,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 46.44,
+     "key": false
+    },
+    {
+     "text": "going",
+     "start": 46.54,
+     "key": false
+    },
+    {
+     "text": "ahead",
+     "start": 46.74,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 47.06,
+   "end": 48.22,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "of",
+     "start": 47.06,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 47.18,
+     "key": false
+    },
+    {
+     "text": "into",
+     "start": 47.28,
+     "key": false
+    },
+    {
+     "text": "Galilee.",
+     "start": 47.48,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 48.22,
+   "end": 49.56,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "There",
+     "start": 48.22,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 48.32,
+     "key": false
+    },
+    {
+     "text": "will",
+     "start": 48.46,
+     "key": false
+    },
+    {
+     "text": "see",
+     "start": 48.62,
+     "key": false
+    },
+    {
+     "text": "him.",
+     "start": 48.86,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 49.8,
+   "end": 51.58,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Trembling",
+     "start": 49.8,
+     "key": true
+    },
+    {
+     "text": "and",
+     "start": 50.24,
+     "key": false
+    },
+    {
+     "text": "amazed,",
+     "start": 50.54,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 51.58,
+   "end": 52.54,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 51.58,
+     "key": false
+    },
+    {
+     "text": "women",
+     "start": 51.62,
+     "key": false
+    },
+    {
+     "text": "ran",
+     "start": 51.9,
+     "key": false
+    },
+    {
+     "text": "from",
+     "start": 52.28,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 52.54,
+   "end": 53.589,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 52.54,
+     "key": false
+    },
+    {
+     "text": "tomb.",
+     "start": 52.7,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 53.829,
+   "end": 55.48,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Jesus",
+     "start": 53.829,
+     "key": false
+    },
+    {
+     "text": "appeared",
+     "start": 54.16,
+     "key": false
+    },
+    {
+     "text": "first",
+     "start": 54.56,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 55.12,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 55.48,
+   "end": 57.16,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Mary",
+     "start": 55.48,
+     "key": true
+    },
+    {
+     "text": "Magdalene.",
+     "start": 55.78,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 57.16,
+   "end": 58.38,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "She",
+     "start": 57.16,
+     "key": false
+    },
+    {
+     "text": "went",
+     "start": 57.38,
+     "key": false
+    },
+    {
+     "text": "and",
+     "start": 57.6,
+     "key": false
+    },
+    {
+     "text": "told",
+     "start": 58.16,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 58.38,
+   "end": 59.42,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "those",
+     "start": 58.38,
+     "key": false
+    },
+    {
+     "text": "who",
+     "start": 58.72,
+     "key": false
+    },
+    {
+     "text": "were",
+     "start": 58.94,
+     "key": false
+    },
+    {
+     "text": "mourning",
+     "start": 59.06,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 59.42,
+   "end": 60.5,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 59.42,
+     "key": false
+    },
+    {
+     "text": "weeping.",
+     "start": 59.72,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 60.5,
+   "end": 61.34,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "But",
+     "start": 60.5,
+     "key": false
+    },
+    {
+     "text": "they",
+     "start": 60.78,
+     "key": false
+    },
+    {
+     "text": "did",
+     "start": 60.94,
+     "key": false
+    },
+    {
+     "text": "not",
+     "start": 61.16,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 61.34,
+   "end": 62.465,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "believe",
+     "start": 61.34,
+     "key": true
+    },
+    {
+     "text": "her.",
+     "start": 61.7,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 62.605,
+   "end": 64.4,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Later,",
+     "start": 62.605,
+     "key": false
+    },
+    {
+     "text": "Jesus",
+     "start": 62.94,
+     "key": false
+    },
+    {
+     "text": "appeared",
+     "start": 63.54,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 64.14,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 64.4,
+   "end": 65.74,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 64.4,
+     "key": false
+    },
+    {
+     "text": "eleven",
+     "start": 64.52,
+     "key": true
+    },
+    {
+     "text": "as",
+     "start": 64.84,
+     "key": false
+    },
+    {
+     "text": "they",
+     "start": 65.54,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 65.74,
+   "end": 66.864,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "were",
+     "start": 65.74,
+     "key": false
+    },
+    {
+     "text": "eating.",
+     "start": 65.92,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 67.004,
+   "end": 68.0,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Go",
+     "start": 67.004,
+     "key": false
+    },
+    {
+     "text": "into",
+     "start": 67.24,
+     "key": false
+    },
+    {
+     "text": "all",
+     "start": 67.44,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 67.82,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 68.0,
+   "end": 69.6,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "world,",
+     "start": 68.0,
+     "key": true
+    },
+    {
+     "text": "and",
+     "start": 68.42,
+     "key": false
+    },
+    {
+     "text": "preach",
+     "start": 69.08,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 69.34,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 69.6,
+   "end": 71.873,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "good",
+     "start": 69.6,
+     "key": false
+    },
+    {
+     "text": "news",
+     "start": 69.84,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 70.2,
+     "key": false
+    },
+    {
+     "text": "all",
+     "start": 70.48,
+     "key": false
+    },
+    {
+     "text": "creation.",
+     "start": 70.78,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 72.113,
+   "end": 73.54,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Whoever",
+     "start": 72.113,
+     "key": false
+    },
+    {
+     "text": "believes",
+     "start": 72.32,
+     "key": false
+    },
+    {
+     "text": "and",
+     "start": 72.94,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 73.4,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 73.54,
+   "end": 75.709,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "baptized",
+     "start": 73.54,
+     "key": false
+    },
+    {
+     "text": "will",
+     "start": 73.98,
+     "key": false
+    },
+    {
+     "text": "be",
+     "start": 74.56,
+     "key": false
+    },
+    {
+     "text": "saved.",
+     "start": 74.72,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 76.049,
+   "end": 77.42,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Then",
+     "start": 76.049,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 76.24,
+     "key": false
+    },
+    {
+     "text": "Lord",
+     "start": 76.6,
+     "key": false
+    },
+    {
+     "text": "Jesus",
+     "start": 76.92,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 77.42,
+   "end": 78.64,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "was",
+     "start": 77.42,
+     "key": false
+    },
+    {
+     "text": "taken",
+     "start": 77.82,
+     "key": false
+    },
+    {
+     "text": "up",
+     "start": 78.16,
+     "key": false
+    },
+    {
+     "text": "into",
+     "start": 78.44,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 78.64,
+   "end": 80.12,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "heaven,",
+     "start": 78.64,
+     "key": true
+    },
+    {
+     "text": "and",
+     "start": 78.96,
+     "key": false
+    },
+    {
+     "text": "he",
+     "start": 79.7,
+     "key": false
+    },
+    {
+     "text": "sat",
+     "start": 79.8,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 80.12,
+   "end": 81.48,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "at",
+     "start": 80.12,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 80.72,
+     "key": false
+    },
+    {
+     "text": "right",
+     "start": 80.84,
+     "key": false
+    },
+    {
+     "text": "hand",
+     "start": 81.14,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 81.48,
+   "end": 82.589,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "of",
+     "start": 81.48,
+     "key": false
+    },
+    {
+     "text": "God.",
+     "start": 81.68,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 82.929,
+   "end": 83.98,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "And",
+     "start": 82.929,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 83.06,
+     "key": false
+    },
+    {
+     "text": "disciples",
+     "start": 83.16,
+     "key": false
+    },
+    {
+     "text": "went",
+     "start": 83.6,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 83.98,
+   "end": 85.46,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "out",
+     "start": 83.98,
+     "key": false
+    },
+    {
+     "text": "and",
+     "start": 84.26,
+     "key": false
+    },
+    {
+     "text": "preached",
+     "start": 84.58,
+     "key": false
+    },
+    {
+     "text": "everywhere,",
+     "start": 84.9,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 85.46,
+   "end": 87.08,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "and",
+     "start": 85.46,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 86.2,
+     "key": false
+    },
+    {
+     "text": "Lord",
+     "start": 86.34,
+     "key": false
+    },
+    {
+     "text": "worked",
+     "start": 86.6,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 87.08,
+   "end": 88.067,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "with",
+     "start": 87.08,
+     "key": false
+    },
+    {
+     "text": "them.",
+     "start": 87.36,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 88.407,
+   "end": 89.5,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "From",
+     "start": 88.407,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 88.58,
+     "key": false
+    },
+    {
+     "text": "wilderness",
+     "start": 88.72,
+     "key": false
+    },
+    {
+     "text": "to",
+     "start": 89.08,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 89.5,
+   "end": 90.84,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 89.5,
+     "key": false
+    },
+    {
+     "text": "empty",
+     "start": 89.62,
+     "key": false
+    },
+    {
+     "text": "tomb,",
+     "start": 89.94,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 90.84,
+   "end": 91.84,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "this",
+     "start": 90.84,
+     "key": false
+    },
+    {
+     "text": "is",
+     "start": 90.98,
+     "key": false
+    },
+    {
+     "text": "the",
+     "start": 91.22,
+     "key": false
+    },
+    {
+     "text": "story",
+     "start": 91.36,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 91.84,
+   "end": 93.2,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "of",
+     "start": 91.84,
+     "key": false
+    },
+    {
+     "text": "Jesus,",
+     "start": 92.06,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 93.2,
+   "end": 94.652,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 93.2,
+     "key": false
+    },
+    {
+     "text": "Son",
+     "start": 93.28,
+     "key": true
+    },
+    {
+     "text": "of",
+     "start": 93.56,
+     "key": false
+    },
+    {
+     "text": "God.",
+     "start": 93.72,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 94.992,
+   "end": 95.52,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "And",
+     "start": 94.992,
+     "key": false
+    },
+    {
+     "text": "now,",
+     "start": 95.16,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 95.52,
+   "end": 98.154,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "the",
+     "start": 95.52,
+     "key": false
+    },
+    {
+     "text": "story",
+     "start": 95.96,
+     "key": false
+    },
+    {
+     "text": "continues",
+     "start": 96.34,
+     "key": false
+    },
+    {
+     "text": "with",
+     "start": 97.02,
+     "key": false
+    },
+    {
+     "text": "you.",
+     "start": 97.38,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 100.22,
+   "end": 102.12,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "Thank",
+     "start": 100.22,
+     "key": false
+    },
+    {
+     "text": "you",
+     "start": 100.78,
+     "key": false
+    },
+    {
+     "text": "for",
+     "start": 101.04,
+     "key": false
+    },
+    {
+     "text": "following.",
+     "start": 101.16,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 102.12,
+   "end": 103.41,
+   "tempter": false,
+   "god": false,
+   "words": [
+    {
+     "text": "God",
+     "start": 102.12,
+     "key": false
+    },
+    {
+     "text": "bless",
+     "start": 102.26,
+     "key": true
+    },
+    {
+     "text": "you.",
+     "start": 102.54,
+     "key": false
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "start": 0.5,
+   "end": 9.114,
+   "text": "When the Sabbath was over, Mary Magdalene, Mary the mother of James, and Salome bought spices to anoint the body of Jesus.",
+   "tempter": false
+  },
+  {
+   "start": 9.414,
+   "end": 15.171,
+   "text": "Very early on the first day of the week, just after sunrise, they went to the tomb.",
+   "tempter": false
+  },
+  {
+   "start": 15.471,
+   "end": 19.376,
+   "text": "Who will roll the stone away from the entrance of the tomb?",
+   "tempter": false
+  },
+  {
+   "start": 19.876,
+   "end": 26.077,
+   "text": "But when they looked up, they saw that the stone, which was very large, had been rolled away.",
+   "tempter": false
+  },
+  {
+   "start": 27.077,
+   "end": 34.472,
+   "text": "Entering the tomb, they saw a young man dressed in a white robe, sitting on the right side. And they were alarmed.",
+   "tempter": false
+  },
+  {
+   "start": 34.872,
+   "end": 41.013,
+   "text": "Do not be alarmed. You are looking for Jesus of Nazareth, who was crucified. He has risen! He is not here.",
+   "tempter": false
+  },
+  {
+   "start": 41.813,
+   "end": 49.31,
+   "text": "See the place where they laid him. But go, tell his disciples, and Peter: He is going ahead of you into Galilee. There you will see him.",
+   "tempter": false
+  },
+  {
+   "start": 49.81,
+   "end": 53.339,
+   "text": "Trembling and amazed, the women ran from the tomb.",
+   "tempter": false
+  },
+  {
+   "start": 53.839,
+   "end": 62.215,
+   "text": "Jesus appeared first to Mary Magdalene. She went and told those who were mourning and weeping. But they did not believe her.",
+   "tempter": false
+  },
+  {
+   "start": 62.615,
+   "end": 66.614,
+   "text": "Later, Jesus appeared to the eleven as they were eating.",
+   "tempter": false
+  },
+  {
+   "start": 67.014,
+   "end": 71.623,
+   "text": "Go into all the world, and preach the good news to all creation.",
+   "tempter": false
+  },
+  {
+   "start": 72.123,
+   "end": 75.459,
+   "text": "Whoever believes and is baptized will be saved.",
+   "tempter": false
+  },
+  {
+   "start": 76.059,
+   "end": 82.339,
+   "text": "Then the Lord Jesus was taken up into heaven, and he sat at the right hand of God.",
+   "tempter": false
+  },
+  {
+   "start": 82.939,
+   "end": 87.817,
+   "text": "And the disciples went out and preached everywhere, and the Lord worked with them.",
+   "tempter": false
+  },
+  {
+   "start": 88.417,
+   "end": 94.402,
+   "text": "From the wilderness to the empty tomb, this is the story of Jesus, the Son of God.",
+   "tempter": false
+  },
+  {
+   "start": 95.002,
+   "end": 97.904,
+   "text": "And now, the story continues with you.",
+   "tempter": false
+  },
+  {
+   "start": 98.904,
+   "end": 103.16,
+   "text": "Thank you for following. God bless you.",
+   "tempter": false
+  }
+ ]
+}

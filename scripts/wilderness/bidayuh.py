@@ -425,8 +425,30 @@ LINES18 = [  # episode 18 (denoised; noisier room → TH -36; line 19 = second t
     ("Mary Magdalene duoh Mary sine Joseph ogi ninga daki Yeh obuoh ngubur.", 128.65, 133.55, ["ninga"], {"saw": "ninga"}),
     ("Nuna koih suo piobuo eh.", 134.3, 136.4, ["piobuo"], {"final": "piobuo"}),
 ]
+LINES19 = [  # episode 19 (finale; single clean takes; denoised, TH -40). Lines 3 (women), 6-7 (angel) are PARTS.
+    ("Takar onu Sabbath meh ropus, Mary Magdalene, Mary sine James, duoh Salome meh toban nyuo onar ngan eh gan de todang Jesus.", 4.35, 11.75, ["Sabbath"], {}),
+    ("Tan buka jawa sipagi Onu Mingu, nyaa de 3 inuh meh odi kang kubur Jesus.", 12.1, 16.56, ["Mingu", "kubur"], {"sunrise": "Mingu"}),
+    ("", 17.2, 20.43, ["batuh"], {"stone": "batuh"}),
+    ("Pak takar meh neg kanu, nya munu meh kirin batuh de ayuh duoh baat batuo inuh meh brasa tikadi.", 21.2, 27.2, ["tikadi"], {"looked": "neg", "rolled": "tikadi"}),
+    ("Dowoh inuh, nya munu kirin ni urang dari bujang pakai jubah mopu, guru nua touh. Gogeh komah dayung de munu da eh.", 28.0, 35.13, ["mopu", "Gogeh"], {"white": "mopu", "alarmed": "Gogeh"}),
+    ("", 35.97, 44.14, ["mokat", "idip"], {"risen": "mokat"}),
+    ("", 45.46, 56.0, ["Peter", "Galilee"], {"go": "pari"}),
+    ("Dayung de munu meh tirajak buu toban kimotor kimubuoh eh suo kubur inuh.", 57.09, 60.73, ["kimotor"], {}),
+    ("Jesus meh pitonga dep eh de kasen die nudu Mary Magdalene. Mary meh odi nudu bara de gaduong eh sien ngurid de munu. Pak doi dep nya munu de bisaya dang sina eh.", 61.3, 70.24, ["Mary", "bisaya"], {"told": "bara", "believe": "bisaya"}),
+    ("Ropas inuh, Jesus meh pitonga dep eh nudu 11 bala onak murid eh de tongah man.", 71.0, 74.7, ["11"], {"eleven": "11"}),
+    ("Ponu kang ni ribuo dunia, odi magah gah de paguh de suo suo nyaa.", 75.6, 79.64, ["dunia"], {"world": "dunia"}),
+    ("Osi osi de bisaya ju meh trima baptisma rie obuoh sramat.", 80.4, 83.63, ["sramat"], {"saved": "sramat"}),
+    ("Mokuo inuh Tuhan Jesus meh pari ke sorga, rasu guru nua tongan touh Topa Sama.", 84.35, 89.35, ["sorga"], {"heaven": "sorga", "right": "touh"}),
+    ("Bala onak murid eh meh ponu tia kang suo topat ngajar nyaa. Ju odop Topa ogi duoh nyaa de munu ngajar Gah de Paguh.", 90.1, 96.02, ["topat"], {"everywhere": "topat"}),
+    ("Suo padang pasir neg ke kubur do osan, itih leh srita pasal Jesus, Onak tomo Topa.", 97.1, 103.48, ["Onak", "Topa"], {"tomb": "kubur", "son": "Onak"}),
+    ("Adin, srita itih rie bisamung duoh otte.", 104.1, 107.09, ["otte"], {"you": "otte"}),
+    ("Trima kasih sobab meh ogi de oku suo mura neg obuo. Topa ogi duoh ingan.", 107.9, 112.85, ["Topa"], {"bless": "Topa"}),
+]
 # (episode, line index) -> parts: (text, raw start, raw end, voice effect or None for the narrator)
 PARTS = {
+    (19, 2): [("Osi de rie kadi batuh suo baum kubur suo te tia?", 17.2, 20.43, "woman")],
+    (19, 5): [("Ma toru. Puan ku ingan karik Jesus suo Nazareth inuh, de meh obuoh nyarip. Yeh meh doi dati tia. Yeh meh mokat idip bauh!", 35.97, 44.14, "angel")],
+    (19, 6): [("Ninga itih puran todang Eh. Sus pari tanen tudu bara onak murid eh, amot Peter neh: Tanon duoh eh Jesus meh tuon dep eh ke Galilee. Danu tie ingan rie daped Yeh.", 45.46, 56.0, "angel")],
     (18, 1): [("Ingan raja daya Judi keh?", 10.3, 12.2, "pilate")],
     (18, 5): [("Raan ingan oku piruah raja daya Judi itih neh?", 30.6, 33.45, "pilate")],
     (18, 6): [("Koih raan Barabbas!", 34.05, 35.7, "crowd")],
@@ -569,6 +591,8 @@ if EP == 17:
     LINES = LINES17
 if EP == 18:
     LINES = LINES18
+if EP == 19:
+    LINES = LINES19
 if EP == 3:
     LINES = LINES3
     EXTRA_PAUSE = {3: 0.4, 4: 0.8, 6: 0.8}
@@ -598,6 +622,8 @@ if EP == 17:
     TH = -38
 if EP == 18:
     TH = -36
+if EP == 19:
+    TH = -40
 if EP == 12:
     TH = -43
 # Episode 1, second recording (TAKE=2): denoised first (ffmpeg highpass=f=90,afftdn=nr=18:nf=-38:tn=1), noisier room,

@@ -57,6 +57,8 @@ import {NotMyWillTall, NMW_DUR, NMW_DUR_BDY} from './v24/NotMyWill';
 import {SonOfGodTall, SOG_DUR, SOG_DUR_BDY} from './v25/SonOfGod';
 import {Ep17Cover} from './v24/Cover';
 import {Ep18Cover} from './v25/Cover';
+import {RisenTall, RISEN_DUR, RISEN_DUR_BDY} from './v26/Risen';
+import {Ep19Cover} from './v26/Cover';
 import {MuayLong, MuayTall, MuayShort, MUAY_LONG_DUR, MUAY_SHORT_DUR} from './v7/Muay';
 
 export const RemotionRoot: React.FC = () => (
@@ -204,6 +206,11 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Ep17CoverBdy" component={Ep17Cover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'bdy' as const}} />
     <Composition id="Ep18CoverEn" component={Ep18Cover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'en' as const}} />
     <Composition id="Ep18CoverBdy" component={Ep18Cover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'bdy' as const}} />
+    {/* Jesus series, Episode 19 (finale): He Is Risen! (Mark 16), TikTok only */}
+    <Composition id="RisenTall" component={RisenTall} durationInFrames={Math.ceil(RISEN_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{bed: 0.95}} />
+    <Composition id="RisenTallBdy" component={RisenTall} durationInFrames={Math.ceil(RISEN_DUR_BDY * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{bed: 0.95, lang: 'bdy' as const}} />
+    <Composition id="Ep19CoverEn" component={Ep19Cover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'en' as const}} />
+    <Composition id="Ep19CoverBdy" component={Ep19Cover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{lang: 'bdy' as const}} />
     <Composition id="MuayStyle" component={MuayStyle} durationInFrames={3} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="Test3D" component={Test3D} durationInFrames={30} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="RigTest" component={RigTest} durationInFrames={30} fps={FPS} width={1920} height={1080} />
