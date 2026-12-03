@@ -28,12 +28,12 @@ const SCENES: Scene[] = [
   {kind: 'h', A: {k: '1d70c6dd', src: 3, name: 'GIANT BALL', cat: 'OUTDOOR CHALLENGE', cap: 'Coordinate. Pass. Win.'}, B: {k: 'b9d4469f', src: 0.5, name: 'GREAT WALL', cat: 'OUTDOOR CHALLENGE', cap: 'No one gets left behind.'}},
   {kind: 'v', A: {k: 'eb94ee74', src: 0.3, name: 'MONKEY BAR', cat: 'OBSTACLE', cap: 'Push your limits.'}, B: {k: '867ec0d7', src: 12, name: 'BALL HUNT', cat: 'TEAM GAME', cap: 'Speed meets strategy.'}},
   {kind: 'h', A: {k: '750b4c0f', src: 6, name: 'TUG OF WAR', cat: 'STRENGTH', cap: 'Pull as one.'}, B: {k: 'ba52eed6', src: 3, name: 'RELAY RACE', cat: 'SPEED', cap: 'Every second counts.'}},
-  {kind: 'h', A: {k: '62cefff2', src: 0.5, name: 'WATER GAMES', cat: 'POOL', cap: 'Trust in the water.'}, B: {k: 'a8ce995b', src: 33, name: 'KAYAKING', cat: 'RIVER', cap: 'Paddle together.'}},
+  {kind: 'h', A: {k: '62cefff2', src: 0.5, name: 'WATER GAMES', cat: 'POOL', cap: 'Trust in the water.'}, B: {k: 'a8ce995b', src: 0.9, name: 'KAYAKING', cat: 'RIVER', cap: 'Paddle together.'}},
   {kind: 'h', A: {k: '32655631', src: 22, name: 'TRADITIONAL GAMES', cat: 'CULTURE', cap: 'Laughter guaranteed.'}, B: {k: 'de8eafee', src: 3, name: 'JUNGLE SURVIVAL', cat: 'SURVIVAL', cap: 'Cook. Survive. Bond.'}},
   {kind: 'v', A: {k: 'dbd5cce4', src: 12, name: 'TEAM PUZZLES', cat: 'MIND GAME', cap: 'Think together.'}, B: {k: '0d7f081f', src: 4, name: 'INDOOR GAMES', cat: 'HALL', cap: 'Fun, rain or shine.', bright: 1.1}},
   {kind: 'h', A: {k: '319ab637', src: 4, name: 'CAMPING', cat: 'OVERNIGHT', cap: 'Nights under the stars.', bright: 1.12}, B: {k: '4da8952c', src: 4, name: 'GALA NIGHT', cat: 'CELEBRATE', cap: 'End on a high.'}},
 ].map((s, i) => ({...s, a: SC(i)[0], b: SC(i)[1], n: i * 2 + 1})) as Scene[];
-const HOOK: [string, number][] = [['c1ea9b25', 8], ['a8ce995b', 41], ['3a3cf674', 10], ['494eddbb', 6], ['13c01eb5', 5], ['4f0f80a5', 8], ['b8876bdd', 3], ['0786f58c', 12]];
+const HOOK: [string, number][] = [['c1ea9b25', 8], ['a8ce995b', 3.2], ['3a3cf674', 10], ['494eddbb', 6], ['13c01eb5', 5], ['4f0f80a5', 8], ['b8876bdd', 3], ['0786f58c', 12]];
 const OVERLAP = 0.32;
 
 /* ── clip helper: muted video placed inside a rect, slow push-in ── */
