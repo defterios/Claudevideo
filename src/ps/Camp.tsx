@@ -39,7 +39,7 @@ const SHOTS: Shot[] = [
   {a: 60, b: 64, k: '0786f58c', src: 10, word: 'SPIRIT', bright: 1.35},
 ];
 const PHOTOS = [['g1', 'SARAWAK VOLUNTEERS'], ['g2', 'ADTEC JTM KOTA SAMARAHAN'], ['g3', 'SK EMPILA'], ['g4', 'SMK LINGGA'], ['g5', 'YSIS KUCHING']];
-const PH0 = 64, PH_LEN = 4, END0 = PH0 + PHOTOS.length * PH_LEN, END1 = END0 + 18;
+const PH0 = 64, PH_LEN = 4, END0 = PH0 + PHOTOS.length * PH_LEN, END1 = END0 + 22;
 export const CAMP_DUR = B(END1);
 
 /* ── media layer: vertical clips fill the frame; wide clips sit on a blurred copy of themselves ── */
@@ -175,27 +175,43 @@ const Trusted: React.FC = () => {
 };
 
 /* ── end card ── */
+const CONTACT: [string, string, string][] = [
+  ['☎', '011-5414 2798', GREEN],
+  ['f', 'Putra Sentosa Retreat Camp', '#1877F2'],
+  ['@', 'putrasentosaretreatcamp@gmail.com', '#D9473B'],
+  ['A', 'Also on Agoda · Sematan, Sarawak', '#5A3DB8'],
+];
 const EndCard: React.FC = () => {
   const lt = useCurrentFrame() / FPS;
   const lines = ['BOND.', 'PLAY.', 'GROW.'];
   return (
     <AbsoluteFill style={{background: 'radial-gradient(ellipse 100% 70% at 50% 35%, #ffffff 0%, #eaf6f1 60%, #cfe9df 100%)'}}>
-      <div style={{position: 'absolute', top: 280, left: 0, right: 0, display: 'flex', justifyContent: 'center', gap: 26}}>
+      <div style={{position: 'absolute', top: 200, left: 0, right: 0, display: 'flex', justifyContent: 'center', gap: 26}}>
         {lines.map((w, i) => <Kinetic key={w} text={w} lt={lt} at0={0.1 + i * 0.35} size={64} color={[GREEN, SKY, '#16352b'][i]} stagger={0.03} style={{textShadow: 'none'}} />)}
       </div>
-      <div style={{position: 'absolute', top: 520, left: 0, right: 0, display: 'flex', justifyContent: 'center', transform: `scale(${0.75 + 0.25 * sp(lt, 1.0, 14, 120)})`, opacity: eout(lt, 1.0, 1.5)}}>
-        <Img src={staticFile('ps/img/logo.png')} style={{width: 900}} />
+      <div style={{position: 'absolute', top: 380, left: 0, right: 0, display: 'flex', justifyContent: 'center', transform: `scale(${0.75 + 0.25 * sp(lt, 1.0, 14, 120)})`, opacity: eout(lt, 1.0, 1.5)}}>
+        <Img src={staticFile('ps/img/logo.png')} style={{width: 820}} />
       </div>
-      <div style={{position: 'absolute', top: 880, left: 80, right: 80, textAlign: 'center', fontFamily: BODY, fontWeight: 600, fontSize: 46, lineHeight: 1.35, color: '#16352b', opacity: eout(lt, 1.8, 2.3)}}>
+      <div style={{position: 'absolute', top: 720, left: 80, right: 80, textAlign: 'center', fontFamily: BODY, fontWeight: 600, fontSize: 46, lineHeight: 1.35, color: '#16352b', opacity: eout(lt, 1.8, 2.3)}}>
         Team building · Leadership camps<br />School & corporate retreats
       </div>
-      <div style={{position: 'absolute', top: 1110, left: 0, right: 0, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 70}}>
-        {['hrdcorp', 'putra'].map((f, i) => <Img key={f} src={staticFile(`ps/img/${f}.png`)} style={{height: 230, transform: `scale(${sp(lt, 2.4 + i * 0.25, 11)})`}} />)}
+      <div style={{position: 'absolute', top: 920, left: 0, right: 0, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 70}}>
+        {['hrdcorp', 'putra'].map((f, i) => <Img key={f} src={staticFile(`ps/img/${f}.png`)} style={{height: 210, transform: `scale(${sp(lt, 2.4 + i * 0.25, 11)})`}} />)}
       </div>
-      <div style={{position: 'absolute', top: 1420, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
+      <div style={{position: 'absolute', top: 1140, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
         <div style={{...HEAD, fontSize: 44, color: '#fff', padding: '22px 44px', borderRadius: 60, background: `linear-gradient(90deg, ${GREEN}, #0e7f63)`, boxShadow: '0 16px 40px rgba(18,160,90,0.4)', transform: `scale(${sp(lt, 3.1, 10) * (1 + 0.03 * Math.sin(lt * 6))})`}}>BOOK YOUR CAMP NOW</div>
       </div>
-      <div style={{position: 'absolute', top: 1560, left: 0, right: 0, textAlign: 'center', fontFamily: BODY, fontWeight: 600, fontSize: 36, letterSpacing: 6, color: '#2f5c4d', opacity: eout(lt, 3.5, 4.0)}}>📍 SEMATAN, SARAWAK</div>
+      <div style={{position: 'absolute', top: 1275, left: 150, right: 120, display: 'flex', flexDirection: 'column', gap: 14}}>
+        {CONTACT.map(([icon, txt, col], i) => {
+          const q = sp(lt, 3.5 + i * 0.18, 14);
+          return (
+            <div key={txt} style={{display: 'flex', alignItems: 'center', gap: 18, transform: `translateX(${(1 - q) * -120}px)`, opacity: Math.min(1, q * 1.5)}}>
+              <div style={{width: 52, height: 52, borderRadius: 26, background: col, color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: BODY, fontWeight: 800, fontSize: icon.length > 1 ? 24 : 30, flexShrink: 0}}>{icon}</div>
+              <div style={{fontFamily: BODY, fontWeight: 650, fontSize: txt.length > 30 ? 31 : 36, color: '#16352b', whiteSpace: 'nowrap'}}>{txt}</div>
+            </div>
+          );
+        })}
+      </div>
     </AbsoluteFill>
   );
 };
@@ -216,6 +232,7 @@ export const CampPromo: React.FC<{music: number}> = ({music}) => {
     {t: B(END0) - 0.1, s: 'whoosh_slide', v: 0.35},
     {t: B(END0) + 2.4, s: 'ping', v: 0.3}, {t: B(END0) + 2.65, s: 'ping', v: 0.28},
     {t: B(END0) + 3.1, s: 'snap_glassy', v: 0.3},
+    ...[0, 1, 2, 3].map((i) => ({t: B(END0) + 3.5 + i * 0.18, s: 'click', v: 0.22})),
   ];
   return (
     <AbsoluteFill style={{background: '#000'}}>
