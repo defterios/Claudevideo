@@ -20,28 +20,22 @@ const sp = (t: number, at: number, damping = 13, stiffness = 180) => spring({fra
 const eout = (t: number, a: number, b: number) => interpolate(t, [a, b], [0, 1], {...cl, easing: Easing.out(Easing.cubic)});
 const eio = (t: number, a: number, b: number) => interpolate(t, [a, b], [0, 1], {...cl, easing: Easing.bezier(0.65, 0, 0.35, 1)});
 
-type Clip = {k: string; src: number};
-type Shot = {a: number; b: number; layout: 'full' | 'stack' | 'side'; c: Clip[]; word?: string; section?: string; bright?: number; title?: boolean};
-const S8 = (i: number) => [20 + i * 8, 28 + i * 8] as const;
-const sh = (i: number, layout: Shot['layout'], c: [string, number][], word: string, section?: string, bright?: number): Shot => ({a: S8(i)[0], b: S8(i)[1], layout, c: c.map(([k, src]) => ({k, src})), word, section, bright});
+type Clip = {k: string; src: number; label?: string};
+type Shot = {a: number; b: number; layout: 'full' | 'stack' | 'side' | 'triple' | 'cols3'; c: Clip[]; word?: string; section?: string; bright?: number; title?: boolean};
+const S8 = (i: number) => [14 + i * 8, 22 + i * 8] as const;
+const sh = (i: number, layout: Shot['layout'], c: [string, number, string?][], word: string, section?: string, bright?: number): Shot => ({a: S8(i)[0], b: S8(i)[1], layout, c: c.map(([k, src, label]) => ({k, src, label})), word, section, bright});
 const SHOTS: Shot[] = [
-  {a: 0, b: 12, layout: 'full', c: [{k: 'c1ea9b25', src: 3}]},
-  {a: 12, b: 20, layout: 'stack', c: [{k: '1d70c6dd', src: 0.2}, {k: 'bbebbe2c', src: 0}], title: true},
-  sh(0, 'stack', [['3a3cf674', 6], ['ba52eed6', 3]], 'TEAMWORK', 'OUTDOOR CHALLENGES'),
-  sh(1, 'full', [['eb94ee74', 0.3]], 'COURAGE'),
-  sh(2, 'full', [['867ec0d7', 12]], 'STRATEGY'),
-  sh(3, 'stack', [['750b4c0f', 6], ['3b8905d5', 1]], 'STRENGTH'),
-  sh(4, 'stack', [['b9d4469f', 0.5], ['db08368c', 2]], 'SUPPORT'),
-  sh(5, 'side', [['dbd5cce4', 12], ['13c01eb5', 3]], 'FOCUS'),
-  sh(6, 'stack', [['62cefff2', 0.2], ['62cefff2', 6.5]], 'TRUST', 'WATER GAMES'),
-  sh(7, 'stack', [['32655631', 22], ['c78f206f', 6]], 'FUN', 'TRADITIONAL GAMES'),
-  sh(8, 'stack', [['32655631', 48], ['c78f206f', 20]], 'LAUGHTER'),
-  sh(9, 'stack', [['de8eafee', 3], ['de8eafee', 18]], 'SURVIVAL', 'JUNGLE & CAMPING'),
-  sh(10, 'stack', [['319ab637', 0.5], ['319ab637', 6.5]], 'ADVENTURE', undefined, 1.12),
-  sh(11, 'side', [['0d7f081f', 4], ['4f0f80a5', 1]], 'COMMUNICATION', 'INDOOR ACTIVITIES', 1.1),
-  sh(12, 'stack', [['cbb11463', 0.3], ['b8876bdd', 0.5]], 'CREATIVITY'),
-  sh(13, 'stack', [['196a14ef', 1], ['4da8952c', 4]], 'TOGETHER', 'DINNER & EVENTS'),
-  sh(14, 'side', [['494eddbb', 2], ['0786f58c', 10]], 'SPIRIT', 'NIGHT ACTIVITIES', 1.25),
+  {a: 0, b: 8, layout: 'full', c: [{k: 'c1ea9b25', src: 3}]},
+  {a: 8, b: 14, layout: 'stack', c: [{k: '1d70c6dd', src: 0.2}, {k: 'bbebbe2c', src: 0}], title: true},
+  sh(0, 'triple', [['1d70c6dd', 3, 'GIANT BALL'], ['b9d4469f', 0.5, 'GREAT WALL'], ['750b4c0f', 6, 'TUG OF WAR']], 'TEAMWORK', 'OUTDOOR CHALLENGES'),
+  sh(1, 'side', [['eb94ee74', 0.3, 'MONKEY BAR'], ['867ec0d7', 12, 'BALL HUNT']], 'COURAGE'),
+  sh(2, 'triple', [['ba52eed6', 3], ['db08368c', 2], ['dbd5cce4', 12]], 'ENERGY'),
+  sh(3, 'stack', [['62cefff2', 0.2, 'WATER GAMES'], ['32655631', 22, 'TRADITIONAL GAMES']], 'FUN'),
+  sh(4, 'triple', [['62cefff2', 6.5], ['c78f206f', 6], ['32655631', 48]], 'LAUGHTER'),
+  sh(5, 'triple', [['de8eafee', 3, 'JUNGLE SURVIVAL'], ['de8eafee', 18], ['319ab637', 4, 'CAMPING']], 'ADVENTURE', undefined, 1.08),
+  sh(6, 'cols3', [['0d7f081f', 4], ['4f0f80a5', 1], ['b8876bdd', 0.5]], 'CREATIVITY', 'INDOOR ACTIVITIES', 1.1),
+  sh(7, 'cols3', [['196a14ef', 1, 'DINNER'], ['494eddbb', 2, 'KARAOKE'], ['0786f58c', 10, 'NIGHT GAMES']], 'TOGETHER', undefined, 1.2),
+  sh(8, 'triple', [['cbb11463', 0.3], ['13c01eb5', 3], ['4da8952c', 4]], 'SPIRIT'),
 ];
 const PHOTOS: [string, string][] = [
   ['g1', 'SARAWAK VOLUNTEERS'], ['g2', 'ADTEC JTM KOTA SAMARAHAN'], ['g3', 'SK EMPILA'], ['g4', 'SMK LINGGA'], ['g5', 'YSIS KUCHING'],
@@ -51,8 +45,8 @@ const PHOTOS: [string, string][] = [
   ['g21', 'ST. JOSEPH PRIVATE SCHOOL'], ['g22', 'BNI EMINENCE KUCHING'], ['g23', 'HOSPITAL SENTOSA KUCHING'],
 ];
 const GROUPS: [string, string][][] = [];
-for (let i = 0; i < PHOTOS.length; i += 3) GROUPS.push(PHOTOS.slice(i, i + 3));
-const PH0 = 140, PH_LEN = 6, MOSAIC = PH0 + GROUPS.length * PH_LEN, END0 = MOSAIC + 10, END1 = END0 + 26;
+for (let i = 0; i < PHOTOS.length; i += 6) GROUPS.push(PHOTOS.slice(i, i + 6));
+const PH0 = 86, PH_LEN = 7, MOSAIC = PH0 + GROUPS.length * PH_LEN, END0 = MOSAIC + 8, END1 = END0 + 30;
 export const CAMP_DUR = B(END1);
 
 /* ── media layer: 'full' = one vertical clip; 'stack' = two clips top/bottom; 'side' = two vertical clips side by side ── */
@@ -62,6 +56,11 @@ const Panel: React.FC<{c: Clip; x: number; y: number; w: number; h: number; lt: 
   return (
     <div style={{position: 'absolute', left: x, top: y, width: w, height: h, overflow: 'hidden', borderRadius: 26, boxShadow: '0 20px 50px rgba(0,0,0,0.45)', transform: `translate(${(1 - p) * dir[0]}px, ${(1 - p) * dir[1]}px)`}}>
       {vid(c, {width: '100%', height: '100%', objectFit: 'cover', filter: grade, transform: `scale(${1.06 + 0.05 * Math.min(1, lt / 3)})`})}
+      {c.label ? (
+        <div style={{position: 'absolute', left: 18, top: 18, padding: '8px 18px', borderRadius: 30, background: 'rgba(10,20,16,0.65)', border: '2px solid rgba(255,255,255,0.4)', ...HEAD, fontSize: w < 400 ? 20 : 28, color: '#fff', opacity: Math.min(1, sp(lt, delay + 0.25) * 1.5), transform: `translateX(${(1 - sp(lt, delay + 0.25)) * -60}px)`}}>
+          <span style={{color: SKY}}>●</span> {c.label}
+        </div>
+      ) : null}
     </div>
   );
 };
@@ -81,6 +80,14 @@ const Media: React.FC<{s: Shot}> = ({s}) => {
         <>
           <Panel c={s.c[0]} x={G} y={G} w={1080 - 2 * G} h={942 - G} lt={lt} delay={0} dir={[-1100, 0]} grade={grade} />
           <Panel c={s.c[1]} x={G} y={960 + G / 2} w={1080 - 2 * G} h={942 - G} lt={lt} delay={0.08} dir={[1100, 0]} grade={grade} />
+        </>
+      ) : s.layout === 'triple' ? (
+        <>
+          {s.c.map((c, i) => <Panel key={i} c={c} x={G} y={G + i * (1920 - G) / 3} w={1080 - 2 * G} h={(1920 - G) / 3 - G} lt={lt} delay={i * 0.07} dir={[i % 2 ? 1100 : -1100, 0]} grade={grade} />)}
+        </>
+      ) : s.layout === 'cols3' ? (
+        <>
+          {s.c.map((c, i) => <Panel key={i} c={c} x={G + i * (1080 - G) / 3} y={G} w={(1080 - G) / 3 - G} h={1920 - 2 * G} lt={lt} delay={i * 0.07} dir={[0, i % 2 ? 1950 : -1950]} grade={grade} />)}
         </>
       ) : (
         <>
@@ -134,7 +141,7 @@ const ShotText: React.FC<{s: Shot}> = ({s}) => {
         </div>
       ) : null}
       {s.word ? (
-        <div style={{position: 'absolute', top: s.layout === 'stack' ? 900 : 1450, left: 0, right: 0}}>
+        <div style={{position: 'absolute', top: s.layout === 'stack' || s.layout === 'triple' ? 900 : 1450, left: 0, right: 0}}>
           <Kinetic text={s.word} lt={lt} at0={0.12} size={s.word.length > 10 ? 84 : 110} />
           <div style={{margin: '18px auto 0', width: 180 * eout(lt, 0.35, 0.7), height: 8, background: GREEN, borderRadius: 4}} />
         </div>
@@ -150,13 +157,13 @@ const Intro: React.FC = () => {
   const mask = eio(lt, 0.2, 1.3);
   return (
     <AbsoluteFill>
-      <AbsoluteFill style={{background: `rgba(0,0,0,${0.45 * (1 - eio(lt, 2.6, 3.4))})`}} />
-      <div style={{position: 'absolute', top: 640, left: 70, right: 70, display: 'flex', justifyContent: 'center', opacity: 1 - eio(lt, 3.1, 3.5)}}>
+      <AbsoluteFill style={{background: `rgba(0,0,0,${0.45 * (1 - eio(lt, 2.4, 3.0))})`}} />
+      <div style={{position: 'absolute', top: 640, left: 70, right: 70, display: 'flex', justifyContent: 'center', opacity: 1 - eio(lt, 2.6, 3.0)}}>
         <div style={{transform: `scale(${0.7 + 0.3 * p})`, opacity: Math.min(1, p * 1.5), clipPath: `inset(-10% ${100 - mask * 100}% -10% -10%)`}}>
           <Img src={staticFile('ps/img/logo.png')} style={{width: 900, display: 'block', filter: 'drop-shadow(0 0 2px #fff) drop-shadow(0 0 3px #fff) drop-shadow(0 6px 24px rgba(0,0,0,0.6))'}} />
         </div>
       </div>
-      <div style={{position: 'absolute', top: 1060, left: 0, right: 0, textAlign: 'center', fontFamily: BODY, fontWeight: 600, fontSize: 40, letterSpacing: 12, color: '#fff', opacity: eout(lt, 1.2, 1.7) * (1 - eio(lt, 3.1, 3.5)), textShadow: '0 4px 20px rgba(0,0,0,0.6)'}}>SEMATAN · SARAWAK</div>
+      <div style={{position: 'absolute', top: 1060, left: 0, right: 0, textAlign: 'center', fontFamily: BODY, fontWeight: 600, fontSize: 40, letterSpacing: 12, color: '#fff', opacity: eout(lt, 1.2, 1.7) * (1 - eio(lt, 2.6, 3.0)), textShadow: '0 4px 20px rgba(0,0,0,0.6)'}}>SEMATAN · SARAWAK</div>
     </AbsoluteFill>
   );
 };
@@ -167,15 +174,15 @@ const PhotoTrio: React.FC<{g: [string, string][]}> = ({g}) => {
   return (
     <AbsoluteFill>
       {g.map(([f, name], i) => {
-        const side = i % 2 ? 1 : -1;
-        const p = sp(lt, i * 0.1, 15, 160);
+        const col = i % 2, row = Math.floor(i / 2), side = col ? 1 : -1;
+        const p = sp(lt, i * 0.06, 15, 170);
         return (
-          <div key={f} style={{position: 'absolute', top: 360 + i * 500, left: 90, width: 900, height: 470, transform: `translateX(${(1 - p) * side * 1100}px) rotate(${(1 - p) * side * 6 + side * 0.8}deg)`}}>
-            <div style={{position: 'absolute', inset: 0, padding: 10, background: '#fff', borderRadius: 16, boxShadow: '0 26px 60px rgba(0,0,0,0.5)'}}>
+          <div key={f} style={{position: 'absolute', top: 330 + row * 410, left: 50 + col * 500, width: 480, height: 370, transform: `translateX(${(1 - p) * side * 700}px) rotate(${(1 - p) * side * 6 + side * 0.8}deg)`}}>
+            <div style={{position: 'absolute', inset: 0, padding: 8, background: '#fff', borderRadius: 14, boxShadow: '0 20px 44px rgba(0,0,0,0.5)'}}>
               <div style={{width: '100%', height: '100%', overflow: 'hidden', borderRadius: 8, position: 'relative'}}>
                 <Img src={staticFile(`ps/img/${f}.jpg`)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1.04 + lt * 0.03})`}} />
-                <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, padding: '40px 20px 14px', background: 'linear-gradient(transparent, rgba(0,0,0,0.8))'}}>
-                  <div style={{...HEAD, fontSize: name.length > 20 ? 34 : 40, color: '#fff', textAlign: 'center', opacity: eout(lt, 0.25 + i * 0.1, 0.55 + i * 0.1)}}>{name}</div>
+                <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, padding: '34px 10px 10px', background: 'linear-gradient(transparent, rgba(0,0,0,0.85))'}}>
+                  <div style={{...HEAD, fontSize: name.length > 20 ? 21 : 25, color: '#fff', textAlign: 'center', opacity: eout(lt, 0.2 + i * 0.06, 0.5 + i * 0.06)}}>{name}</div>
                 </div>
               </div>
             </div>
@@ -267,15 +274,15 @@ export const CampPromo: React.FC<{music: number}> = ({music}) => {
   const t = useCurrentFrame() / FPS;
   // gentle beat pulse on downbeats during the montage
   const beatK = (t - PH) / P;
-  const pulse = t > B(12) && t < B(PH0) ? 1 + 0.015 * Math.exp(-((beatK % 2) * P) * 9) : 1;
+  const pulse = t > B(8) && t < B(PH0) ? 1 + 0.015 * Math.exp(-((beatK % 2) * P) * 9) : 1;
   const sfx: {t: number; s: string; v: number}[] = [
     {t: B(0) + 0.1, s: 'whoosh_organic', v: 0.35}, {t: B(0) + 0.35, s: 'heaven_bells', v: 0.18},
-    {t: B(12) - 0.08, s: 'whoosh_fast', v: 0.4}, {t: B(12), s: 'boom', v: 0.35},
+    {t: B(8) - 0.08, s: 'whoosh_fast', v: 0.4}, {t: B(8), s: 'boom', v: 0.35},
     ...SHOTS.slice(2).map((s, i) => ({t: B(s.a) - 0.08, s: s.section ? 'whoosh_fast' : i % 2 ? 'whoosh_short_a' : 'whoosh_short_b', v: s.section ? 0.35 : 0.22})),
     ...SHOTS.filter((s) => s.section).map((s) => ({t: B(s.a) + 0.02, s: 'boom', v: 0.2})),
     ...SHOTS.filter((s) => s.word).map((s) => ({t: B(s.a) + 0.18, s: 'pop', v: 0.16})),
     {t: B(PH0) - 1.6, s: 'riser', v: 0.25},
-    ...GROUPS.flatMap((g, i) => g.map((_, j) => ({t: B(PH0 + i * PH_LEN) + j * 0.1, s: j ? 'whoosh_short_a' : 'shutter', v: j ? 0.18 : 0.35}))),
+    ...GROUPS.flatMap((g, i) => [{t: B(PH0 + i * PH_LEN), s: 'shutter', v: 0.35}, {t: B(PH0 + i * PH_LEN) + 0.05, s: 'whoosh_fast', v: 0.22}]),
     {t: B(MOSAIC) - 0.05, s: 'boom', v: 0.3}, {t: B(MOSAIC) + 0.1, s: 'riser', v: 0.15},
     {t: B(END0) - 0.1, s: 'whoosh_slide', v: 0.35},
     {t: B(END0) + 2.4, s: 'ping', v: 0.3},
@@ -294,7 +301,7 @@ export const CampPromo: React.FC<{music: number}> = ({music}) => {
           </Sequence>
         ))}
       </AbsoluteFill>
-      <Sequence from={0} durationInFrames={Math.round(B(12) * FPS)}><Intro /></Sequence>
+      <Sequence from={0} durationInFrames={Math.round(B(8) * FPS)}><Intro /></Sequence>
       <Sequence from={Math.round(B(PH0) * FPS)} durationInFrames={Math.round((B(END0) - B(PH0)) * FPS) + 1}><Trusted /></Sequence>
       <Sequence from={Math.round(B(END0) * FPS)}><EndCard /></Sequence>
       {/* film grain + vignette */}
