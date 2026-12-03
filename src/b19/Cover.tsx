@@ -23,7 +23,7 @@ const T: React.FC<{text: string; size: number; color?: string; rot?: number}> = 
 
 /** the risen Lord in front of the open, glowing tomb at sunrise; the women amazed */
 const Moment: React.FC = () => (
-  <ThreeCanvas width={1080} height={1920} shadows camera={{fov: 34, position: [0, 1.9, 9.6]}} gl={{antialias: true, preserveDrawingBuffer: true}} onCreated={({camera}) => camera.lookAt(0, 2.3, 0)}>
+  <ThreeCanvas width={1080} height={1920} shadows camera={{fov: 34, position: [0, 2.0, 14.5]}} gl={{antialias: true, preserveDrawingBuffer: true}} onCreated={({camera}) => camera.lookAt(0, 2.9, 0)}>
     <Sky bg="#f2b07a" fog="#f2bc8a" near={10} far={45} />
     <Lights key1="#ffd6a0" amb={0.7} ambC="#ffe8d0" sun={[-3, 5, 6]} fill="#ffd0e8" />
     <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[120, 120]} /><meshStandardMaterial color="#6f8a4a" roughness={1} /></mesh>
@@ -31,9 +31,9 @@ const Moment: React.FC = () => (
     {Array.from({length: 10}).map((_, i) => <mesh key={i} position={[0, 4.4, -29]} rotation={[0, 0, (i / 10) * Math.PI * 2 + 0.2]}><planeGeometry args={[0.6, 44]} /><meshBasicMaterial color="#fff6d8" transparent opacity={0.16} fog={false} depthWrite={false} /></mesh>)}
     {[[-3.8, 0, -3, 1.2], [3.9, 0, -3.4, 1.3]].map(([x, y, z, s], i) => <Olive key={i} p={[x, y, z]} s={s} c="#5f7a4e" />)}
     <group position={[0, 0, -2.6]}><Tomb open={1} light={1} /></group>
-    <Character look={RISEN} expr="happy" limbs={{armL: -0.7, armR: -0.7, armOutL: -0.7, armOutR: 0.7, elbowL: -0.1, elbowR: -0.1}} t={0.3} position={[0, 0, 0.4]} />
-    <Glow p={[0, 1.4, 0.4]} r={1.7} c="#fff6d8" o={0.4} />
-    <Beam p={[0, 0, 0.4]} h={16} r={0.8} o={0.14} c="#fff6d8" />
+    <Character look={RISEN} expr="happy" limbs={{armL: -0.7, armR: -0.7, armOutL: -0.7, armOutR: 0.7, elbowL: -0.1, elbowR: -0.1}} t={0.3} position={[0, 0, 0.4]} scale={1.25} />
+    <Glow p={[0, 1.4, 0.4]} r={1.25} c="#fff6d8" o={0.16} />
+    <Beam p={[0, 0, 0.4]} h={16} r={0.7} o={0.08} c="#fff6d8" />
     <Character look={MARYM} expr="shock" limbs={{armL: -1.8, armR: -1.8, armOutL: -0.3, armOutR: 0.3, elbowL: -0.5, elbowR: -0.5}} t={0.5} position={[-1.7, 0, 1.6]} rotY={0.6} scale={0.9} />
     <Character look={WOMEN[1]} expr="happy" limbs={{armL: -1.4, armR: -1.4, armOutL: 0.3, armOutR: -0.3, elbowL: -1.0, elbowR: -1.0}} t={0.7} position={[1.7, 0, 1.6]} rotY={-0.6} scale={0.9} />
   </ThreeCanvas>
