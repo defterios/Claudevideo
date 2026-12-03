@@ -54,7 +54,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MuayThumbYT" component={MuayThumbYT} durationInFrames={1} fps={FPS} width={1920} height={1080} />
     <Composition id="MuayCoverTT" component={MuayCoverTT} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
     {/* Putra Sentosa Retreat Camp — team building promo (TikTok/Reels) */}
-    <Composition id="CampPromo" component={CampPromo} durationInFrames={Math.ceil(CAMP_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.55}} />
+    <Composition id="CampPromo" component={CampPromo} durationInFrames={Math.ceil(CAMP_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.42}} />
     {/* Barbell squat tutorial (TikTok/Reels) */}
     <Composition id="Squat" component={Squat} durationInFrames={Math.ceil(SQUAT_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.12}} />
     {/* GTA VI choice skit (TikTok/Reels) */}
