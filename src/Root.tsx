@@ -58,6 +58,7 @@ export const RemotionRoot: React.FC = () => (
     {/* Putra Sentosa Retreat Camp — team building promo (TikTok/Reels) */}
     <Composition id="CampPremium" component={CampPremium} durationInFrames={Math.ceil(CAMP2_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.42, nat: 0.08}} />
     <Composition id="CampPremiumFB" component={CampPremium} durationInFrames={Math.ceil(CAMP2_DUR * FPS)} fps={FPS} width={1080} height={1350} defaultProps={{music: 0.42, nat: 0.08, h: 1350}} />
+    <Composition id="CampPremiumWide" component={CampPremium} durationInFrames={Math.ceil(CAMP2_DUR * FPS)} fps={FPS} width={1920} height={1080} defaultProps={{music: 0.42, nat: 0.08, h: 1080, w: 1920}} />
     <Composition id="CampCover" component={CampCover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="CampPromo" component={CampPromo} durationInFrames={Math.ceil(CAMP_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.42}} />
     {/* Barbell squat tutorial (TikTok/Reels) */}

@@ -13,9 +13,9 @@ const FPS = 30;
 const P = 0.3879, PH = 0.024; // music beat grid (Rocket, ~155 BPM)
 export const B = (b: number) => PH + b * P;
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const GREEN = '#12A05A', SKY = '#4FC3E8', GOLD = '#F5C044';
-const HEAD: React.CSSProperties = {fontFamily: 'Archivo, sans-serif', fontWeight: 900, fontStretch: '125%', fontVariationSettings: "'wdth' 125, 'wght' 900", letterSpacing: '-0.01em'};
-const BODY = '"Inter Tight", sans-serif';
+export const GREEN = '#12A05A', SKY = '#4FC3E8', GOLD = '#F5C044';
+export const HEAD: React.CSSProperties = {fontFamily: 'Archivo, sans-serif', fontWeight: 900, fontStretch: '125%', fontVariationSettings: "'wdth' 125, 'wght' 900", letterSpacing: '-0.01em'};
+export const BODY = '"Inter Tight", sans-serif';
 const sp = (t: number, at: number, damping = 13, stiffness = 180) => spring({frame: Math.round((t - at) * FPS), fps: FPS, config: {damping, stiffness}});
 const eout = (t: number, a: number, b: number) => interpolate(t, [a, b], [0, 1], {...cl, easing: Easing.out(Easing.cubic)});
 const eio = (t: number, a: number, b: number) => interpolate(t, [a, b], [0, 1], {...cl, easing: Easing.bezier(0.65, 0, 0.35, 1)});
@@ -37,7 +37,7 @@ const SHOTS: Shot[] = [
   sh(7, 'cols3', [['196a14ef', 1, 'DINNER'], ['494eddbb', 2, 'KARAOKE'], ['0786f58c', 10, 'NIGHT GAMES']], 'TOGETHER', undefined, 1.2),
   sh(8, 'triple', [['cbb11463', 0.3], ['13c01eb5', 3], ['4da8952c', 4]], 'SPIRIT'),
 ];
-const PHOTOS: [string, string][] = [
+export const PHOTOS: [string, string][] = [
   ['g1', 'SARAWAK VOLUNTEERS'], ['g2', 'ADTEC JTM KOTA SAMARAHAN'], ['g3', 'SK EMPILA'], ['g4', 'SMK LINGGA'], ['g5', 'YSIS KUCHING'],
   ['g6', 'JABATAN MUFTI SARAWAK'], ['g7', 'MAJLIS DAERAH LUNDU'], ['g8', 'SM AL-AMIN'], ['g9', 'FACA UNIMAS'], ['g10', 'TM SARAWAK'],
   ['g11', 'TOASTMASTERS KUCHING'], ['g12', 'BEL-AIR TRAVEL GROUP'], ['g13', 'ZURICH KUCHING'], ['g14', 'JKKK TAMAN IMPIAN'], ['g15', 'SMK TEBAKANG'],
@@ -103,7 +103,7 @@ const Media: React.FC<{s: Shot}> = ({s}) => {
 };
 
 /* ── typography ── */
-const Kinetic: React.FC<{text: string; lt: number; at0: number; size: number; color?: string; stagger?: number; style?: React.CSSProperties}> = ({text, lt, at0, size, color = '#fff', stagger = 0.035, style}) => {
+export const Kinetic: React.FC<{text: string; lt: number; at0: number; size: number; color?: string; stagger?: number; style?: React.CSSProperties}> = ({text, lt, at0, size, color = '#fff', stagger = 0.035, style}) => {
   let n = 0;
   return (
     <div style={{display: 'flex', justifyContent: 'center', flexWrap: 'wrap', columnGap: size * 0.28, ...style}}>
@@ -229,7 +229,7 @@ export const Trusted: React.FC = () => {
 };
 
 /* ── end card ── */
-const CONTACT: [string, string, string][] = [
+export const CONTACT: [string, string, string][] = [
   ['☎', '011-5414 2798', GREEN],
   ['f', 'Putra Sentosa Retreat Camp', '#1877F2'],
   ['@', 'putrasentosaretreatcamp@gmail.com', '#D9473B'],
