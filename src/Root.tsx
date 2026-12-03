@@ -20,6 +20,7 @@ import {OppoTT, OPPO_DUR} from './op/Oppo';
 import {OppoCover} from './op/Cover';
 import {GtaChoice, GTA_DUR} from './g6/Gta';
 import {Squat, SQUAT_DUR} from './sq/Squat';
+import {CampPromo, CAMP_DUR} from './ps/Camp';
 import {BibleLong, BibleTall, BIBLE1_DUR} from './b1/Bible';
 
 export const RemotionRoot: React.FC = () => (
@@ -52,6 +53,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MuayShort" component={MuayShort} durationInFrames={Math.ceil(MUAY_SHORT_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.47, voice: 'v7/voice_short.wav'}} />
     <Composition id="MuayThumbYT" component={MuayThumbYT} durationInFrames={1} fps={FPS} width={1920} height={1080} />
     <Composition id="MuayCoverTT" component={MuayCoverTT} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+    {/* Putra Sentosa Retreat Camp — team building promo (TikTok/Reels) */}
+    <Composition id="CampPromo" component={CampPromo} durationInFrames={Math.ceil(CAMP_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.55}} />
     {/* Barbell squat tutorial (TikTok/Reels) */}
     <Composition id="Squat" component={Squat} durationInFrames={Math.ceil(SQUAT_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.12}} />
     {/* GTA VI choice skit (TikTok/Reels) */}
