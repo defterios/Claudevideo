@@ -11,7 +11,7 @@ if (typeof document !== 'undefined') {
 
 const FPS = 30;
 const P = 0.3879, PH = 0.024; // music beat grid (Rocket, ~155 BPM)
-const B = (b: number) => PH + b * P;
+export const B = (b: number) => PH + b * P;
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const GREEN = '#12A05A', SKY = '#4FC3E8', GOLD = '#F5C044';
 const HEAD: React.CSSProperties = {fontFamily: 'Archivo, sans-serif', fontWeight: 900, fontStretch: '125%', fontVariationSettings: "'wdth' 125, 'wght' 900", letterSpacing: '-0.01em'};
@@ -44,9 +44,9 @@ const PHOTOS: [string, string][] = [
   ['g16', 'ANGKATAN PERTAHANAN AWAM'], ['g17', 'JABATAN PREMIER SARAWAK'], ['g18', 'SUKMA SARAWAK 2024'], ['g19', 'PEJABAT MARA SRI AMAN'], ['g20', 'IADA SAMARAHAN'],
   ['g21', 'ST. JOSEPH PRIVATE SCHOOL'], ['g22', 'BNI EMINENCE KUCHING'], ['g23', 'HOSPITAL SENTOSA KUCHING'],
 ];
-const GROUPS: [string, string][][] = [];
+export const GROUPS: [string, string][][] = [];
 for (let i = 0; i < PHOTOS.length; i += 6) GROUPS.push(PHOTOS.slice(i, i + 6));
-const PH0 = 86, PH_LEN = 7, MOSAIC = PH0 + GROUPS.length * PH_LEN, END0 = MOSAIC + 8, END1 = END0 + 30;
+export const PH0 = 86, PH_LEN = 7, MOSAIC = PH0 + GROUPS.length * PH_LEN, END0 = MOSAIC + 8, END1 = END0 + 30;
 export const CAMP_DUR = B(END1);
 
 /* ── media layer: 'full' = one vertical clip; 'stack' = two clips top/bottom; 'side' = two vertical clips side by side ── */
@@ -209,7 +209,7 @@ const Mosaic: React.FC = () => {
     </AbsoluteFill>
   );
 };
-const Trusted: React.FC = () => {
+export const Trusted: React.FC = () => {
   const lt = useCurrentFrame() / FPS;
   const mos = B(MOSAIC) - B(PH0);
   return (
@@ -235,7 +235,7 @@ const CONTACT: [string, string, string][] = [
   ['@', 'putrasentosaretreatcamp@gmail.com', '#D9473B'],
   ['A', 'Also on Agoda · Sematan, Sarawak', '#5A3DB8'],
 ];
-const EndCard: React.FC = () => {
+export const EndCard: React.FC = () => {
   const lt = useCurrentFrame() / FPS;
   const lines = ['BOND.', 'PLAY.', 'GROW.'];
   return (
