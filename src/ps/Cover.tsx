@@ -16,9 +16,7 @@ const TILES: [string, string][] = [['f_1d70c6dd', 'GIANT BALL'], ['f_62cefff2', 
 export const CampCover: React.FC = () => (
   <AbsoluteFill style={{background: 'radial-gradient(ellipse 100% 70% at 50% 45%, #1f6a52 0%, #0a1d17 75%)'}}>
     <div style={{position: 'absolute', top: 250, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
-      <div style={{padding: '18px 30px', borderRadius: 26, background: 'rgba(255,255,255,0.95)', boxShadow: '0 16px 40px rgba(0,0,0,0.4)'}}>
-        <Img src={staticFile('ps/img/logo.png')} style={{width: 520, display: 'block'}} />
-      </div>
+      <Img src={staticFile('ps/img/logo.png')} style={{width: 600, display: 'block', filter: 'drop-shadow(0 0 2px #fff) drop-shadow(0 0 3px #fff) drop-shadow(0 6px 20px rgba(0,0,0,0.6))'}} />
     </div>
     <div style={{position: 'absolute', top: 470, left: 0, right: 0, textAlign: 'center', lineHeight: 0.95}}>
       <div style={{...HEAD, fontSize: 132, color: '#fff', textShadow: '0 10px 30px rgba(0,0,0,0.5)'}}>TEAM</div>

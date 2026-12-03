@@ -152,8 +152,8 @@ const Intro: React.FC = () => {
     <AbsoluteFill>
       <AbsoluteFill style={{background: `rgba(0,0,0,${0.45 * (1 - eio(lt, 2.6, 3.4))})`}} />
       <div style={{position: 'absolute', top: 640, left: 70, right: 70, display: 'flex', justifyContent: 'center', opacity: 1 - eio(lt, 3.1, 3.5)}}>
-        <div style={{padding: '40px 40px', borderRadius: 40, background: 'rgba(255,255,255,0.92)', boxShadow: '0 30px 80px rgba(0,0,0,0.45)', transform: `scale(${0.7 + 0.3 * p})`, opacity: Math.min(1, p * 1.5), clipPath: `inset(0 ${100 - mask * 100}% 0 0 round 40px)`}}>
-          <Img src={staticFile('ps/img/logo.png')} style={{width: 860, display: 'block'}} />
+        <div style={{transform: `scale(${0.7 + 0.3 * p})`, opacity: Math.min(1, p * 1.5), clipPath: `inset(-10% ${100 - mask * 100}% -10% -10%)`}}>
+          <Img src={staticFile('ps/img/logo.png')} style={{width: 900, display: 'block', filter: 'drop-shadow(0 0 2px #fff) drop-shadow(0 0 3px #fff) drop-shadow(0 6px 24px rgba(0,0,0,0.6))'}} />
         </div>
       </div>
       <div style={{position: 'absolute', top: 1060, left: 0, right: 0, textAlign: 'center', fontFamily: BODY, fontWeight: 600, fontSize: 40, letterSpacing: 12, color: '#fff', opacity: eout(lt, 1.2, 1.7) * (1 - eio(lt, 3.1, 3.5)), textShadow: '0 4px 20px rgba(0,0,0,0.6)'}}>SEMATAN · SARAWAK</div>
