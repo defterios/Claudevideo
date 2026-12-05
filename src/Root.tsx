@@ -20,6 +20,7 @@ import {OppoTT, OPPO_DUR} from './op/Oppo';
 import {OppoCover} from './op/Cover';
 import {GtaChoice, GTA_DUR} from './g6/Gta';
 import {Squat, SQUAT_DUR} from './sq/Squat';
+import {SquatCover} from './sq/Cover';
 import {CampPromo, CAMP_DUR} from './ps/Camp';
 import {CampCover} from './ps/Cover';
 import {CampPremium, CAMP2_DUR} from './ps/Camp2';
@@ -62,6 +63,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CampCover" component={CampCover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="CampPromo" component={CampPromo} durationInFrames={Math.ceil(CAMP_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.42}} />
     {/* Barbell squat tutorial (TikTok/Reels) */}
+    <Composition id="SquatCover" component={SquatCover} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
     <Composition id="Squat" component={Squat} durationInFrames={Math.ceil(SQUAT_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.12}} />
     {/* GTA VI choice skit (TikTok/Reels) */}
     <Composition id="GtaChoice" component={GtaChoice} durationInFrames={Math.ceil(GTA_DUR * FPS)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{music: 0.22}} />
